@@ -1,0 +1,201 @@
+date,key,label,markets,sources,queries,total,demand,intent,product_fit,evergreen,breadth
+2026-12-19,business small,small business,US,google|youtube,11,64.8,99.4,100.0,20.0,50.0,25.0
+2026-12-19,guide parent potty training,potty training guide for parents,US,google|youtube,2,64.0,80.0,100.0,40.0,50.0,25.0
+2026-12-19,cat grooming,cat grooming,US,google|youtube,4,63.8,96.1,100.0,20.0,50.0,25.0
+2026-12-19,car repair,car repair,US,google|youtube,4,63.6,95.4,100.0,20.0,50.0,25.0
+2026-12-19,skill study,study skills,US,google,3,63.6,87.1,100.0,40.0,50.0,0.0
+2026-12-19,sourdough starter,sourdough starter,US,google|youtube,5,63.5,94.9,100.0,20.0,50.0,25.0
+2026-12-19,home improvement,home improvement,US,google|youtube,5,63.3,94.3,100.0,20.0,50.0,25.0
+2026-12-19,planner wedding,wedding planner,US,google|youtube,2,63.1,76.9,100.0,40.0,50.0,25.0
+2026-12-19,car service,car service,US,google|youtube,4,63.0,93.3,100.0,20.0,50.0,25.0
+2026-12-19,bible study,bible study,US,google|youtube,2,62.7,75.7,100.0,40.0,50.0,25.0
+2026-12-19,bicycle repair,bicycle repair,US,google|youtube,3,62.4,91.2,100.0,20.0,50.0,25.0
+2026-12-19,buying house,buying a house,US,google|youtube,2,62.0,73.2,100.0,40.0,50.0,25.0
+2026-12-19,bike repair,bike repair,US,google|youtube,3,62.0,73.2,100.0,40.0,50.0,25.0
+2026-12-19,aquarium plant,aquarium plants,US,google|youtube,3,61.9,89.7,100.0,20.0,50.0,25.0
+2026-12-19,aquarium,aquarium,US,google|youtube,3,61.7,89.0,100.0,20.0,50.0,25.0
+2026-12-19,home organization,home organization,US,google|youtube,3,61.7,89.0,100.0,20.0,50.0,25.0
+2026-12-19,planning travel,travel planning,US,google|youtube,4,61.5,88.5,100.0,20.0,50.0,25.0
+2026-12-19,house moving,moving house,US,google|youtube,4,61.5,88.5,75.0,40.0,50.0,25.0
+2026-12-19,car care,car care,US,google|youtube,4,61.5,88.2,100.0,20.0,50.0,25.0
+2026-12-19,learn spanish,learn spanish,US,google,3,61.3,79.5,100.0,40.0,50.0,0.0
+2026-12-19,bread sourdough,sourdough bread,US,google|youtube,3,60.5,85.1,100.0,20.0,50.0,25.0
+2026-12-19,business laundry,laundry business,US,google|youtube,3,60.1,83.8,100.0,20.0,50.0,25.0
+2026-12-19,home maintenance,home maintenance,US,google|youtube,2,60.1,83.8,100.0,20.0,50.0,25.0
+2026-12-19,beginner experience no resume,resume for beginners with no experience,US,google|youtube,2,60.1,83.8,100.0,20.0,50.0,25.0
+2026-12-19,dog training,dog training,US,google|youtube,10,60.0,100.0,100.0,0.0,50.0,25.0
+2026-12-19,canva,canva,US,google|youtube,11,59.9,99.8,100.0,0.0,50.0,25.0
+2026-12-19,journaling,journaling,US,google|youtube,9,59.9,99.6,100.0,0.0,50.0,25.0
+2026-12-19,crochet,crochet,US,google|youtube,8,59.8,99.3,100.0,0.0,50.0,25.0
+2026-12-19,knitting,knitting,US,google|youtube,7,59.7,99.0,100.0,0.0,50.0,25.0
+2026-12-19,etsy shop,etsy shop,US,google|youtube,11,59.7,99.0,100.0,0.0,50.0,25.0
+2026-12-19,puppy training,puppy training,US,google|youtube,9,59.6,98.7,100.0,0.0,50.0,25.0
+2026-12-19,houseplant,houseplants,US,google|youtube,4,59.6,93.3,83.3,20.0,50.0,25.0
+2026-12-19,bike service,bike service,US,google|youtube,3,59.6,82.1,100.0,20.0,50.0,25.0
+2026-12-19,composting,composting,US,google|youtube,8,59.5,98.2,100.0,0.0,50.0,25.0
+2026-12-19,event planning,event planning,US,google|youtube,9,59.5,98.3,100.0,0.0,50.0,25.0
+2026-12-19,garden vegetable,vegetable garden,US,google|youtube,10,59.5,98.5,100.0,0.0,50.0,25.0
+2026-12-19,spanish,spanish,US,google|youtube,7,59.4,98.0,100.0,0.0,50.0,25.0
+2026-12-19,photography,photography,US,google|youtube,7,59.3,97.8,100.0,0.0,50.0,25.0
+2026-12-19,gardening,gardening,US,google|youtube,7,59.3,97.6,100.0,0.0,50.0,25.0
+2026-12-19,planning vacation,vacation planning,US,google|youtube,2,59.3,81.0,100.0,20.0,50.0,25.0
+2026-12-19,chicken,chickens,US,google|youtube,6,59.2,97.4,100.0,0.0,50.0,25.0
+2026-12-19,dragon,dragon 2,US,google|youtube,6,59.2,97.2,100.0,0.0,50.0,25.0
+2026-12-19,cricut,cricut,US,google|youtube,7,59.1,97.1,100.0,0.0,50.0,25.0
+2026-12-19,planning wedding,wedding planning,US,google|youtube,7,59.0,96.8,100.0,0.0,50.0,25.0
+2026-12-19,drawing,drawing,US,google|youtube,7,59.0,96.8,100.0,0.0,50.0,25.0
+2026-12-19,homeschooling,homeschooling,US,google|youtube,8,59.0,96.5,100.0,0.0,50.0,25.0
+2026-12-19,excel,excel,US,google|youtube,8,58.9,96.3,100.0,0.0,50.0,25.0
+2026-12-19,cleaning room,cleaning your room,US,youtube,5,58.9,88.0,100.0,20.0,50.0,0.0
+2026-12-19,resume,resume,US,google|youtube,8,58.8,96.0,100.0,0.0,50.0,25.0
+2026-12-19,chess,chess,US,google|youtube,6,58.7,95.8,100.0,0.0,50.0,25.0
+2026-12-19,moving,moving,US,google|youtube,4,58.7,95.6,100.0,0.0,50.0,25.0
+2026-12-19,home renovation,home renovation,US,google|youtube,4,58.6,95.2,100.0,0.0,50.0,25.0
+2026-12-19,decluttering organizing,decluttering and organizing,US,youtube,3,58.6,87.1,100.0,20.0,50.0,0.0
+2026-12-19,sourdough,sourdough,US,google|youtube,7,58.5,95.0,100.0,0.0,50.0,25.0
+2026-12-19,sewing,sewing,US,google|youtube,5,58.4,94.7,100.0,0.0,50.0,25.0
+2026-12-19,fishing,fishing,US,google|youtube,3,58.4,77.9,100.0,20.0,50.0,25.0
+2026-12-19,camping,camping,US,google|youtube,6,58.3,94.5,100.0,0.0,50.0,25.0
+2026-12-19,business starting,starting a business,US,google|youtube,2,58.3,61.1,100.0,40.0,50.0,25.0
+2026-12-19,party planning,party planning,US,google|youtube,6,58.2,94.1,100.0,0.0,50.0,25.0
+2026-12-19,homeschooling idea old year,homeschooling ideas for 7 year olds,US,google|youtube,5,58.2,93.9,100.0,0.0,50.0,25.0
+2026-12-19,bike maintenance,bike maintenance,US,google|youtube,4,58.1,93.6,100.0,0.0,50.0,25.0
+2026-12-19,hiccup,hiccups,US,google|youtube,4,58.1,93.8,100.0,0.0,50.0,25.0
+2026-12-19,laundry,laundry,US,google|youtube,6,57.9,92.9,100.0,0.0,50.0,25.0
+2026-12-19,genealogy research,genealogy research,US,google|youtube,4,57.9,92.9,100.0,0.0,50.0,25.0
+2026-12-19,activity toddler,toddler activity,US,google|youtube,5,57.8,92.6,100.0,0.0,50.0,25.0
+2026-12-19,meal prep,meal prep,US,google|youtube,4,57.7,92.2,100.0,0.0,50.0,25.0
+2026-12-19,canning,canning,US,google|youtube,5,57.7,92.2,100.0,0.0,50.0,25.0
+2026-12-19,bored,bored,US,google|youtube,4,57.7,92.2,100.0,0.0,50.0,25.0
+2026-12-19,activity book toddler,toddler activity book,US,youtube,2,57.7,67.4,100.0,40.0,50.0,0.0
+2026-12-19,activity kid,kids activities,US,google|youtube,2,57.7,75.7,100.0,20.0,50.0,25.0
+2026-12-19,chatgpt,chatgpt,US,google|youtube,4,57.5,91.7,100.0,0.0,50.0,25.0
+2026-12-19,buying car used,buying a used car,US,google|youtube,1,57.4,74.6,100.0,20.0,50.0,25.0
+2026-12-19,idea old potty training year,potty training ideas for 2 year old,US,google|youtube,3,57.4,91.4,100.0,0.0,50.0,25.0
+2026-12-19,gardening vegetable,vegetable gardening,US,google|youtube,5,57.3,91.0,100.0,0.0,50.0,25.0
+2026-12-19,house plant,house plants,US,google|youtube,4,57.2,90.6,100.0,0.0,50.0,25.0
+2026-12-19,care cat,care cat,US,google|youtube,3,57.0,90.1,100.0,0.0,50.0,25.0
+2026-12-19,woodworking,woodworking,US,google|youtube,4,57.0,90.1,100.0,0.0,50.0,25.0
+2026-12-19,business event planning,event planning business,US,google|youtube,4,57.0,90.1,100.0,0.0,50.0,25.0
+2026-12-19,baking,baking,US,google|youtube,5,56.8,89.5,100.0,0.0,50.0,25.0
+2026-12-19,machine sewing,sewing machine,US,google|youtube,2,56.8,89.3,100.0,0.0,50.0,25.0
+2026-12-19,posture,posture,US,google|youtube,3,56.7,89.0,100.0,0.0,50.0,25.0
+2026-12-19,dummy planning wedding,wedding planning for dummies,US,google|youtube,2,56.5,71.7,100.0,20.0,50.0,25.0
+2026-12-19,aquarium fisch guide,aquarium guide fisch,US,google|youtube,1,56.5,71.7,100.0,20.0,50.0,25.0
+2026-12-19,camping forever guide wow,camping guide wow forever,US,google|youtube,1,56.5,71.7,100.0,20.0,50.0,25.0
+2026-12-19,book crochet guide,crochet guide book,US,google|youtube,3,56.4,88.0,100.0,0.0,50.0,25.0
+2026-12-19,house shifting,shifting house,US,google|youtube,3,56.3,87.7,100.0,0.0,50.0,25.0
+2026-12-19,decluttering,decluttering,US,google|youtube,5,56.1,87.1,100.0,0.0,50.0,25.0
+2026-12-19,running toilet,running toilet,US,google|youtube,5,56.1,87.1,100.0,0.0,50.0,25.0
+2026-12-19,potty training,potty training,US,google|youtube,4,56.0,86.6,100.0,0.0,50.0,25.0
+2026-12-19,beginner book learn spanish,learn spanish for beginners book,US,google,2,55.8,61.1,100.0,40.0,50.0,0.0
+2026-12-19,planning trip,trip planning,US,google|youtube,2,55.7,85.6,100.0,0.0,50.0,25.0
+2026-12-19,baking easy idea,baking ideas easy,US,google|youtube,2,55.7,85.6,100.0,0.0,50.0,25.0
+2026-12-19,potty puppy training,potty training a puppy,US,google|youtube,2,55.5,85.1,100.0,0.0,50.0,25.0
+2026-12-19,spanish study,spanish study,US,google|youtube,4,55.4,84.7,100.0,0.0,50.0,25.0
+2026-12-19,sore throat,sore throat,US,google,6,55.2,92.2,100.0,0.0,50.0,0.0
+2026-12-19,hand sewing,sewing by hand,US,google|youtube,2,55.2,67.4,100.0,20.0,50.0,25.0
+2026-12-19,cleaning guide house,cleaning guide for house,US,google|youtube,1,55.2,67.4,100.0,20.0,50.0,25.0
+2026-12-19,guide sewing tool,sewing guide tool,US,google|youtube,1,55.2,67.4,100.0,20.0,50.0,25.0
+2026-12-19,fishing guide osr,fishing guide osrs,US,google|youtube,1,55.2,67.4,100.0,20.0,50.0,25.0
+2026-12-19,genealogy scrapbook,genealogy scrapbook,US,google|youtube,1,55.2,67.4,100.0,20.0,50.0,25.0
+2026-12-19,garlic plant,plant garlic,US,google|youtube,2,55.1,83.8,100.0,0.0,50.0,25.0
+2026-12-19,decluttering tip,decluttering tips,US,google|youtube,2,55.1,83.8,100.0,0.0,50.0,25.0
+2026-12-19,activity idea old toddler year,toddler activities ideas for 2 year olds,US,google|youtube,3,55.1,83.8,100.0,0.0,50.0,25.0
+2026-12-19,business small start,small business start,US,google|youtube,2,54.9,83.1,100.0,0.0,50.0,25.0
+2026-12-19,car maintenance,car maintenance,US,google|youtube,4,54.8,82.8,100.0,0.0,50.0,25.0
+2026-12-19,broken zipper,broken zipper,US,google|youtube,2,54.8,82.8,100.0,0.0,50.0,25.0
+2026-12-19,vertigo,vertigo,US,google,4,54.7,90.6,100.0,0.0,50.0,0.0
+2026-12-19,bag eye,eye bags,US,google|youtube,2,54.3,81.0,100.0,0.0,50.0,25.0
+2026-12-19,zipper,zipper,US,google|youtube,2,54.3,81.0,100.0,0.0,50.0,25.0
+2026-12-19,hurt stomach,stomach hurt,US,google|youtube,2,54.3,81.0,100.0,0.0,50.0,25.0
+2026-12-19,canning tomatoe,canning tomatoes,US,google|youtube,2,54.3,81.0,100.0,0.0,50.0,25.0
+2026-12-19,cleaning house,house cleaning,US,google|youtube,2,54.0,80.0,100.0,0.0,50.0,25.0
+2026-12-19,motorcycle road trip,road trip on a motorcycle,US,google|youtube,3,53.6,78.7,100.0,0.0,50.0,25.0
+2026-12-19,business idea small women,small business ideas for women,US,google|youtube,2,53.6,78.7,100.0,0.0,50.0,25.0
+2026-12-19,uti,uti,US,google,3,53.6,87.1,100.0,0.0,50.0,0.0
+2026-12-19,book guide photography,photography guide book,US,google,2,53.5,53.5,100.0,40.0,50.0,0.0
+2026-12-19,bag eye under,under eye bags,US,google,3,53.4,86.3,100.0,0.0,50.0,0.0
+2026-12-19,appliance repair,appliance repair,US,google|youtube,3,53.3,61.1,100.0,20.0,50.0,25.0
+2026-12-19,beginner cricut explore,cricut for beginners explore 4,US,youtube,3,53.3,85.9,100.0,0.0,50.0,0.0
+2026-12-19,fishing forever guide wow,fishing guide wow forever,US,google|youtube,1,53.3,61.1,100.0,20.0,50.0,25.0
+2026-12-19,cast iron skillet,cast iron skillet,US,google|youtube,2,53.1,76.9,100.0,0.0,50.0,25.0
+2026-12-19,closet,closet,US,google|youtube,2,53.1,76.9,100.0,0.0,50.0,25.0
+2026-12-19,garden kitchen,kitchen garden,US,google|youtube,2,53.1,76.9,100.0,0.0,50.0,25.0
+2026-12-19,old potty training year,potty training a 3 year old,US,google|youtube,3,53.1,76.9,100.0,0.0,50.0,25.0
+2026-12-19,cleaning home idea,cleaning ideas for home,US,google|youtube,2,53.1,76.9,100.0,0.0,50.0,25.0
+2026-12-19,idea sell woodworking,woodworking ideas to sell,US,google|youtube,2,53.1,76.9,100.0,0.0,50.0,25.0
+2026-12-19,chatgpt idea photo,chatgpt ideas for photos,US,google|youtube,2,53.1,76.9,100.0,0.0,50.0,25.0
+2026-12-19,canker sore,canker sore,US,google,3,52.9,84.7,100.0,0.0,50.0,0.0
+2026-12-19,genealogy,genealogy,US,google,2,52.7,67.4,100.0,20.0,50.0,0.0
+2026-12-19,schedule sleep,sleep schedule,US,google,3,52.6,83.8,100.0,0.0,50.0,0.0
+2026-12-19,drift ps5 stick,stick drift ps5,US,google|youtube,2,52.4,74.6,100.0,0.0,50.0,25.0
+2026-12-19,taller,taller,US,google|youtube,1,52.4,74.6,100.0,0.0,50.0,25.0
+2026-12-19,cleaning machine washing,cleaning washing machine,US,google|youtube,1,52.4,74.6,100.0,0.0,50.0,25.0
+2026-12-19,baking soda,baking soda,US,google|youtube,2,52.4,74.6,100.0,0.0,50.0,25.0
+2026-12-19,chicken mate,chickens mate,US,google|youtube,1,52.4,74.6,100.0,0.0,50.0,25.0
+2026-12-19,plan travel,travel plan,US,google|youtube,1,52.4,74.6,100.0,0.0,50.0,25.0
+2026-12-19,cat road trip,road trip with a cat,US,google|youtube,1,52.4,74.6,100.0,0.0,50.0,25.0
+2026-12-19,planner travel,travel planner,US,google,3,52.1,82.1,100.0,0.0,50.0,0.0
+2026-12-19,controller drift stick xbox,xbox controller stick drift,US,google,3,52.1,82.1,100.0,0.0,50.0,0.0
+2026-12-19,dandruff,dandruff,US,google|youtube,2,52.0,73.2,100.0,0.0,50.0,25.0
+2026-12-19,cleaning window,window cleaning,US,google|youtube,2,52.0,73.2,100.0,0.0,50.0,25.0
+2026-12-19,potty toddler training,potty training a toddler,US,google|youtube,2,52.0,73.2,100.0,0.0,50.0,25.0
+2026-12-19,cat sitting,cat sitting,US,google,3,51.8,81.0,100.0,0.0,50.0,0.0
+2026-12-19,heartburn,heartburn,US,google,3,51.8,81.0,100.0,0.0,50.0,0.0
+2026-12-19,video woodworking,woodworking videos,US,google|youtube,1,51.5,71.7,100.0,0.0,50.0,25.0
+2026-12-19,cricut iron vinyl,cricut iron on vinyl,US,google|youtube,1,51.5,71.7,100.0,0.0,50.0,25.0
+2026-12-19,improvement productivity,productivity improvement,US,google|youtube,1,51.5,71.7,100.0,0.0,50.0,25.0
+2026-12-19,home remodeling,home remodeling,US,google|youtube,2,51.5,71.7,100.0,0.0,50.0,25.0
+2026-12-19,road trip,road trip,US,google|youtube,3,51.5,71.7,100.0,0.0,50.0,25.0
+2026-12-19,detergent laundry,laundry detergent,US,google|youtube,2,51.4,54.7,100.0,20.0,50.0,25.0
+2026-12-19,kidney stone,kidney stones,US,google,3,51.3,79.5,100.0,0.0,50.0,0.0
+2026-12-19,room,room,US,youtube,2,51.1,78.7,100.0,0.0,50.0,0.0
+2026-12-19,eye twitching,eye keep twitching,US,google,2,51.1,78.7,100.0,0.0,50.0,0.0
+2026-12-19,homeschooling old year,homeschooling a 3 year old,US,youtube,3,51.1,78.7,100.0,0.0,50.0,0.0
+2026-12-19,zit,zits,US,google,2,51.1,78.7,100.0,0.0,50.0,0.0
+2026-12-19,drift quest stick,quest 2 stick drift,US,google,2,51.1,78.7,100.0,0.0,50.0,0.0
+2026-12-19,aquarium fish,aquarium fish,US,google|youtube,3,51.0,36.7,100.0,40.0,50.0,25.0
+2026-12-19,free guide planning wedding,wedding planning guide free,US,google,2,51.0,45.0,100.0,40.0,50.0,0.0
+2026-12-19,drawing guideline,drawing guidelines,US,google|youtube,2,51.0,81.0,33.3,40.0,50.0,25.0
+2026-12-19,answer interview job question,job interview questions and answers,US,google|youtube,3,50.8,91.5,66.7,0.0,50.0,25.0
+2026-12-19,habit study,study habits,US,google,2,50.8,61.1,100.0,20.0,50.0,0.0
+2026-12-19,hickey,hickeys,US,google,3,50.6,76.9,100.0,0.0,50.0,0.0
+2026-12-19,jowl,jowls,US,google,2,50.6,76.9,100.0,0.0,50.0,0.0
+2026-12-19,productivity super,super productivity,US,google|youtube,1,50.5,51.6,100.0,20.0,50.0,25.0
+2026-12-19,fly fruit,fruit flies,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,nose stuffy,stuffy nose,US,google|youtube,2,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,roache,roaches,US,google|youtube,2,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,language sign,sign language,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,watermelon,watermelon,US,google|youtube,2,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,declutter home,declutter your home,US,google|youtube,2,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,home repair theatre,repair home theatre,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,project woodworking,woodworking projects,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,drawing kid,drawing for kids,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,family tree,family tree,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,beginner home improvement rdr2,home improvement for beginners rdr2,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,beginner chess kid,chess for beginners kids,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,backyard gardening idea,gardening ideas backyard,US,google|youtube,2,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,backyard garden idea vegetable,vegetable garden ideas backyard,US,google|youtube,2,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,garden idea small space vegetable,vegetable garden ideas small spaces,US,google|youtube,2,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,home idea organization small space,home organization ideas for small spaces,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,decluttering home idea,decluttering ideas for home,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,camping idea kid,camping ideas for kids,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,cricut idea sell,cricut ideas to sell,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,drawing easy idea,drawing ideas easy,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,business etsy,etsy business,US,google|youtube,2,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,bike repair tip,bike repair tips,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,chess idea win,chess ideas to win,US,google|youtube,1,50.2,67.4,100.0,0.0,50.0,25.0
+2026-12-19,overbite,overbite,US,google,2,50.2,75.7,100.0,0.0,50.0,0.0
+2026-12-19,meal prep week,meal prep for the week,US,google,2,49.5,73.2,100.0,0.0,50.0,0.0
+2026-12-19,gnat kitchen,gnats in your kitchen,US,google,2,49.5,73.2,100.0,0.0,50.0,0.0
+2026-12-19,house moving packing,moving house packing,US,google|youtube,3,49.4,48.1,100.0,20.0,50.0,25.0
+2026-12-19,care cat tip,cat care tips,US,google|youtube,3,49.2,90.6,60.0,0.0,50.0,25.0
+2026-12-19,food make plant,plants make food,US,google|youtube,2,49.1,63.8,100.0,0.0,50.0,25.0
+2026-12-19,bike dummy repair,bike repair for dummies,US,google,2,48.9,54.7,100.0,20.0,50.0,0.0
+2026-12-19,help study,study help,US,google,2,48.9,54.7,100.0,20.0,50.0,0.0
+2026-12-19,knitting machine,knitting machine,US,google|youtube,2,48.5,45.0,100.0,20.0,50.0,25.0
+2026-12-19,business sim small,small business sims 4,US,google|youtube,2,48.5,45.0,100.0,20.0,50.0,25.0
+2026-12-19,dinner,dinner,US,google|youtube,1,48.3,61.1,100.0,0.0,50.0,25.0
+2026-12-19,green poop,poop green,US,google|youtube,1,48.3,61.1,100.0,0.0,50.0,25.0
+2026-12-19,business home organization,home organization business,US,google|youtube,1,48.3,61.1,100.0,0.0,50.0,25.0

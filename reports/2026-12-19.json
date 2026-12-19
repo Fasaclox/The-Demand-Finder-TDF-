@@ -1,0 +1,1454 @@
+{
+  "date": "2026-12-19",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "top": [
+    {
+      "topic": "grow small business",
+      "core": "small business",
+      "key": "business small",
+      "score": 64.8,
+      "scores": {
+        "demand": 99.4,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 11,
+      "example_queries": [
+        "how to small business ideas",
+        "how to small business at home",
+        "how to grow small business",
+        "how to make small business",
+        "small business ideas for beginners",
+        "best small business for beginners"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "potty training guide for parents",
+      "core": "potty training guide for parents",
+      "key": "guide parent potty training",
+      "score": 64.0,
+      "scores": {
+        "demand": 80.0,
+        "intent": 100.0,
+        "product_fit": 40.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "potty training guide for parents",
+        "potty training guide for parents pdf"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "cat grooming",
+      "core": "cat grooming",
+      "key": "cat grooming",
+      "score": 63.8,
+      "scores": {
+        "demand": 96.1,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to cat grooming",
+        "cat grooming for beginners",
+        "cat grooming guide",
+        "cat grooming ideas"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "car repair",
+      "core": "car repair",
+      "key": "car repair",
+      "score": 63.6,
+      "scores": {
+        "demand": 95.4,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to car repair",
+        "car repair for beginners",
+        "car repair guide",
+        "car repair ideas"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
+      "links": []
+    },
+    {
+      "topic": "study skills guide",
+      "core": "study skills",
+      "key": "skill study",
+      "score": 63.6,
+      "scores": {
+        "demand": 87.1,
+        "intent": 100.0,
+        "product_fit": 40.0,
+        "evergreen": 50.0,
+        "breadth": 0.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "study skills guide",
+        "study skills guide pdf",
+        "study skills ideas"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "sourdough starter",
+      "core": "sourdough starter",
+      "key": "sourdough starter",
+      "score": 63.5,
+      "scores": {
+        "demand": 94.9,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to make sourdough starter",
+        "how to start sourdough starter",
+        "how to sourdough starter",
+        "how to sourdough starter for beginners",
+        "sourdough starter guide"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "home improvement",
+      "core": "home improvement",
+      "key": "home improvement",
+      "score": 63.3,
+      "scores": {
+        "demand": 94.3,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to home improvement",
+        "home improvement for beginners",
+        "diy home improvement for beginners",
+        "home improvement guide",
+        "home improvement ideas"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "wedding planner",
+      "core": "wedding planner",
+      "key": "planner wedding",
+      "score": 63.1,
+      "scores": {
+        "demand": 76.9,
+        "intent": 100.0,
+        "product_fit": 40.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to wedding planner",
+        "wedding planner ideas"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Planner + checklist pack (printable), with a timeline",
+      "links": []
+    },
+    {
+      "topic": "car service",
+      "core": "car service",
+      "key": "car service",
+      "score": 63.0,
+      "scores": {
+        "demand": 93.3,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to car service",
+        "how to car service at home",
+        "car service guide",
+        "car service ideas"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "bible study guide for beginners",
+      "core": "bible study",
+      "key": "bible study",
+      "score": 62.7,
+      "scores": {
+        "demand": 75.7,
+        "intent": 100.0,
+        "product_fit": 40.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "bible study guide for beginners",
+        "bible study guide for beginners pdf"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "bicycle repair",
+      "core": "bicycle repair",
+      "key": "bicycle repair",
+      "score": 62.4,
+      "scores": {
+        "demand": 91.2,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to bicycle repair",
+        "bicycle repair for beginners",
+        "bicycle repair guide"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
+      "links": []
+    },
+    {
+      "topic": "checklist for buying a house",
+      "core": "buying a house",
+      "key": "buying house",
+      "score": 62.0,
+      "scores": {
+        "demand": 73.2,
+        "intent": 100.0,
+        "product_fit": 40.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "step by step guide to buying a house",
+        "checklist for buying a house"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "bike repair guide pdf",
+      "core": "bike repair",
+      "key": "bike repair",
+      "score": 62.0,
+      "scores": {
+        "demand": 73.2,
+        "intent": 100.0,
+        "product_fit": 40.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to repair bike at home",
+        "bike repair guide pdf",
+        "diy bike repair guide"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
+      "links": []
+    },
+    {
+      "topic": "aquarium plants",
+      "core": "aquarium plants",
+      "key": "aquarium plant",
+      "score": 61.9,
+      "scores": {
+        "demand": 89.7,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to aquarium plants",
+        "aquarium plants for beginners",
+        "aquarium plant guide"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "aquarium for beginners uk",
+      "core": "aquarium",
+      "key": "aquarium",
+      "score": 61.7,
+      "scores": {
+        "demand": 89.0,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "aquarium for beginners uk",
+        "aquarium guide for beginners",
+        "aquarium ideas for beginners"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "home organization guide pdf",
+      "core": "home organization",
+      "key": "home organization",
+      "score": 61.7,
+      "scores": {
+        "demand": 89.0,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "home organization guide pdf",
+        "home organization ideas usa",
+        "home organization ideas 2026"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Idea book: 50+ ideas/projects with instructions and supply lists",
+      "links": []
+    },
+    {
+      "topic": "travel planning",
+      "core": "travel planning",
+      "key": "planning travel",
+      "score": 61.5,
+      "scores": {
+        "demand": 88.5,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to get into travel planning",
+        "what is travel planning",
+        "travel planning guide template",
+        "travel planning"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Planner + checklist pack (printable), with a timeline",
+      "links": []
+    },
+    {
+      "topic": "moving house with me",
+      "core": "moving house",
+      "key": "house moving",
+      "score": 61.5,
+      "scores": {
+        "demand": 88.5,
+        "intent": 75.0,
+        "product_fit": 40.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to do house moving",
+        "moving house guide uk",
+        "moving house guide checklist",
+        "moving house with me"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "car care",
+      "core": "car care",
+      "key": "car care",
+      "score": 61.5,
+      "scores": {
+        "demand": 88.2,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to car care",
+        "car care for beginners",
+        "car care guide",
+        "car care ideas"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn spanish",
+      "core": "learn spanish",
+      "key": "learn spanish",
+      "score": 61.3,
+      "scores": {
+        "demand": 79.5,
+        "intent": 100.0,
+        "product_fit": 40.0,
+        "evergreen": 50.0,
+        "breadth": 0.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "best way to learn spanish",
+        "learn spanish for beginners pdf",
+        "learn spanish guide pdf"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "sourdough bread",
+      "core": "sourdough bread",
+      "key": "bread sourdough",
+      "score": 60.5,
+      "scores": {
+        "demand": 85.1,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to sourdough bread",
+        "sourdough bread guide",
+        "sourdough bread ideas"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "laundry business guide",
+      "core": "laundry business",
+      "key": "business laundry",
+      "score": 60.1,
+      "scores": {
+        "demand": 83.8,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "laundry business for beginners",
+        "laundry business guide",
+        "laundry business ideas"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "home maintenance guide",
+      "core": "home maintenance",
+      "key": "home maintenance",
+      "score": 60.1,
+      "scores": {
+        "demand": 83.8,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "home maintenance for beginners",
+        "home maintenance guide"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "resume for beginners with no experience",
+      "core": "resume for beginners with no experience",
+      "key": "beginner experience no resume",
+      "score": 60.1,
+      "scores": {
+        "demand": 83.8,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "resume for beginners with no experience",
+        "resume for beginners with no experience template"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "dog training",
+      "core": "dog training",
+      "key": "dog training",
+      "score": 60.0,
+      "scores": {
+        "demand": 100.0,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 10,
+      "example_queries": [
+        "how to dog training",
+        "how to dog training at home",
+        "dog training for beginners",
+        "dog training for beginners at home",
+        "dog training guide",
+        "dog training guide pdf"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "canvas",
+      "core": "canva",
+      "key": "canva",
+      "score": 59.9,
+      "scores": {
+        "demand": 99.8,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 11,
+      "example_queries": [
+        "how to canvas",
+        "canva for beginners 2026",
+        "canva for beginners step by step",
+        "canva for beginners pdf",
+        "canva for beginners 2025",
+        "canva guide for beginners"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "journaling for beginners",
+      "core": "journaling",
+      "key": "journaling",
+      "score": 59.9,
+      "scores": {
+        "demand": 99.6,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 9,
+      "example_queries": [
+        "how to journaling for beginners",
+        "journaling for beginners pdf",
+        "journaling for beginners step by step",
+        "journaling for beginners ideas",
+        "journaling for beginners 2026",
+        "journaling guide for beginners"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "crochet for beginners",
+      "core": "crochet",
+      "key": "crochet",
+      "score": 59.8,
+      "scores": {
+        "demand": 99.3,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 8,
+      "example_queries": [
+        "beginners guide to crochet",
+        "step by step guide to crochet for beginners",
+        "how to crochet for beginners",
+        "crochet for beginners step by step",
+        "crochet guide for beginners",
+        "crochet guide pdf"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "knitting for beginners",
+      "core": "knitting",
+      "key": "knitting",
+      "score": 59.7,
+      "scores": {
+        "demand": 99.0,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 7,
+      "example_queries": [
+        "how to knitting for beginners",
+        "how to knitting for beginners step by step",
+        "knitting for beginners step by step",
+        "knitting guide for beginners",
+        "knitting guide pdf",
+        "knitting guide for beginners pdf"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start etsy shop",
+      "core": "etsy shop",
+      "key": "etsy shop",
+      "score": 59.7,
+      "scores": {
+        "demand": 99.0,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 11,
+      "example_queries": [
+        "how to start an etsy shop",
+        "how to shop etsy uk",
+        "how to shop etsy usa",
+        "how to start etsy shop",
+        "how to grow etsy shop",
+        "etsy shop ideas for beginners"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    }
+  ],
+  "per_market": {
+    "US": [
+      {
+        "topic": "grow small business",
+        "core": "small business",
+        "key": "business small",
+        "score": 64.8,
+        "scores": {
+          "demand": 99.4,
+          "intent": 100.0,
+          "product_fit": 20.0,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 11,
+        "example_queries": [
+          "how to small business ideas",
+          "how to small business at home",
+          "how to grow small business",
+          "how to make small business",
+          "small business ideas for beginners",
+          "best small business for beginners"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "potty training guide for parents",
+        "core": "potty training guide for parents",
+        "key": "guide parent potty training",
+        "score": 64.0,
+        "scores": {
+          "demand": 80.0,
+          "intent": 100.0,
+          "product_fit": 40.0,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 2,
+        "example_queries": [
+          "potty training guide for parents",
+          "potty training guide for parents pdf"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "cat grooming",
+        "core": "cat grooming",
+        "key": "cat grooming",
+        "score": 63.8,
+        "scores": {
+          "demand": 96.1,
+          "intent": 100.0,
+          "product_fit": 20.0,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to cat grooming",
+          "cat grooming for beginners",
+          "cat grooming guide",
+          "cat grooming ideas"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "car repair",
+        "core": "car repair",
+        "key": "car repair",
+        "score": 63.6,
+        "scores": {
+          "demand": 95.4,
+          "intent": 100.0,
+          "product_fit": 20.0,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to car repair",
+          "car repair for beginners",
+          "car repair guide",
+          "car repair ideas"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
+        "links": []
+      },
+      {
+        "topic": "study skills guide",
+        "core": "study skills",
+        "key": "skill study",
+        "score": 63.6,
+        "scores": {
+          "demand": 87.1,
+          "intent": 100.0,
+          "product_fit": 40.0,
+          "evergreen": 50.0,
+          "breadth": 0.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google"
+        ],
+        "query_count": 3,
+        "example_queries": [
+          "study skills guide",
+          "study skills guide pdf",
+          "study skills ideas"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "sourdough starter",
+        "core": "sourdough starter",
+        "key": "sourdough starter",
+        "score": 63.5,
+        "scores": {
+          "demand": 94.9,
+          "intent": 100.0,
+          "product_fit": 20.0,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "how to make sourdough starter",
+          "how to start sourdough starter",
+          "how to sourdough starter",
+          "how to sourdough starter for beginners",
+          "sourdough starter guide"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "home improvement",
+        "core": "home improvement",
+        "key": "home improvement",
+        "score": 63.3,
+        "scores": {
+          "demand": 94.3,
+          "intent": 100.0,
+          "product_fit": 20.0,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "how to home improvement",
+          "home improvement for beginners",
+          "diy home improvement for beginners",
+          "home improvement guide",
+          "home improvement ideas"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "wedding planner",
+        "core": "wedding planner",
+        "key": "planner wedding",
+        "score": 63.1,
+        "scores": {
+          "demand": 76.9,
+          "intent": 100.0,
+          "product_fit": 40.0,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 2,
+        "example_queries": [
+          "how to wedding planner",
+          "wedding planner ideas"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Planner + checklist pack (printable), with a timeline",
+        "links": []
+      },
+      {
+        "topic": "car service",
+        "core": "car service",
+        "key": "car service",
+        "score": 63.0,
+        "scores": {
+          "demand": 93.3,
+          "intent": 100.0,
+          "product_fit": 20.0,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to car service",
+          "how to car service at home",
+          "car service guide",
+          "car service ideas"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "bible study guide for beginners",
+        "core": "bible study",
+        "key": "bible study",
+        "score": 62.7,
+        "scores": {
+          "demand": 75.7,
+          "intent": 100.0,
+          "product_fit": 40.0,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 2,
+        "example_queries": [
+          "bible study guide for beginners",
+          "bible study guide for beginners pdf"
+        ],
+        "product_queries": [],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      }
+    ],
+    "UK": []
+  },
+  "spikes": [
+    {
+      "market": "US",
+      "query": "posiciones de manchester city contra hull city",
+      "traffic": 2000,
+      "url": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17657315/manchester-city-vs-hull-city-premier-league-equipo-fecha-hora-y-tv-en-vivo"
+    },
+    {
+      "market": "US",
+      "query": "faizon brandon",
+      "traffic": 1000,
+      "url": "https://247sports.com/college/tennessee/article/tennessee-football-whats-next-for-vols-freshman-qb-after-season-ending-knee-injury-294540317/"
+    },
+    {
+      "market": "UK",
+      "query": "mark chapman",
+      "traffic": 1000,
+      "url": "https://www.mirror.co.uk/sport/football/news/mark-chapman-wife-kelly-cates-37990131"
+    },
+    {
+      "market": "US",
+      "query": "taylor sheridan new streaming show",
+      "traffic": 500,
+      "url": "https://slate.com/culture/2026/12/tulsa-king-frisco-yellowstone-landman-1923-taylor-sheridan-tv-shows.html"
+    },
+    {
+      "market": "US",
+      "query": "naia football championship",
+      "traffic": 500,
+      "url": "https://www.naia.org/news/football/know-before-you-go-2026-naia-football-national-championship-game-in-fort-worth/"
+    },
+    {
+      "market": "US",
+      "query": "cortland football",
+      "traffic": 500,
+      "url": "https://sports.yahoo.com/college-football/articles/where-watch-cortland-vs-baldwin-085001672.html"
+    },
+    {
+      "market": "UK",
+      "query": "andy robertson",
+      "traffic": 500,
+      "url": "https://www.skysports.com/football/news/13624521/were-liverpool-too-quick-moving-andy-robertson-on-with-milos-kerkez-still-struggling-to-convince-at-anfield"
+    },
+    {
+      "market": "US",
+      "query": "virgil van dijk",
+      "traffic": 200,
+      "url": "https://www.nytimes.com/athletic/7872892/2026/12/18/van-dijk-injury-liverpool-tottenham-gravenberch/"
+    },
+    {
+      "market": "UK",
+      "query": "milos kerkez",
+      "traffic": 200,
+      "url": "https://www.teamtalk.com/liverpool/stephen-warnock-in-love-lewis-hall-reds"
+    },
+    {
+      "market": "UK",
+      "query": "mateus fernandes",
+      "traffic": 200,
+      "url": "https://www.espn.co.uk/football/story/_/id/50818820/roberto-de-zerbi-mateus-fernandes-tottenham"
+    },
+    {
+      "market": "UK",
+      "query": "spurs game",
+      "traffic": 200,
+      "url": "https://www.nytimes.com/athletic/7874562/2026/12/19/chicago-bulls-spurs-nba-score/"
+    },
+    {
+      "market": "UK",
+      "query": "itunes removes bbc criticism song",
+      "traffic": 200,
+      "url": "https://www.telegraph.co.uk/news/2026/12/19/anti-bbc-christmas-song-removed-from-itunes/"
+    }
+  ],
+  "reddit_questions": [],
+  "stats": {
+    "signals_suggest_US": 4274,
+    "signals_trends_US": 10,
+    "signals_suggest_UK": 0,
+    "signals_trends_UK": 10,
+    "signals_reddit_UK": 0,
+    "signals_reddit_global": 0,
+    "excluded_health": 94,
+    "excluded_noise": 36,
+    "excluded_money": 48,
+    "too_generic": 6,
+    "topics_found": 3015,
+    "topics_ranked": 545,
+    "http_calls": 1740,
+    "http_failures": 1239
+  }
+}
