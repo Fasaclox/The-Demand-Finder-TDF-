@@ -1,0 +1,134 @@
+# General settings for the demand finder.
+
+# Niches to probe. These are combined with category_seeds in seeds.yaml.
+# Add or remove freely. Health and money are left out on purpose.
+niches:
+  en:
+    - gardening
+    - vegetable garden
+    - houseplants
+    - composting
+    - home organization
+    - decluttering
+    - cleaning
+    - laundry
+    - home repair
+    - woodworking
+    - meal prep
+    - baking
+    - sourdough
+    - canning
+    - puppy training
+    - dog training
+    - cat care
+    - chickens
+    - aquarium
+    - toddler activities
+    - homeschooling
+    - potty training
+    - wedding planning
+    - party planning
+    - travel planning
+    - camping
+    - road trip
+    - crochet
+    - knitting
+    - sewing
+    - cricut
+    - drawing
+    - photography
+    - learn spanish
+    - study tips
+    - resume
+    - job interview
+    - excel
+    - chatgpt
+    - canva
+    - etsy shop
+    - small business
+    - productivity
+    - journaling
+    - moving house
+    - car maintenance
+    - bike repair
+    - fishing
+    - chess
+    - genealogy
+  de: [garten, zimmerpflanzen, aufräumen, putzen, hundeerziehung, backen, nähen, häkeln, hochzeit planen, camping, reiseplanung]
+  fr: [jardinage, plantes d'intérieur, rangement, ménage, éducation chien, pâtisserie, couture, crochet, organisation mariage, camping]
+  es: [jardineria, plantas de interior, organizar casa, limpieza, adiestramiento perro, reposteria, costura, ganchillo, organizar boda, camping]
+  it: [giardinaggio, piante da appartamento, organizzare casa, pulizie, addestramento cane, pasticceria, cucito, uncinetto, organizzare matrimonio, campeggio]
+  nl: [tuinieren, kamerplanten, opruimen, schoonmaken, hond trainen, bakken, naaien, haken, bruiloft plannen, kamperen]
+
+# Subreddits scanned for every market (market-specific ones live in markets.yaml).
+reddit:
+  subreddits:
+    - NoStupidQuestions
+    - HomeImprovement
+    - DIY
+    - gardening
+    - houseplants
+    - Cooking
+    - Baking
+    - Parenting
+    - dogs
+    - puppy101
+    - cats
+    - declutter
+    - CleaningTips
+    - organization
+    - weddingplanning
+    - travel
+    - camping
+    - crochet
+    - sewing
+    - learnprogramming
+    - excel
+    - GetStudying
+    - jobs
+    - Etsy
+  min_score: 5          # ignore posts with fewer upvotes than this
+  per_sub_limit: 50
+
+# Topics that match these words are dropped everywhere.
+exclude:
+  health:
+    [health, healthy, doctor, disease, symptom, symptoms, cancer, diabetes, pain, ache, anxiety, depression,
+     adhd, autism, therapy, medication, medicine, pill, pills, supplement, supplements, vitamin, vitamins,
+     weight loss, lose weight, diet, keto, fasting, calories, hair loss, hair growth, acne, eczema, psoriasis,
+     skin, rash, pregnant, pregnancy, fertility, ivf, menopause, period, cholesterol, blood pressure,
+     covid, flu, cold sore, infection, std, allergy, allergies, sleep apnea, insomnia, migraine, headache,
+     teeth, tooth, dentist, gut, bloating, constipation, diarrhea, nausea, cough, fever, injury, surgery,
+     mental health, ozempic, wegovy, semaglutide, steroid, testosterone, hormone, cbd]
+  money:
+    [money, finance, financial, invest, investing, investment, stocks, crypto, bitcoin, ethereum,
+     trading, forex, stock market, loan, loans, mortgage, credit, debt, budget, budgeting, tax, taxes, irs, hmrc,
+     pension, retirement, 401k, isa, savings, bank, banking, insurance, make money, earn money,
+     side hustle, passive income, get rich, lottery, betting, gambling, casino, payday, benefits,
+     universal credit, salary, refinance, stimulus]
+  # Noise from trending feeds: news, sport results, celebrities, politics.
+  noise:
+    [vs, score, live, stream, lineup, election, president, trump, biden, starmer, parliament, senate,
+     killed, dies, dead, death, arrested, shooting, crash, weather, earthquake, storm, net worth, age,
+     wife, husband, girlfriend, boyfriend, porn, onlyfans, nfl, nba, premier league, fixtures,
+     results, today, tonight, tickets, near me, login, sign in, app download, stock price, gift card balance,
+     tracking, customer service, phone number, opening hours, hours]
+
+# Suggestion collection limits (per market).
+collect:
+  alphabet_expand_top: 10   # how many intent seeds get a..z expansion
+  youtube: true             # also query YouTube suggestions
+  request_delay: 0.35       # seconds between calls to Google suggest
+  probe_top_topics: 40      # how many top topics get the pdf/guide/template probe
+
+# Score weights (they are normalised, so only the ratios matter).
+weights:
+  demand: 0.30        # how many distinct queries, and how high they rank in suggestions
+  intent: 0.20        # "how to / best / fix / guide" style buying intent
+  product_fit: 0.25   # people search for a pdf/guide/checklist/template version
+  evergreen: 0.15     # keeps showing up day after day (from data/history.csv)
+  breadth: 0.10       # seen across several sources and markets
+
+report:
+  top_n: 30
+  min_queries: 2      # a topic needs at least this many sightings (query x source x market) to rank

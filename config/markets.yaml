@@ -1,0 +1,99 @@
+# Markets the demand finder scans.
+# Turn a country on by setting `enabled: true`. Each market needs:
+#   hl      - language code for Google suggestions
+#   gl      - country code for Google suggestions
+#   trends  - geo code for the Google Trends daily RSS feed
+#   seeds   - which seed set in config/seeds.yaml to use (by language)
+#   reddit  - extra subreddits that are local to this market (optional)
+
+markets:
+  US:
+    name: United States
+    enabled: true
+    hl: en
+    gl: us
+    trends: US
+    seeds: en
+    reddit: []
+  UK:
+    name: United Kingdom
+    enabled: true
+    hl: en
+    gl: gb
+    trends: GB
+    seeds: en
+    reddit: [AskUK, DIYUK, GardeningUK, CasualUK]
+
+  # ---- Europe (ready, switched off) ----
+  IE:
+    name: Ireland
+    enabled: false
+    hl: en
+    gl: ie
+    trends: IE
+    seeds: en
+    reddit: [ireland]
+  DE:
+    name: Germany
+    enabled: false
+    hl: de
+    gl: de
+    trends: DE
+    seeds: de
+    reddit: [de, Garten]
+  AT:
+    name: Austria
+    enabled: false
+    hl: de
+    gl: at
+    trends: AT
+    seeds: de
+    reddit: [Austria]
+  FR:
+    name: France
+    enabled: false
+    hl: fr
+    gl: fr
+    trends: FR
+    seeds: fr
+    reddit: [france]
+  ES:
+    name: Spain
+    enabled: false
+    hl: es
+    gl: es
+    trends: ES
+    seeds: es
+    reddit: [spain]
+  IT:
+    name: Italy
+    enabled: false
+    hl: it
+    gl: it
+    trends: IT
+    seeds: it
+    reddit: [italy]
+  NL:
+    name: Netherlands
+    enabled: false
+    hl: nl
+    gl: nl
+    trends: NL
+    seeds: nl
+    reddit: [thenetherlands]
+  SE:
+    name: Sweden
+    enabled: false
+    hl: sv
+    gl: se
+    trends: SE
+    seeds: en   # many Swedes search in English too; add a 'sv' seed set for native queries
+    reddit: [sweden]
+  PL:
+    name: Poland
+    enabled: false
+    hl: pl
+    gl: pl
+    trends: PL
+    seeds: en   # add a 'pl' seed set for native queries
+    reddit: [Polska]

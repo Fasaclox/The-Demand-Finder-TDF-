@@ -1,0 +1,146 @@
+# Seed phrases per language.
+#
+# intent_seeds   - problem/"buying intent" openers. Each is sent to Google and
+#                  YouTube suggestions, and the top ones are expanded a..z
+#                  ("how to get rid of a", "how to get rid of b", ...).
+# category_seeds - openers combined with the niches in settings.yaml
+#                  ("how to <niche>", "best <niche> for").
+# product_probes - suffixes used to test whether people look for a
+#                  downloadable answer ("<topic> pdf", "<topic> checklist").
+# free_markers   - words that show people expect the answer for free.
+# strip_prefixes - removed from a query to get its core topic.
+
+en:
+  intent_seeds:
+    - how to get rid of
+    - how to fix
+    - how to stop
+    - how to make
+    - how to clean
+    - how to grow
+    - how to train
+    - how to start
+    - how to plan
+    - how to learn
+    - how to organize
+    - how to build
+    - how to choose
+    - best way to
+    - beginners guide to
+    - step by step guide to
+    - checklist for
+    - ideas for
+    - what to do when
+    - why does my
+    - why is my
+    - can i
+    - tips for
+  category_seeds:
+    - "how to {niche}"
+    - "{niche} for beginners"
+    - "{niche} guide"
+    - "{niche} ideas"
+  product_probes:
+    - pdf
+    - guide
+    - checklist
+    - template
+    - printable
+    - workbook
+    - planner
+    - book
+  free_markers: [free, "free pdf", "free printable", download]
+  strip_prefixes:
+    - how to get rid of
+    - how to fix
+    - how to stop
+    - how to make
+    - how to clean
+    - how to grow
+    - how to train
+    - how to start
+    - how to plan
+    - how to learn
+    - how to organize
+    - how to build
+    - how to choose
+    - how to
+    - how do i
+    - how do you
+    - how can i
+    - best way to
+    - the best way to
+    - beginners guide to
+    - beginner's guide to
+    - step by step guide to
+    - checklist for
+    - ideas for
+    - what to do when
+    - what to do if
+    - why does my
+    - why is my
+    - why do my
+    - can i
+    - tips for
+    - best
+    - easy
+    - diy
+  strip_suffixes:
+    - for beginners
+    - step by step
+    - at home
+    - fast
+    - quickly
+    - naturally
+    - near me
+    - uk
+    - usa
+    - "2025"
+    - "2026"
+    - "2027"
+    - pdf
+    - guide
+    - ideas
+    - checklist
+    - template
+    - printable
+
+de:
+  intent_seeds: [wie bekomme ich, wie entferne ich, wie reinige ich, wie repariere ich, wie pflanze ich, wie lerne ich, wie plane ich, anleitung für, checkliste für, ideen für, tipps für, was tun wenn, warum ist mein]
+  category_seeds: ["{niche} anleitung", "{niche} für anfänger", "{niche} ideen"]
+  product_probes: [pdf, anleitung, checkliste, vorlage, zum ausdrucken, buch, planer]
+  free_markers: [kostenlos, gratis, download]
+  strip_prefixes: [wie bekomme ich, wie entferne ich, wie reinige ich, wie repariere ich, wie pflanze ich, wie lerne ich, wie plane ich, anleitung für, checkliste für, ideen für, tipps für, was tun wenn, warum ist mein, wie]
+  strip_suffixes: [für anfänger, pdf, anleitung, ideen, checkliste, vorlage]
+
+fr:
+  intent_seeds: [comment se débarrasser de, comment réparer, comment nettoyer, comment faire pousser, comment apprendre, comment organiser, comment planifier, guide pour, checklist pour, idées pour, astuces pour, que faire quand, pourquoi mon]
+  category_seeds: ["{niche} guide", "{niche} débutant", "idées {niche}"]
+  product_probes: [pdf, guide, checklist, modèle, à imprimer, livre, planner]
+  free_markers: [gratuit, télécharger]
+  strip_prefixes: [comment se débarrasser de, comment réparer, comment nettoyer, comment faire pousser, comment apprendre, comment organiser, comment planifier, guide pour, checklist pour, idées pour, astuces pour, que faire quand, pourquoi mon, comment]
+  strip_suffixes: [débutant, pdf, guide, idées]
+
+es:
+  intent_seeds: [como eliminar, como arreglar, como limpiar, como cultivar, como aprender, como organizar, como planificar, guia para, checklist para, ideas para, consejos para, que hacer cuando, por que mi]
+  category_seeds: ["{niche} guia", "{niche} para principiantes", "ideas {niche}"]
+  product_probes: [pdf, guia, checklist, plantilla, para imprimir, libro, planner]
+  free_markers: [gratis, descargar]
+  strip_prefixes: [como eliminar, como arreglar, como limpiar, como cultivar, como aprender, como organizar, como planificar, guia para, checklist para, ideas para, consejos para, que hacer cuando, por que mi, como]
+  strip_suffixes: [para principiantes, pdf, guia, ideas]
+
+it:
+  intent_seeds: [come eliminare, come riparare, come pulire, come coltivare, come imparare, come organizzare, come pianificare, guida per, checklist per, idee per, consigli per, cosa fare quando, perché il mio]
+  category_seeds: ["{niche} guida", "{niche} per principianti", "idee {niche}"]
+  product_probes: [pdf, guida, checklist, modello, da stampare, libro, planner]
+  free_markers: [gratis, scaricare]
+  strip_prefixes: [come eliminare, come riparare, come pulire, come coltivare, come imparare, come organizzare, come pianificare, guida per, checklist per, idee per, consigli per, cosa fare quando, perché il mio, come]
+  strip_suffixes: [per principianti, pdf, guida, idee]
+
+nl:
+  intent_seeds: [hoe kom ik af van, hoe repareer ik, hoe maak ik schoon, hoe kweek ik, hoe leer ik, hoe organiseer ik, hoe plan ik, handleiding voor, checklist voor, ideeën voor, tips voor, wat te doen als, waarom is mijn]
+  category_seeds: ["{niche} handleiding", "{niche} voor beginners", "{niche} ideeën"]
+  product_probes: [pdf, handleiding, checklist, sjabloon, printable, boek, planner]
+  free_markers: [gratis, downloaden]
+  strip_prefixes: [hoe kom ik af van, hoe repareer ik, hoe maak ik schoon, hoe kweek ik, hoe leer ik, hoe organiseer ik, hoe plan ik, handleiding voor, checklist voor, ideeën voor, tips voor, wat te doen als, waarom is mijn, hoe]
+  strip_suffixes: [voor beginners, pdf, handleiding, ideeën]
