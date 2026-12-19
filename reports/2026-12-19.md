@@ -8,53 +8,56 @@ Markets: United States (US), United Kingdom (UK). Health and money topics are fi
 
 | # | Topic | Score | Demand | Intent | Product fit | Evergreen | Markets | Example searches | PDF angle |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | **gardening guide** | **84** | 99 | 100 | 98 | 50 | UK, US | gardening for beginners pdf; gardening for beginners uk; gardening guide for beginners | Beginner's step-by-step guide with a 30-day practice plan |
-| 2 | **laundry guide** | **83** | 99 | 100 | 92 | 50 | UK, US | laundry guide for beginners; how to do laundry for beginners pdf; laundry guide printable | Beginner's step-by-step guide with a 30-day practice plan |
-| 3 | **decluttering guide** | **82** | 96 | 100 | 93 | 50 | UK, US | decluttering step by step; decluttering guide pdf; decluttering guide step by step | Beginner's step-by-step guide with a 30-day practice plan |
-| 4 | **vegetable garden guide** | **80** | 99 | 100 | 82 | 50 | UK, US | vegetable garden for beginners pdf; vegetable garden guide pdf; vegetable garden ideas at home | Beginner's step-by-step guide with a 30-day practice plan |
-| 5 | **home organization guide** | **80** | 91 | 100 | 90 | 50 | UK, US | home organization guide pdf; home organization ideas 2026 | Idea book: 50+ ideas/projects with instructions and supply lists |
-| 6 | **house plant guide** | **78** | 90 | 100 | 86 | 50 | UK, US | house plant guide for beginners; house plant guide uk | Beginner's step-by-step guide with a 30-day practice plan |
-| 7 | **grow taller** | **76** | 94 | 100 | 62 | 50 | UK, US | how to grow taller | Beginner's step-by-step guide with a 30-day practice plan |
-| 8 | **composting guide** | **75** | 100 | 100 | 59 | 50 | UK, US | composting for beginners at home; composting for beginners pdf; composting for beginners uk | Beginner's step-by-step guide with a 30-day practice plan |
-| 9 | **get rid of dandruff** | **70** | 95 | 100 | 38 | 50 | UK, US | how to get rid of dandruff; how to get rid of dandruff fast | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 10 | **best houseplants for beginners** | **68** | 95 | 100 | 38 | 50 | UK, US | best houseplants for beginners; easy houseplants for beginners; houseplant guide pdf | Beginner's step-by-step guide with a 30-day practice plan |
-| 11 | **fix eye bags** | **64** | 96 | 100 | 12 | 50 | UK, US | how to get rid of eye bags; how to fix eye bags | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 12 | **fix stick drift ps5** | **64** | 96 | 100 | 12 | 50 | UK, US | how to fix stick drift ps5; how to fix ps5 stick drift | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 13 | **fix broken zipper** | **61** | 96 | 100 | 0 | 50 | UK, US | how to fix a broken zipper; how to fix broken zipper | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 14 | **fix neck hump** | **61** | 94 | 100 | 0 | 50 | UK, US | how to get rid of neck hump; how to fix neck hump | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 15 | **clean cast iron skillet** | **60** | 93 | 100 | 0 | 50 | UK, US | how to clean cast iron skillet; how to clean a cast iron skillet | Beginner's step-by-step guide with a 30-day practice plan |
-| 16 | **fix posture** | **60** | 92 | 100 | 0 | 50 | UK, US | how to fix posture; how to fix your posture | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 17 | **fix a stuffy nose** | **60** | 92 | 100 | 0 | 50 | UK, US | how to get rid of a stuffy nose; how to get rid of stuffy nose; how to fix a stuffy nose | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 18 | **fix zipper** | **60** | 92 | 100 | 0 | 50 | UK, US | how to fix a zipper; how to fix zipper | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 19 | **get rid of double chin** | **60** | 92 | 100 | 0 | 50 | UK, US | how to get rid of double chin; how to get rid of double chin fast | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 20 | **get rid of blackheads** | **60** | 92 | 100 | 0 | 50 | UK, US | how to get rid of blackheads | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 21 | **fix a sore throat** | **60** | 100 | 100 | 0 | 50 | UK, US | how to get rid of a sore throat; how to fix a sore throat; how to get rid of sore throat | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 22 | **fix bags under eyes** | **60** | 100 | 100 | 0 | 50 | UK, US | how to get rid of bags under eyes; how to get rid of under eye bags; how to fix bags under eyes | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 23 | **fix vertigo** | **60** | 99 | 100 | 0 | 50 | UK, US | how to get rid of vertigo; how to get rid of vertigo fast; how to fix vertigo at home | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 24 | **get rid of fruit flies** | **60** | 90 | 100 | 0 | 50 | UK, US | how to get rid of fruit flies | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 25 | **get rid of roaches** | **60** | 90 | 100 | 0 | 50 | UK, US | how to get rid of roaches; how to get rid of roaches fast | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 26 | **make slime** | **60** | 90 | 100 | 0 | 50 | UK, US | how to make slime | Beginner's step-by-step guide with a 30-day practice plan |
-| 27 | **fix xbox controller stick drift** | **60** | 99 | 100 | 0 | 50 | UK, US | how to get rid of xbox controller stick drift; how to fix stick drift on xbox controller; how to fix xbox controller stick drift | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 28 | **fix uti** | **60** | 98 | 100 | 0 | 50 | UK, US | how to get rid of uti; how to get rid of uti fast; how to fix uti | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 29 | **fix dark circles under eyes** | **59** | 98 | 100 | 0 | 50 | UK, US | how to get rid of dark circles under eyes; how to fix dark circles under eyes; how to get rid of under eye dark circles | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 30 | **get rid of kidney stones** | **59** | 98 | 100 | 0 | 50 | UK, US | how to get rid of kidney stones; how to get rid of kidney stones fast; how to get rid of kidney stones naturally | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
+| 1 | **what to do when bored** | **87** | 99 | 100 | 100 | 50 | UK, US | what to do when bored; what to do when you are bored at home; what to do when your bored | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
+| 2 | **learn japanese** | **87** | 99 | 100 | 98 | 50 | UK, US | how to learn japanese; how to learn japanese by yourself; how to learn japanese fast | Beginner's step-by-step guide with a 30-day practice plan |
+| 3 | **learn korean** | **86** | 99 | 100 | 98 | 50 | UK, US | how to learn korean; how to learn korean fast; how to learn korean by yourself | Beginner's step-by-step guide with a 30-day practice plan |
+| 4 | **start knitting** | **86** | 100 | 100 | 95 | 50 | UK, US | knitting for beginners step by step; knitting guide for beginners; knitting guide pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 5 | **plan wedding** | **86** | 99 | 100 | 96 | 50 | UK, US | how to plan a wedding; how to plan for a wedding; how to plan my own wedding | Beginner's step-by-step guide with a 30-day practice plan |
+| 6 | **learn guitar** | **86** | 99 | 100 | 96 | 50 | UK, US | how to learn guitar; how to learn guitar by yourself; how to learn guitar at home | Beginner's step-by-step guide with a 30-day practice plan |
+| 7 | **camping for beginners** | **86** | 98 | 100 | 97 | 50 | UK, US | checklist for camping; camping for beginners checklist; camping for beginners uk | Beginner's step-by-step guide with a 30-day practice plan |
+| 8 | **learn chess** | **86** | 100 | 94 | 99 | 50 | UK, US | how to learn chess; chess for beginners pdf; chess guide for beginners | Beginner's step-by-step guide with a 30-day practice plan |
+| 9 | **drawing guide** | **85** | 99 | 91 | 97 | 50 | UK, US | ideas for drawing; drawing for beginners step by step; drawing for beginners pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 10 | **sourdough guide** | **84** | 99 | 100 | 98 | 50 | UK, US | beginners guide to sourdough; sourdough for beginners guide; sourdough for beginners step by step | Beginner's step-by-step guide with a 30-day practice plan |
+| 11 | **gardening guide** | **84** | 99 | 100 | 98 | 50 | UK, US | gardening for beginners pdf; gardening for beginners uk; gardening guide for beginners | Beginner's step-by-step guide with a 30-day practice plan |
+| 12 | **baking for beginners** | **84** | 98 | 100 | 99 | 50 | UK, US | baking for beginners pdf; baking guide for beginners; baking guide for beginners pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 13 | **clean washing machine** | **84** | 99 | 100 | 88 | 50 | UK, US | how to clean washing machine; how to clean a washing machine; how to clean your washing machine | Beginner's step-by-step guide with a 30-day practice plan |
+| 14 | **excel guide** | **84** | 100 | 100 | 96 | 50 | UK, US | excel for beginners pdf; excel guide for beginners; excel guide pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 15 | **canva for beginners** | **84** | 100 | 100 | 96 | 50 | UK, US | canva for beginners 2026; canva for beginners step by step; canva for beginners pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 16 | **journaling guide** | **84** | 100 | 100 | 95 | 50 | UK, US | journaling for beginners pdf; journaling for beginners step by step; journaling for beginners ideas | Beginner's step-by-step guide with a 30-day practice plan |
+| 17 | **cricut guide** | **83** | 99 | 100 | 95 | 50 | UK, US | cricut for beginners pdf; cricut for beginners uk; cricut guide for beginners | Beginner's step-by-step guide with a 30-day practice plan |
+| 18 | **sewing guide** | **83** | 99 | 100 | 93 | 50 | UK, US | sewing for beginners pdf; sewing guide for beginners; sewing guide pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 19 | **resume guide** | **83** | 98 | 100 | 95 | 50 | UK, US | how to build a resume; resume for beginners template; resume for beginners pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 20 | **homeschooling guide** | **83** | 97 | 100 | 94 | 50 | UK, US | homeschooling guide for beginners; homeschooling guide uk; homeschooling guide pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 21 | **plan for a funeral** | **83** | 96 | 100 | 96 | 50 | UK, US | how to plan for a funeral; how to plan my own funeral; how to plan your own funeral checklist | Beginner's step-by-step guide with a 30-day practice plan |
+| 22 | **start reading the bible** | **83** | 92 | 100 | 100 | 50 | UK, US | how to start reading the bible; beginners guide to reading the bible | Beginner's step-by-step guide with a 30-day practice plan |
+| 23 | **dog training guide** | **83** | 100 | 100 | 91 | 50 | UK, US | dog training for beginners; dog training for beginners at home; dog training guide pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 24 | **event planning guide** | **82** | 98 | 100 | 92 | 50 | UK, US | event planning for beginners; event planning guide; event planning guide template | Planner + checklist pack (printable), with a timeline |
+| 25 | **crochet guide** | **82** | 100 | 100 | 90 | 50 | UK, US | beginners guide to crochet; step by step guide to crochet for beginners; crochet for beginners step by step | Beginner's step-by-step guide with a 30-day practice plan |
+| 26 | **meal prep guide** | **82** | 99 | 100 | 91 | 50 | UK, US | meal prep for beginners pdf; easy meal prep for beginners; meal prep guide pdf | Beginner's step-by-step guide with a 30-day practice plan |
+| 27 | **laundry guide** | **82** | 98 | 100 | 92 | 50 | UK, US | laundry guide for beginners; how to do laundry for beginners pdf; laundry guide printable | Beginner's step-by-step guide with a 30-day practice plan |
+| 28 | **study skills guide** | **82** | 99 | 100 | 91 | 50 | UK, US | study skills guide; study skills guide pdf; study skills ideas | Beginner's step-by-step guide with a 30-day practice plan |
+| 29 | **wedding planning guide** | **82** | 99 | 100 | 89 | 50 | UK, US | checklist for wedding planning; wedding planning guide for beginners; wedding planning guide pdf | Planner + checklist pack (printable), with a timeline |
+| 30 | **spanish study guide** | **82** | 91 | 100 | 99 | 50 | UK, US | study spanish guide; spanish study guide pdf; spanish study guide for beginners | Beginner's step-by-step guide with a 30-day practice plan |
 
 ## What people want to download
 
 Product-style searches Google suggests for the top topics (free ones marked).
 
+- **what to do when bored**: bored pdf; boredom pdf; bored pile pdf; bored panda pdf; bored of lunch pdf; bored felicita sala pdf
+- **learn japanese**: japanese pdf; japanese pdf learning; japanese pdf free download *(free)*; japanese pdf translate to english; japanese pdf for beginners; japanese pdf to english
+- **learn korean**: korean pdf; korean pdf workbook; korean pdf for beginners; korean pdf learning; korean pdf book; korean pdf textbook
+- **start knitting**: knitting pdf; knitting pdf free download *(free)*; knitting pdf book; knitting pdf patterns; pdf knitting patterns free download *(free)*; pdf knitting patterns free *(free)*
+- **plan wedding**: wedding pdf; wedding pdf invitation; wedding pdf free download *(free)*; wedding pdf download *(free)*; wedding pdf card; wedding pdf design
+- **learn guitar**: guitar pdf; guitar pdf free *(free)*; guitar pdf for beginners; guitar pdf books; guitar pdf notes; guitar pdf templates
+- **camping for beginners**: camping pdf; pdf camping checklist; pdf camping list; pdf camping trip; camping knots pdf; camping knots pdf free download *(free)*
+- **learn chess**: chess pdf; chess pdf books; chess pdf for beginners; chess pdf openings; chess pdfcoffee; chess pdf book for beginners
+- **drawing guide**: drawing pdf; drawing pdf free *(free)*; drawing pdf for kids; drawing pdf book; drawing pdf for kids free *(free)*; drawing pdf file download *(free)*
+- **sourdough guide**: sourdough pdf; sourdough pdf free download *(free)*; sourdough pdf book; sourdough pdf for beginners; sourdough pdf guide; sourdough pdf recipe
 - **gardening guide**: gardening pdf; gardening pdf free download *(free)*; gardening pdf books; gardening pdf notes; gardening vocabulary pdf; kitchen gardening pdf
-- **laundry guide**: laundry pdf; laundry pdf notes; pdf laundry symbols; laundry guide pdf free download *(free)*; laundry guide pdf; laundry symbols pdf free download *(free)*
-- **decluttering guide**: decluttering pdf; decluttering checklist pdf free download *(free)*; decluttering checklist pdf; decluttering list pdf; decluttering roadmap pdf; decluttering guide pdf
-- **vegetable garden guide**: vegetable garden pdf; vegetable garden layout pdf; vegetable garden planner pdf; grandma's vegetable garden pdf; vegetable garden guide pdf; vegetable garden layout pdf free download *(free)*
-- **home organization guide**: home organization checklist pdf; home organization guide pdf; home organization categories pdf; home organization journal pdf; home organization labels list pdf; habit nest home organization pdf
-- **house plant guide**: house plant pdf; house plant book pdf; house plant care pdf; house plant care guide pdf; practical house plant book pdf; house plant guide
-- **grow taller**: taller pdf; pdf taller de ciencias 1; taller gasometria pdf; certificado taller pdf; taller hemodinamico pdf; taller ansiedad pdf
-- **composting guide**: composting pdf; composting pdf free download *(free)*; composting pdf notes; composting pdf download *(free)*; bokashi composting pdf; bio composting pdf
-- **get rid of dandruff**: dandruff pdf; dandruff treatment pdf; dandruff research pdf; dandruff guidelines; dandruff guide; dandruff treatment guidelines
-- **best houseplants for beginners**: houseplants pdf; crocheted houseplants pdf; houseplants for dummies pdf; houseplants guide; repotting houseplants guide; sick houseplants guide
-- **fix eye bags**: cat's eye book bags
-- **fix stick drift ps5**: ps5 stick drift repair guide
+- **baking for beginners**: baking pdf; baking pdf books; baking pdf notes; baking pdf recipes; professional baking pdf; baking yesteryear pdf
+- **clean washing machine**: washing machine pdf; washing machine guide; washing machine guide symbols; washing machine guidelines; washing machine guide saddle; washing machine guide reddit
+- **excel guide**: excel pdf; excel pdf cheat sheet; excel pdf book; excel pdf notes; excel pdf çevirme; excel pdf download free *(free)*
+- **canva for beginners**: canva pdf; canva pdf compressor; canva pdf merger; canva guides; canva guidelines; canva guides and rulers
 
 ## New problems found (outside the niche list)
 
@@ -62,92 +65,86 @@ Found through open problem searches ("how to get rid of...", "why does my...", "
 
 | # | Topic | Score | Product fit | Markets | Example searches | PDF angle |
 |---|---|---|---|---|---|---|
-| 1 | **grow taller** | 76 | 62 | UK, US | how to grow taller | Beginner's step-by-step guide with a 30-day practice plan |
-| 2 | **get rid of dandruff** | 70 | 38 | UK, US | how to get rid of dandruff; how to get rid of dandruff fast | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 3 | **fix eye bags** | 64 | 12 | UK, US | how to get rid of eye bags; how to fix eye bags | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 4 | **fix stick drift ps5** | 64 | 12 | UK, US | how to fix stick drift ps5; how to fix ps5 stick drift | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 5 | **fix broken zipper** | 61 | 0 | UK, US | how to fix a broken zipper; how to fix broken zipper | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 6 | **fix neck hump** | 61 | 0 | UK, US | how to get rid of neck hump; how to fix neck hump | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 7 | **clean cast iron skillet** | 60 | 0 | UK, US | how to clean cast iron skillet; how to clean a cast iron skillet | Beginner's step-by-step guide with a 30-day practice plan |
-| 8 | **fix posture** | 60 | 0 | UK, US | how to fix posture; how to fix your posture | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 9 | **fix a stuffy nose** | 60 | 0 | UK, US | how to get rid of a stuffy nose; how to get rid of stuffy nose; how to fix a stuffy nose | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 10 | **fix zipper** | 60 | 0 | UK, US | how to fix a zipper; how to fix zipper | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 11 | **get rid of double chin** | 60 | 0 | UK, US | how to get rid of double chin; how to get rid of double chin fast | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 12 | **get rid of blackheads** | 60 | 0 | UK, US | how to get rid of blackheads | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 13 | **fix a sore throat** | 60 | 0 | UK, US | how to get rid of a sore throat; how to fix a sore throat; how to get rid of sore throat | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 14 | **fix bags under eyes** | 60 | 0 | UK, US | how to get rid of bags under eyes; how to get rid of under eye bags; how to fix bags under eyes | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 15 | **fix vertigo** | 60 | 0 | UK, US | how to get rid of vertigo; how to get rid of vertigo fast; how to fix vertigo at home | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 16 | **get rid of fruit flies** | 60 | 0 | UK, US | how to get rid of fruit flies | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 17 | **get rid of roaches** | 60 | 0 | UK, US | how to get rid of roaches; how to get rid of roaches fast | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 18 | **make slime** | 60 | 0 | UK, US | how to make slime | Beginner's step-by-step guide with a 30-day practice plan |
-| 19 | **fix xbox controller stick drift** | 60 | 0 | UK, US | how to get rid of xbox controller stick drift; how to fix stick drift on xbox controller; how to fix xbox controller stick drift | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
-| 20 | **fix uti** | 60 | 0 | UK, US | how to get rid of uti; how to get rid of uti fast; how to fix uti | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
+| 1 | **what to do when bored** | 87 | 100 | UK, US | what to do when bored; what to do when you are bored at home; what to do when your bored | Troubleshooting guide: causes, step-by-step fixes, prevention checklist |
+| 2 | **learn japanese** | 87 | 98 | UK, US | how to learn japanese; how to learn japanese by yourself; how to learn japanese fast | Beginner's step-by-step guide with a 30-day practice plan |
+| 3 | **learn korean** | 86 | 98 | UK, US | how to learn korean; how to learn korean fast; how to learn korean by yourself | Beginner's step-by-step guide with a 30-day practice plan |
+| 4 | **plan wedding** | 86 | 96 | UK, US | how to plan a wedding; how to plan for a wedding; how to plan my own wedding | Beginner's step-by-step guide with a 30-day practice plan |
+| 5 | **learn guitar** | 86 | 96 | UK, US | how to learn guitar; how to learn guitar by yourself; how to learn guitar at home | Beginner's step-by-step guide with a 30-day practice plan |
+| 6 | **clean washing machine** | 84 | 88 | UK, US | how to clean washing machine; how to clean a washing machine; how to clean your washing machine | Beginner's step-by-step guide with a 30-day practice plan |
+| 7 | **plan for a funeral** | 83 | 96 | UK, US | how to plan for a funeral; how to plan my own funeral; how to plan your own funeral checklist | Beginner's step-by-step guide with a 30-day practice plan |
+| 8 | **start reading the bible** | 83 | 100 | UK, US | how to start reading the bible; beginners guide to reading the bible | Beginner's step-by-step guide with a 30-day practice plan |
+| 9 | **checklist for buying a house** | 81 | 86 | UK, US | step by step guide to buying a house; checklist for buying a house | Beginner's step-by-step guide with a 30-day practice plan |
+| 10 | **start elf on the shelf** | 81 | 75 | UK, US | ideas for elf on the shelf; how to start elf on the shelf | Idea book: 50+ ideas/projects with instructions and supply lists |
+| 11 | **start writing a book** | 79 | 84 | UK, US | how to start writing a book; how to plan out writing a book | Beginner's step-by-step guide with a 30-day practice plan |
+| 12 | **beginners guide to deadlock** | 78 | 74 | UK, US | beginners guide to deadlock | Beginner's step-by-step guide with a 30-day practice plan |
+| 13 | **checklist for buying a used car** | 77 | 72 | UK, US | checklist for buying a used car | Planner + checklist pack (printable), with a timeline |
+| 14 | **clean cast iron skillet** | 71 | 38 | UK, US | how to clean a cast iron skillet; how to clean cast iron skillet | Beginner's step-by-step guide with a 30-day practice plan |
+| 15 | **make my facebook private** | 67 | 44 | UK, US | how to make my facebook private; how to make your facebook private | Beginner's step-by-step guide with a 30-day practice plan |
+| 16 | **clean xbox series x** | 62 | 0 | UK, US | how to clean xbox series x; how to clean xbox series s | Beginner's step-by-step guide with a 30-day practice plan |
+| 17 | **learn french** | 62 | 0 | UK, US | how to learn french; how to learn french on your own; how to learn french fast | Beginner's step-by-step guide with a 30-day practice plan |
+| 18 | **plan life** | 62 | 0 | UK, US | how to organize your life; how to plan your life; how to fix your life | Beginner's step-by-step guide with a 30-day practice plan |
+| 19 | **start youtube channel** | 62 | 0 | UK, US | how to make a youtube channel; how to start a youtube channel; ideas for youtube channel | Beginner's step-by-step guide with a 30-day practice plan |
+| 20 | **learn witchcraft** | 62 | 20 | UK, US | beginners guide to witchcraft; how to learn witchcraft | Beginner's step-by-step guide with a 30-day practice plan |
 
 ## Top 10 in United States
 
-1. **gardening guide** (84): gardening for beginners pdf; gardening for beginners uk
-2. **laundry guide** (82): laundry guide for beginners; how to do laundry for beginners pdf
-3. **decluttering guide** (81): decluttering step by step; decluttering guide pdf
-4. **vegetable garden guide** (80): vegetable garden for beginners pdf; vegetable garden guide pdf
-5. **home organization guide** (79): home organization guide pdf; home organization ideas 2026
-6. **house plant guide** (78): house plant guide for beginners; house plant guide uk
-7. **grow taller** (77): how to grow taller
-8. **composting guide** (75): composting for beginners at home; composting for beginners pdf
-9. **get rid of dandruff** (71): how to get rid of dandruff; how to get rid of dandruff fast
-10. **best houseplants for beginners** (67): best houseplants for beginners; easy houseplants for beginners
+1. **what to do when bored** (87): what to do when bored; what to do when you are bored at home
+2. **learn japanese** (87): how to learn japanese; how to learn japanese by yourself
+3. **learn korean** (87): how to learn korean; how to learn korean fast
+4. **start knitting** (86): knitting for beginners step by step; knitting guide for beginners
+5. **plan wedding** (86): how to plan a wedding; how to plan for a wedding
+6. **learn guitar** (86): how to learn guitar; how to learn guitar by yourself
+7. **camping for beginners** (86): checklist for camping; camping for beginners checklist
+8. **learn chess** (86): how to learn chess; chess for beginners pdf
+9. **sourdough guide** (84): beginners guide to sourdough; sourdough for beginners guide
+10. **drawing guide** (84): ideas for drawing; drawing for beginners step by step
 
 ## Top 10 in United Kingdom
 
-1. **gardening guide** (84): gardening for beginners pdf; gardening for beginners uk
-2. **laundry guide** (82): laundry guide for beginners; how to do laundry for beginners pdf
-3. **decluttering guide** (82): decluttering step by step; decluttering guide pdf
-4. **vegetable garden guide** (80): vegetable garden for beginners pdf; vegetable garden guide pdf
-5. **home organization guide** (80): home organization guide pdf; home organization ideas 2026
-6. **house plant guide** (79): house plant guide for beginners; house plant guide uk
-7. **grow taller** (76): how to grow taller
-8. **composting guide** (75): composting for beginners at home; composting for beginners pdf
-9. **get rid of dandruff** (70): how to get rid of dandruff; how to get rid of dandruff fast
-10. **best houseplants for beginners** (68): best houseplants for beginners; easy houseplants for beginners
-
-## Spiking today on Google Trends (watch list)
-
-Short-term spikes after filtering out news, sport, celebrities, health and money. Only worth a guide if it keeps coming back.
-
-- UK: **best steam winter sale games**, ~200 searches ([news](https://www.forbes.com/sites/barrycollins/2026/12/19/10-great-strategy-games-that-are-90-off-in-the-steam-winter-sale/))
+1. **what to do when bored** (87): what to do when bored; what to do when you are bored at home
+2. **learn japanese** (86): how to learn japanese; how to learn japanese by yourself
+3. **start knitting** (86): knitting for beginners step by step; knitting guide for beginners
+4. **learn korean** (86): how to learn korean; how to learn korean fast
+5. **plan wedding** (86): how to plan a wedding; how to plan for a wedding
+6. **learn guitar** (86): how to learn guitar; how to learn guitar by yourself
+7. **learn chess** (86): how to learn chess; chess for beginners pdf
+8. **camping for beginners** (86): checklist for camping; camping for beginners checklist
+9. **drawing guide** (85): ideas for drawing; drawing for beginners step by step
+10. **gardening guide** (84): gardening for beginners pdf; gardening for beginners uk
 
 ## Popular questions this week (Stack Exchange / Reddit)
 
 - [why does homemade paneer turn rubbery when simmered in gravy?](https://cooking.stackexchange.com/questions/137485/why-does-homemade-paneer-turn-rubbery-when-simmered-in-gravy) (cooking, 962 views)
-- [how can i semi-temporarily air seal attic doors etc?](https://diy.stackexchange.com/questions/336216/how-can-i-semi-temporarily-air-seal-attic-doors-etc) (diy, 920 views)
-- [how should i go about restoring structural integrity on this post junction?](https://diy.stackexchange.com/questions/336201/how-should-i-go-about-restoring-structural-integrity-on-this-post-junction) (diy, 899 views)
-- [pry bar to twist dimensional lumber (in line with board)](https://diy.stackexchange.com/questions/336247/pry-bar-to-twist-dimensional-lumber-in-line-with-board) (diy, 649 views)
+- [how can i semi-temporarily air seal attic doors etc?](https://diy.stackexchange.com/questions/336216/how-can-i-semi-temporarily-air-seal-attic-doors-etc) (diy, 921 views)
+- [how should i go about restoring structural integrity on this post junction?](https://diy.stackexchange.com/questions/336201/how-should-i-go-about-restoring-structural-integrity-on-this-post-junction) (diy, 900 views)
+- [how to disable media controls for wired headphones?](https://superuser.com/questions/1942228/how-to-disable-media-controls-for-wired-headphones) (superuser, 745 views)
+- [how do i find out what is moz-extension+++de50ed3a-7f77-40bc-af2e-c5953d30edbb?](https://superuser.com/questions/1942263/how-do-i-find-out-what-is-moz-extensionde50ed3a-7f77-40bc-af2e-c5953d30edbb) (superuser, 675 views)
+- [is it safe to delete “idb\1782160246ssensosi.files” in mozilla firefox folder?](https://superuser.com/questions/1942189/is-it-safe-to-delete-idb-1782160246ssensosi-files-in-mozilla-firefox-folder) (superuser, 651 views)
+- [pry bar to twist dimensional lumber (in line with board)](https://diy.stackexchange.com/questions/336247/pry-bar-to-twist-dimensional-lumber-in-line-with-board) (diy, 650 views)
 - [how can i ground a cable extension on an ungrounded circuit?](https://diy.stackexchange.com/questions/336185/how-can-i-ground-a-cable-extension-on-an-ungrounded-circuit) (diy, 647 views)
+- [do i need to collect and re-check my luggage during a layover in shanghai?](https://travel.stackexchange.com/questions/206999/do-i-need-to-collect-and-re-check-my-luggage-during-a-layover-in-shanghai) (travel, 630 views)
+- [how to fix when some of my winkey shortcuts stop working?](https://superuser.com/questions/1942232/how-to-fix-when-some-of-my-winkey-shortcuts-stop-working) (superuser, 615 views)
+- [why is my audio crackling specifically on youtube videos?](https://superuser.com/questions/1942273/why-is-my-audio-crackling-specifically-on-youtube-videos) (superuser, 601 views)
+- [can a clamp kickstand damage a carbon frame?](https://bicycles.stackexchange.com/questions/100946/can-a-clamp-kickstand-damage-a-carbon-frame) (bicycles, 578 views)
 - [how should i troubleshoot loss of pressure in well system?](https://diy.stackexchange.com/questions/336189/how-should-i-troubleshoot-loss-of-pressure-in-well-system) (diy, 552 views)
+- [can loosely fitted tire cause explosion of the tube, even if inflated up to the specs? how to avoid such explosions?](https://bicycles.stackexchange.com/questions/100942/can-loosely-fitted-tire-cause-explosion-of-the-tube-even-if-inflated-up-to-the) (bicycles, 545 views)
 - [how can i improve drainage of a recessed shower shelf?](https://diy.stackexchange.com/questions/336255/how-can-i-improve-drainage-of-a-recessed-shower-shelf) (diy, 533 views)
-- [what size gas cap/plug do i need to take a stove line out of service?](https://diy.stackexchange.com/questions/336271/what-size-gas-cap-plug-do-i-need-to-take-a-stove-line-out-of-service) (diy, 349 views)
-- [how to prevent basmati rice from breaking or turning mushy during dum cooking?](https://cooking.stackexchange.com/questions/137489/how-to-prevent-basmati-rice-from-breaking-or-turning-mushy-during-dum-cooking) (cooking, 200 views)
-- [is there any good diy method to check for termite presence?](https://diy.stackexchange.com/questions/336213/is-there-any-good-diy-method-to-check-for-termite-presence) (diy, 190 views)
-- [how should i unclog and improve a copper, brass, and iron bathtub drain?](https://diy.stackexchange.com/questions/336287/how-should-i-unclog-and-improve-a-copper-brass-and-iron-bathtub-drain) (diy, 179 views)
-- [did the vapor barrier cause damage to this underlayment?](https://diy.stackexchange.com/questions/336195/did-the-vapor-barrier-cause-damage-to-this-underlayment) (diy, 138 views)
-- [musty smell coming out of hvac vents in december after heat pump replaced furnace for heat - sf bay area climate](https://diy.stackexchange.com/questions/336231/musty-smell-coming-out-of-hvac-vents-in-december-after-heat-pump-replaced-furnac) (diy, 124 views)
-- [how can i frame an opening in a long bearing wall that has horizontal members?](https://diy.stackexchange.com/questions/336283/how-can-i-frame-an-opening-in-a-long-bearing-wall-that-has-horizontal-members) (diy, 98 views)
-- [which ser cable for a 100a adu subpanel feeder through a hot attic?](https://diy.stackexchange.com/questions/336292/which-ser-cable-for-a-100a-adu-subpanel-feeder-through-a-hot-attic) (diy, 50 views)
 
 ## Run details
 
-- excluded health: 137
-- excluded money: 18
-- excluded noise: 23
-- http api.stackexchange.com 200: 4
-- http suggestqueries.google.com 200: 288
+- excluded health: 298
+- excluded money: 218
+- excluded noise: 145
+- http api.stackexchange.com 200: 19
+- http suggestqueries.google.com 200: 1,266
 - http trends.google.com 200: 2
-- http calls: 294
+- http calls: 1,287
 - http failures: 0
-- signals stackexchange: 18
-- signals suggest UK: 842
-- signals suggest US: 837
+- signals stackexchange: 55
+- signals suggest UK: 4,311
+- signals suggest US: 4,302
 - signals trends UK: 10
 - signals trends US: 10
-- too generic: 5
-- topics found: 804
-- topics ranked: 481
+- too generic: 20
+- topics found: 4,084
+- topics ranked: 2,563
