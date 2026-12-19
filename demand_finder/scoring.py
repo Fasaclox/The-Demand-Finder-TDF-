@@ -42,6 +42,7 @@ def product_fit(t: Topic) -> float:
 
 
 def evergreen(t: Topic, history_window: int) -> float:
+    # history_window = how many earlier runs a topic must appear in for full marks
     """0..1. Suggestions are steady demand; Trends-only topics are spikes.
     Repeated appearances across days push the score up, and so does a flat
     12-month search curve (when search volumes are available)."""

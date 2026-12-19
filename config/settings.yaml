@@ -145,6 +145,12 @@ weights:
   evergreen: 0.15     # keeps showing up day after day (from data/history.csv)
   breadth: 0.10       # seen across several sources and markets
 
+# How "keeps coming back" is measured. Runs are twice a week, so 6 earlier
+# sightings within 5 weeks = fully evergreen.
+history:
+  window_days: 35
+  runs_for_full_evergreen: 6
+
 report:
   top_n: 30
   min_queries: 2      # a topic needs at least this many sightings (query x source x market) to rank

@@ -1,8 +1,10 @@
-name: Daily demand report
+name: Demand report
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # every day at 06:00 UTC
+    # Twice a week: Monday and Thursday at 06:00 UTC.
+    # Weekly instead (Mondays only): change the line below to "0 6 * * 1".
+    - cron: "0 6 * * 1,4"
   workflow_dispatch:
     inputs:
       markets:
@@ -75,6 +77,6 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add reports data
           if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
-          git commit -m "Daily demand report $(date -u +%F)"
+          git commit -m "Demand report $(date -u +%F)"
           git pull --rebase --autostash
           git push

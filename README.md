@@ -1,6 +1,6 @@
 # The Demand Finder (TDF)
 
-Finds topics people are actively searching for, where a paid PDF guide could be the answer. It runs every morning on GitHub Actions and commits a ranked report to [`reports/`](reports/), with the newest always at [`reports/LATEST.md`](reports/LATEST.md).
+Finds topics people are actively searching for, where a paid PDF guide could be the answer. It runs twice a week (Monday and Thursday, 06:00 UTC) on GitHub Actions, emails you a PDF summary, and commits a ranked report to [`reports/`](reports/), with the newest always at [`reports/LATEST.md`](reports/LATEST.md).
 
 Markets: **US and UK** are on. Ireland, Germany, Austria, France, Spain, Italy, the Netherlands, Sweden and Poland are set up and switched off.
 Health and money topics are filtered out on purpose.
@@ -28,11 +28,15 @@ Health and money topics are filtered out on purpose.
 
 6. **Report**: top 30 overall, top 10 per country, what people want to download, Trends spikes, Reddit questions, and a suggested PDF angle for each topic (troubleshooting guide, beginner plan, buyer's guide, planner pack or idea book).
 
-The longer it runs, the better the evergreen signal gets, because `data/history.csv` keeps every day's results in git.
+The longer it runs, the better the evergreen signal gets, because `data/history.csv` keeps every run's results in git.
 
 ## Run it
 
-GitHub: **Actions → Daily demand report → Run workflow**. You can enter markets (e.g. `US,UK,DE`) and tick *quick* for a short test run.
+GitHub: **Actions → Demand report → Run workflow**.
+
+**Change how often it runs:** edit the `cron` line in `.github/workflows/daily.yml`. `"0 6 * * 1,4"` = Monday and Thursday (current), `"0 6 * * 1"` = Mondays only, `"0 6 * * *"` = every day.
+
+When running by hand you can enter markets (e.g. `US,UK,DE`) and tick *quick* for a short test run.
 
 Locally:
 
@@ -57,16 +61,16 @@ All keys go in **Settings → Secrets and variables → Actions → New reposito
 
 | Secret | What it turns on | Where to get it | Cost |
 |---|---|---|---|
-| `SMTP_USER` | Daily PDF by email (sender) | Your Gmail address | Free |
-| `SMTP_PASSWORD` | Daily PDF by email | Gmail **app password**: turn on 2-Step Verification, then <https://myaccount.google.com/apppasswords>, create one called "Demand Finder", copy the 16 letters | Free |
+| `SMTP_USER` | PDF summary by email (sender) | Your Gmail address | Free |
+| `SMTP_PASSWORD` | PDF summary by email | Gmail **app password**: turn on 2-Step Verification, then <https://myaccount.google.com/apppasswords>, create one called "Demand Finder", copy the 16 letters | Free |
 | `REPORT_EMAIL_TO` | Who receives the PDF | Any address(es), comma-separated | Free |
 | `DATAFORSEO_LOGIN` / `DATAFORSEO_PASSWORD` | Real monthly Google search volumes, Google Ads competition, 12-month trend | Sign up at <https://app.dataforseo.com/register>, then **API Access** in the dashboard shows the API login and password (not your website password) | $1 free credit to test, then a $50 minimum top-up that does not expire. About $0.09 per country per day, so roughly $5-6 a month for US + UK |
 | `STACKEXCHANGE_KEY` | Raises the Stack Exchange limit from 300 to 10,000 requests a day | Register an app at <https://stackapps.com/apps/oauth/register> (any name, OAuth domain `localhost`), copy the **Key** | Free |
 | `REDDIT_CLIENT_ID` / `REDDIT_CLIENT_SECRET` | Reddit questions | Since November 2025 Reddit approves new API apps by hand and rarely for personal scripts. Only add these if you already have an approved app. | Free |
 
-## Daily PDF
+## PDF summary
 
-Each run builds `reports/YYYY-MM-DD.pdf` (newest also at `reports/LATEST.pdf`): top 20 topics with a *Pick* column, new problems found, top 10 per country, what people want to download, popular questions and the Trends watch list. With the email secrets set, it is emailed to you each morning.
+Each run builds `reports/YYYY-MM-DD.pdf` (newest also at `reports/LATEST.pdf`): top 20 topics with a *Pick* column, new problems found, top 10 per country, what people want to download, popular questions and the Trends watch list. With the email secrets set, it is emailed to you after each run.
 
 ## Limits
 

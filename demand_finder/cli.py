@@ -107,8 +107,10 @@ def run(args: argparse.Namespace) -> int:
     stats["topics_ranked"] = len(candidates)
 
     hist_path = Path(args.data) / "history.csv"
-    window = 14
-    seen = history.load_days_seen(hist_path, today, window)
+    hcfg = settings.get("history", {})
+    window_days = int(hcfg.get("window_days", 35))
+    window = int(hcfg.get("runs_for_full_evergreen", 6))   # earlier sightings needed for full evergreen score
+    seen = history.load_days_seen(hist_path, today, window_days)
     for t in candidates:
         t.days_seen = seen.get(t.key, 0)
 
