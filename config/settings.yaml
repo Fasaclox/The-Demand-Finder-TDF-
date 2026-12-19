@@ -45,7 +45,6 @@ niches:
     - chatgpt
     - canva
     - etsy shop
-    - small business
     - productivity
     - journaling
     - moving house
@@ -95,7 +94,7 @@ exclude:
   health:
     [health, healthy, doctor, disease, symptom, symptoms, cancer, diabetes, pain, ache, anxiety, depression,
      adhd, autism, therapy, medication, medicine, pill, pills, supplement, supplements, vitamin, vitamins,
-     weight loss, lose weight, diet, keto, fasting, calories, hair loss, hair growth, acne, eczema, psoriasis,
+     weight loss, lose weight, diet, keto, fasting, calories, hair loss, hair growth, grow hair, hair grow, hiccups, acne, eczema, psoriasis,
      skin, rash, pregnant, pregnancy, fertility, ivf, menopause, period, cholesterol, blood pressure,
      covid, flu, cold sore, infection, std, allergy, allergies, sleep apnea, insomnia, migraine, headache,
      teeth, tooth, dentist, gut, bloating, constipation, diarrhea, nausea, cough, fever, injury, surgery,
@@ -104,13 +103,13 @@ exclude:
     [money, finance, financial, invest, investing, investment, stocks, crypto, bitcoin, ethereum,
      trading, forex, stock market, loan, loans, mortgage, credit, debt, budget, budgeting, tax, taxes, irs, hmrc,
      pension, retirement, 401k, isa, savings, bank, banking, insurance, make money, earn money,
-     side hustle, passive income, get rich, lottery, betting, gambling, casino, payday, benefits,
+     side hustle, passive income, business, dropshipping, selling on amazon, amazon fba, sell on amazon, get rich, lottery, betting, gambling, casino, payday, benefits,
      universal credit, salary, refinance, stimulus]
   # Noise from trending feeds: news, sport results, celebrities, politics.
   noise:
     [vs, score, live, stream, lineup, election, president, trump, biden, starmer, parliament, senate,
      killed, dies, dead, death, arrested, shooting, crash, weather, earthquake, storm, net worth, age,
-     wife, husband, girlfriend, boyfriend, porn, onlyfans, nfl, nba, premier league, fixtures,
+     train your dragon, wife, husband, girlfriend, boyfriend, porn, onlyfans, nfl, nba, premier league, fixtures,
      results, today, tonight, tickets, near me, login, sign in, app download, stock price, gift card balance,
      tracking, customer service, phone number, opening hours, hours]
 
