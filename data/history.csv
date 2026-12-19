@@ -1,143 +1,143 @@
 date,key,label,markets,sources,queries,total,demand,intent,product_fit,evergreen,breadth
-2026-12-19,knitting,knitting,UK|US,google|youtube,7,86.3,99.9,100.0,95.5,50.0,50.0
-2026-12-19,camping,camping,UK|US,google|youtube,4,86.1,98.1,100.0,96.7,50.0,50.0
-2026-12-19,chess,chess,UK|US,google|youtube,10,86.0,99.9,94.4,98.8,50.0,50.0
-2026-12-19,drawing,drawing,UK|US,google|youtube,7,84.6,99.2,90.9,96.8,50.0,50.0
+2026-12-19,bored,bored,UK|US,google|youtube,4,87.3,99.4,100.0,100.0,50.0,50.0
+2026-12-19,business,business,UK|US,google|youtube,5,86.6,99.7,100.0,96.7,50.0,50.0
+2026-12-19,knitting,knitting,UK|US,google|youtube,7,86.3,99.9,100.0,95.4,50.0,50.0
+2026-12-19,camping,camping,UK|US,google|youtube,4,86.0,98.0,100.0,96.6,50.0,50.0
+2026-12-19,chess,chess,UK|US,google|youtube,10,86.0,99.9,94.4,98.7,50.0,50.0
+2026-12-19,drawing,drawing,UK|US,google|youtube,7,84.6,99.2,90.9,96.6,50.0,50.0
 2026-12-19,sourdough,sourdough,UK|US,google,6,84.2,99.1,100.0,97.7,50.0,25.0
 2026-12-19,gardening,gardening,UK|US,google,5,84.1,99.0,100.0,97.5,50.0,25.0
-2026-12-19,canva,canva,UK|US,google,9,84.0,99.8,100.0,96.2,50.0,25.0
-2026-12-19,baking,baking,UK|US,google,3,84.0,97.5,100.0,99.1,50.0,25.0
-2026-12-19,excel,excel,UK|US,google,7,83.8,99.6,100.0,95.5,50.0,25.0
-2026-12-19,journaling,journaling,UK|US,google,8,83.8,99.8,100.0,95.5,50.0,25.0
+2026-12-19,machine washing,washing machine,UK|US,google|youtube,4,84.1,99.0,100.0,87.5,50.0,50.0
+2026-12-19,baking,baking,UK|US,google,3,84.0,97.4,100.0,99.1,50.0,25.0
+2026-12-19,excel,excel,UK|US,google,7,83.9,99.6,100.0,95.9,50.0,25.0
+2026-12-19,canva,canva,UK|US,google,9,83.9,99.8,100.0,95.7,50.0,25.0
+2026-12-19,journaling,journaling,UK|US,google,8,83.8,99.8,100.0,95.3,50.0,25.0
 2026-12-19,business starting,starting a business,UK|US,google|youtube,2,83.7,90.5,100.0,96.0,50.0,50.0
-2026-12-19,cricut,cricut,UK|US,google,5,83.4,98.9,100.0,95.0,50.0,25.0
-2026-12-19,resume,resume,UK|US,google,5,83.2,97.8,100.0,95.3,50.0,25.0
+2026-12-19,hair,hair,UK|US,google|youtube,5,83.7,99.3,100.0,85.5,50.0,50.0
+2026-12-19,dragon,dragon,UK|US,google|youtube,8,83.6,100.0,100.0,84.5,50.0,50.0
+2026-12-19,cricut,cricut,UK|US,google,5,83.3,98.8,100.0,94.6,50.0,25.0
+2026-12-19,resume,resume,UK|US,google,5,83.1,97.7,100.0,95.1,50.0,25.0
+2026-12-19,sewing,sewing,UK|US,google,5,83.0,98.9,100.0,93.4,50.0,25.0
 2026-12-19,buying house,buying a house,UK|US,google|youtube,3,82.8,96.3,100.0,85.6,50.0,50.0
-2026-12-19,dog training,dog training,UK|US,google,7,82.7,99.8,100.0,91.0,50.0,25.0
-2026-12-19,sewing,sewing,UK|US,google,4,82.7,97.7,100.0,93.6,50.0,25.0
-2026-12-19,homeschooling,homeschooling,UK|US,google,4,82.7,97.0,100.0,94.4,50.0,25.0
-2026-12-19,crochet,crochet,UK|US,google,9,82.5,100.0,100.0,90.0,50.0,25.0
-2026-12-19,laundry,laundry,UK|US,google,5,82.5,98.1,100.0,92.2,50.0,25.0
-2026-12-19,event planning,event planning,UK|US,google,5,82.4,98.3,100.0,91.8,50.0,25.0
-2026-12-19,meal prep,meal prep,UK|US,google,4,82.3,98.8,100.0,90.5,50.0,25.0
-2026-12-19,planning wedding,wedding planning,UK|US,google,5,81.9,98.9,100.0,89.0,50.0,25.0
+2026-12-19,homeschooling,homeschooling,UK|US,google,4,82.7,97.1,100.0,94.3,50.0,25.0
+2026-12-19,funeral,funeral,UK|US,google,3,82.7,96.0,100.0,95.7,50.0,25.0
+2026-12-19,dog training,dog training,UK|US,google,7,82.6,99.8,100.0,90.6,50.0,25.0
+2026-12-19,crochet,crochet,UK|US,google,9,82.4,100.0,100.0,89.5,50.0,25.0
+2026-12-19,event planning,event planning,UK|US,google,5,82.4,98.2,100.0,91.7,50.0,25.0
+2026-12-19,laundry,laundry,UK|US,google,5,82.4,98.0,100.0,91.9,50.0,25.0
+2026-12-19,meal prep,meal prep,UK|US,google,4,82.3,98.7,100.0,90.8,50.0,25.0
+2026-12-19,planning wedding,wedding planning,UK|US,google,5,81.9,98.8,100.0,89.0,50.0,25.0
 2026-12-19,spanish study,spanish study,UK|US,google,3,81.7,90.2,100.0,98.6,50.0,25.0
-2026-12-19,planner travel,travel planner,UK|US,google,3,81.4,97.0,100.0,89.2,50.0,25.0
-2026-12-19,chicken,chicken,UK|US,google,5,81.0,99.4,100.0,84.7,50.0,25.0
-2026-12-19,photography,photography,UK|US,google,6,80.7,99.7,100.0,83.2,50.0,25.0
-2026-12-19,house moving,moving house,UK|US,google,3,80.2,97.5,100.0,84.0,50.0,25.0
-2026-12-19,canning,canning,UK|US,google,5,79.4,98.7,100.0,79.2,50.0,25.0
+2026-12-19,planner travel,travel planner,UK|US,google,3,81.4,97.1,100.0,89.0,50.0,25.0
+2026-12-19,chicken,chicken,UK|US,google,5,81.0,99.4,100.0,84.6,50.0,25.0
+2026-12-19,photography,photography,UK|US,google,6,80.9,99.7,100.0,83.8,50.0,25.0
+2026-12-19,amazon selling,selling on amazon,UK|US,google|youtube,2,80.4,89.0,100.0,84.8,50.0,50.0
+2026-12-19,house moving,moving house,UK|US,google,3,80.2,97.4,100.0,83.9,50.0,25.0
+2026-12-19,canning,canning,UK|US,google,5,79.4,98.6,100.0,79.1,50.0,25.0
+2026-12-19,book writing,writing a book,UK|US,google,2,79.4,94.2,100.0,84.4,50.0,25.0
+2026-12-19,dropshipping,dropshipping,UK|US,google|youtube,2,78.8,87.3,100.0,80.4,50.0,50.0
+2026-12-19,buying car used,buying a used car,UK|US,google|youtube,1,77.9,91.1,100.0,72.1,50.0,50.0
+2026-12-19,deadlock,deadlock,UK|US,google|youtube,1,77.8,89.3,100.0,74.2,50.0,50.0
+2026-12-19,hiccup,hiccups,UK|US,google|youtube,5,74.8,99.4,100.0,50.0,50.0,50.0
 2026-12-19,composting,composting,UK|US,google,6,74.6,99.7,100.0,58.9,50.0,25.0
-2026-12-19,woodworking,woodworking,UK|US,google,4,69.6,98.6,100.0,40.0,50.0,25.0
-2026-12-19,garden vegetable,vegetable garden,UK|US,google,4,69.5,98.3,100.0,40.0,50.0,25.0
+2026-12-19,garden vegetable,vegetable garden,UK|US,google,4,69.5,98.2,100.0,40.0,50.0,25.0
 2026-12-19,home renovation,home renovation,UK|US,google,4,69.5,98.2,100.0,40.0,50.0,25.0
-2026-12-19,skill study,study skills,UK|US,google,3,69.5,98.5,100.0,40.0,50.0,25.0
+2026-12-19,woodworking,woodworking,UK|US,google,4,69.5,98.5,100.0,40.0,50.0,25.0
+2026-12-19,skill study,study skills,UK|US,google,3,69.5,98.4,100.0,40.0,50.0,25.0
 2026-12-19,bike maintenance,bike maintenance,UK|US,google,3,69.2,97.3,100.0,40.0,50.0,25.0
 2026-12-19,party planning,party planning,UK|US,google,3,69.1,96.9,100.0,40.0,50.0,25.0
-2026-12-19,moving,moving,UK|US,google,3,69.0,96.7,100.0,40.0,50.0,25.0
+2026-12-19,moving,moving,UK|US,google,3,69.0,96.8,100.0,40.0,50.0,25.0
 2026-12-19,potty training,potty training,UK|US,google,3,68.9,96.4,100.0,40.0,50.0,25.0
-2026-12-19,decluttering,decluttering,UK|US,google,3,68.7,95.6,100.0,40.0,50.0,25.0
-2026-12-19,learn spanish,learn spanish,UK|US,google,2,68.6,95.4,100.0,40.0,50.0,25.0
+2026-12-19,decluttering,decluttering,UK|US,google,3,68.7,95.7,100.0,40.0,50.0,25.0
+2026-12-19,learn spanish,learn spanish,UK|US,google,2,68.7,95.5,100.0,40.0,50.0,25.0
 2026-12-19,care cat,cat care,UK|US,google,2,68.3,94.5,100.0,40.0,50.0,25.0
-2026-12-19,book writing,writing a book,UK|US,google,2,68.3,94.2,100.0,40.0,50.0,25.0
-2026-12-19,beginner book learn spanish,learn spanish for beginners book,UK|US,google,2,68.0,93.3,100.0,40.0,50.0,25.0
-2026-12-19,book guide photography,photography guide book,UK|US,google,2,67.3,91.0,100.0,40.0,50.0,25.0
+2026-12-19,beginner book learn spanish,learn spanish for beginners book,UK|US,google,2,68.0,93.4,100.0,40.0,50.0,25.0
+2026-12-19,book guide photography,photography guide book,UK|US,google,2,67.3,91.1,100.0,40.0,50.0,25.0
 2026-12-19,bible study,bible study,UK|US,google,2,67.0,90.0,100.0,40.0,50.0,25.0
 2026-12-19,house plant,house plant,UK|US,google,2,67.0,90.0,100.0,40.0,50.0,25.0
 2026-12-19,free guide planning wedding,wedding planning guide free,UK|US,google,2,67.0,90.0,100.0,40.0,50.0,25.0
+2026-12-19,facebook private,facebook private,UK|US,google,2,67.0,86.9,100.0,43.8,50.0,25.0
 2026-12-19,chatgpt,chatgpt,UK|US,google,2,66.8,89.5,100.0,40.0,50.0,25.0
 2026-12-19,guide parent potty training,potty training guide for parents,UK|US,google,2,66.8,89.5,100.0,40.0,50.0,25.0
 2026-12-19,book excel guide,excel guide book,UK|US,google,2,66.5,88.2,100.0,40.0,50.0,25.0
 2026-12-19,car maintenance,car maintenance,UK|US,google,2,66.2,87.3,100.0,40.0,50.0,25.0
-2026-12-19,book drawing guide,drawing guide book,UK|US,google,2,66.1,87.0,100.0,40.0,50.0,25.0
-2026-12-19,facebook private,facebook private,UK|US,google,2,66.1,87.0,100.0,40.0,50.0,25.0
-2026-12-19,guide laundry poster,laundry guide poster,UK|US,google,2,65.6,85.2,100.0,40.0,50.0,25.0
+2026-12-19,book drawing guide,drawing guide book,UK|US,google,2,66.1,86.9,100.0,40.0,50.0,25.0
+2026-12-19,guide laundry poster,laundry guide poster,UK|US,google,2,65.5,85.1,100.0,40.0,50.0,25.0
 2026-12-19,dog guide home hurd mark training,dog training guide at home by mark hurd,UK|US,google,2,65.0,83.2,100.0,40.0,50.0,25.0
-2026-12-19,buying car used,buying a used car,UK|US,google|youtube,1,64.8,91.0,100.0,20.0,50.0,50.0
 2026-12-19,puppy training,puppy training,UK|US,google,4,64.7,99.0,100.0,20.0,50.0,25.0
-2026-12-19,home improvement,home improvement,UK|US,google,3,64.4,98.0,100.0,20.0,50.0,25.0
-2026-12-19,deadlock,deadlock,UK|US,google|youtube,1,64.3,89.3,100.0,20.0,50.0,50.0
+2026-12-19,home improvement,home improvement,UK|US,google,3,64.4,97.9,100.0,20.0,50.0,25.0
 2026-12-19,cat grooming,cat grooming,UK|US,google,3,64.3,97.6,100.0,20.0,50.0,25.0
-2026-12-19,business small,small business,UK|US,google,5,64.3,97.7,100.0,20.0,50.0,25.0
-2026-12-19,amazon selling,selling on amazon,UK|US,google|youtube,2,64.2,89.0,100.0,20.0,50.0,50.0
-2026-12-19,aquarium,aquarium,UK|US,google,3,64.0,96.6,100.0,20.0,50.0,25.0
-2026-12-19,funeral,funeral,UK|US,google,3,63.8,95.9,100.0,20.0,50.0,25.0
-2026-12-19,dropshipping,dropshipping,UK|US,google|youtube,2,63.7,87.3,100.0,20.0,50.0,50.0
-2026-12-19,car repair,car repair,UK|US,google,3,63.7,95.8,100.0,20.0,50.0,25.0
+2026-12-19,business small,small business,UK|US,google,5,64.3,97.6,100.0,20.0,50.0,25.0
+2026-12-19,aquarium,aquarium,UK|US,google,3,64.0,96.7,100.0,20.0,50.0,25.0
+2026-12-19,car repair,car repair,UK|US,google,3,63.8,95.9,100.0,20.0,50.0,25.0
 2026-12-19,planning travel,travel planning,UK|US,google,2,63.5,95.0,100.0,20.0,50.0,25.0
 2026-12-19,houseplant,houseplants,UK|US,google,3,63.4,94.8,100.0,20.0,50.0,25.0
 2026-12-19,car care,car care,UK|US,google,3,63.4,94.8,100.0,20.0,50.0,25.0
 2026-12-19,beginner experience no resume,resume for beginners with no experience,UK|US,google,2,63.3,94.5,100.0,20.0,50.0,25.0
 2026-12-19,genealogy,genealogy,UK|US,google,2,63.3,94.5,100.0,20.0,50.0,25.0
 2026-12-19,habit study,study habits,UK|US,google,2,63.2,93.9,100.0,20.0,50.0,25.0
-2026-12-19,planning vacation,vacation planning,UK|US,google,2,62.9,92.9,100.0,20.0,50.0,25.0
-2026-12-19,bike service,bike service,UK|US,google,2,62.9,92.9,100.0,20.0,50.0,25.0
+2026-12-19,planning vacation,vacation planning,UK|US,google,2,62.9,93.0,100.0,20.0,50.0,25.0
+2026-12-19,bike service,bike service,UK|US,google,2,62.9,93.0,100.0,20.0,50.0,25.0
 2026-12-19,dummy planning wedding,wedding planning for dummies,UK|US,google,2,62.8,92.5,100.0,20.0,50.0,25.0
 2026-12-19,bike dummy repair,bike repair for dummies,UK|US,google,2,62.8,92.5,100.0,20.0,50.0,25.0
 2026-12-19,help study,study help,UK|US,google,2,62.8,92.5,100.0,20.0,50.0,25.0
-2026-12-19,dragon,dragon,UK|US,google|youtube,8,62.5,100.0,100.0,0.0,50.0,50.0
-2026-12-19,business,business,UK|US,google|youtube,5,62.4,99.7,100.0,0.0,50.0,50.0
-2026-12-19,fishing,fishing,UK|US,google,2,62.4,91.4,100.0,20.0,50.0,25.0
-2026-12-19,hiccup,hiccups,UK|US,google|youtube,5,62.3,99.5,100.0,0.0,50.0,50.0
-2026-12-19,hair,hair,UK|US,google|youtube,5,62.3,99.3,100.0,0.0,50.0,50.0
-2026-12-19,spanish,spanish,UK|US,google|youtube,5,62.3,99.4,100.0,0.0,50.0,50.0
-2026-12-19,bored,bored,UK|US,google|youtube,4,62.3,99.4,100.0,0.0,50.0,50.0
-2026-12-19,beginner free learn spanish,learn spanish for beginners free,UK|US,google,2,62.3,91.0,100.0,20.0,50.0,25.0
-2026-12-19,home organization,home organization,UK|US,google,2,62.3,91.0,100.0,20.0,50.0,25.0
-2026-12-19,machine washing,washing machine,UK|US,google|youtube,4,62.2,99.0,100.0,0.0,50.0,50.0
+2026-12-19,fishing,fishing,UK|US,google,2,62.5,91.5,100.0,20.0,50.0,25.0
+2026-12-19,spanish,spanish,UK|US,google|youtube,5,62.3,99.5,100.0,0.0,50.0,50.0
+2026-12-19,beginner free learn spanish,learn spanish for beginners free,UK|US,google,2,62.3,91.1,100.0,20.0,50.0,25.0
+2026-12-19,home organization,home organization,UK|US,google,2,62.3,91.1,100.0,20.0,50.0,25.0
 2026-12-19,wedding,wedding,UK|US,google|youtube,6,62.2,99.1,100.0,0.0,50.0,50.0
-2026-12-19,japanese,japanese,UK|US,google|youtube,4,62.2,98.9,100.0,0.0,50.0,50.0
-2026-12-19,korean,korean,UK|US,google|youtube,3,62.1,98.6,100.0,0.0,50.0,50.0
-2026-12-19,guitar,guitar,UK|US,google|youtube,3,62.0,98.5,100.0,0.0,50.0,50.0
+2026-12-19,japanese,japanese,UK|US,google|youtube,4,62.1,98.8,100.0,0.0,50.0,50.0
+2026-12-19,guitar,guitar,UK|US,google|youtube,3,62.0,98.4,100.0,0.0,50.0,50.0
+2026-12-19,korean,korean,UK|US,google|youtube,3,62.0,98.5,100.0,0.0,50.0,50.0
 2026-12-19,book chess guide,chess guide book,UK|US,google,2,62.0,73.5,100.0,40.0,50.0,25.0
-2026-12-19,cast iron skillet,cast iron skillet,UK|US,google|youtube,2,61.9,97.9,100.0,0.0,50.0,50.0
-2026-12-19,sery xbox,xbox series x,UK|US,google|youtube,2,61.9,98.0,100.0,0.0,50.0,50.0
+2026-12-19,sery xbox,xbox series x,UK|US,google|youtube,2,61.9,97.9,100.0,0.0,50.0,50.0
 2026-12-19,elf shelf,elf on the shelf,UK|US,google|youtube,2,61.9,98.1,100.0,0.0,50.0,50.0
-2026-12-19,channel youtube,youtube channel,UK|US,google|youtube,4,61.8,97.8,100.0,0.0,50.0,50.0
-2026-12-19,nail,nails,UK|US,google|youtube,3,61.8,97.5,100.0,0.0,50.0,50.0
+2026-12-19,channel youtube,youtube channel,UK|US,google|youtube,4,61.8,97.7,100.0,0.0,50.0,50.0
+2026-12-19,cast iron skillet,cast iron skillet,UK|US,google|youtube,2,61.8,97.8,100.0,0.0,50.0,50.0
 2026-12-19,french,french,UK|US,google|youtube,3,61.8,97.6,100.0,0.0,50.0,50.0
 2026-12-19,witchcraft,witchcraft,UK|US,google,2,61.8,89.5,100.0,20.0,50.0,25.0
+2026-12-19,nail,nails,UK|US,google|youtube,3,61.7,97.4,100.0,0.0,50.0,50.0
 2026-12-19,watermelon,watermelon,UK|US,google|youtube,3,61.7,97.2,100.0,0.0,50.0,50.0
-2026-12-19,charging not phone,phone not charging,UK|US,google|youtube,3,61.7,97.3,100.0,0.0,50.0,50.0
 2026-12-19,aquarium plant,aquarium plants,UK|US,google,2,61.7,89.0,100.0,20.0,50.0,25.0
-2026-12-19,piano,piano,UK|US,google|youtube,4,61.5,96.5,100.0,0.0,50.0,50.0
-2026-12-19,life,life,UK|US,google|youtube,4,61.5,96.8,100.0,0.0,50.0,50.0
-2026-12-19,book crochet guide,crochet guide book,UK|US,google,3,61.3,95.3,100.0,10.7,50.0,25.0
-2026-12-19,overthinking,overthinking,UK|US,google|youtube,1,61.3,96.1,100.0,0.0,50.0,50.0
-2026-12-19,bag eye,eye bags,UK|US,google|youtube,2,61.2,95.6,100.0,0.0,50.0,50.0
-2026-12-19,broken zipper,broken zipper,UK|US,google|youtube,2,61.2,95.6,100.0,0.0,50.0,50.0
+2026-12-19,piano,piano,UK|US,google|youtube,4,61.5,96.6,100.0,0.0,50.0,50.0
+2026-12-19,life,life,UK|US,google|youtube,4,61.5,96.6,100.0,0.0,50.0,50.0
+2026-12-19,charging not phone,phone not charging,UK|US,google|youtube,3,61.5,96.7,100.0,0.0,50.0,50.0
+2026-12-19,overthinking,overthinking,UK|US,google|youtube,1,61.4,96.2,100.0,0.0,50.0,50.0
+2026-12-19,book crochet guide,crochet guide book,UK|US,google,3,61.3,95.4,100.0,10.7,50.0,25.0
+2026-12-19,bag eye,eye bags,UK|US,google|youtube,2,61.2,95.7,100.0,0.0,50.0,50.0
+2026-12-19,ps5,ps5,UK|US,google|youtube,1,61.2,95.6,100.0,0.0,50.0,50.0
 2026-12-19,home maintenance,home maintenance,UK|US,google,2,61.2,87.3,100.0,20.0,50.0,25.0
 2026-12-19,dummy interview job,job interview for dummies,UK|US,google,2,61.2,87.3,100.0,20.0,50.0,25.0
-2026-12-19,language,language,UK|US,google|youtube,4,61.2,95.6,100.0,0.0,50.0,50.0
-2026-12-19,ps5,ps5,UK|US,google|youtube,1,61.1,95.5,100.0,0.0,50.0,50.0
-2026-12-19,garlic plant,plant garlic,UK|US,google|youtube,1,61.1,95.2,100.0,0.0,50.0,50.0
-2026-12-19,hurt stomach,stomach hurt,UK|US,google|youtube,2,61.1,95.3,100.0,0.0,50.0,50.0
-2026-12-19,running toilet,toilet from running,UK|US,google|youtube,4,61.1,95.2,100.0,0.0,50.0,50.0
-2026-12-19,drift ps5 stick,stick drift ps5,UK|US,google|youtube,2,61.0,95.1,100.0,0.0,50.0,50.0
+2026-12-19,broken zipper,broken zipper,UK|US,google|youtube,2,61.1,95.4,100.0,0.0,50.0,50.0
+2026-12-19,drift ps5 stick,stick drift ps5,UK|US,google|youtube,2,61.1,95.5,100.0,0.0,50.0,50.0
+2026-12-19,garlic plant,plant garlic,UK|US,google|youtube,1,61.1,95.3,100.0,0.0,50.0,50.0
+2026-12-19,hurt stomach,stomach hurt,UK|US,google|youtube,2,61.1,95.4,100.0,0.0,50.0,50.0
+2026-12-19,running toilet,toilet from running,UK|US,google|youtube,4,61.1,95.3,100.0,0.0,50.0,50.0
+2026-12-19,language,language,UK|US,google|youtube,4,61.1,95.3,100.0,0.0,50.0,50.0
 2026-12-19,dinner,dinner,UK|US,google|youtube,1,61.0,94.9,100.0,0.0,50.0,50.0
 2026-12-19,taller,taller,UK|US,google|youtube,1,60.9,94.8,100.0,0.0,50.0,50.0
 2026-12-19,hump neck,neck hump,UK|US,google|youtube,2,60.8,94.5,100.0,0.0,50.0,50.0
-2026-12-19,garlic,garlic,UK|US,google|youtube,2,60.7,94.0,100.0,0.0,50.0,50.0
-2026-12-19,mushroom,mushrooms,UK|US,google|youtube,3,60.7,93.9,100.0,0.0,50.0,50.0
+2026-12-19,garlic,garlic,UK|US,google|youtube,2,60.7,94.1,100.0,0.0,50.0,50.0
 2026-12-19,green poop,poop green,UK|US,google|youtube,1,60.7,93.9,100.0,0.0,50.0,50.0
-2026-12-19,zipper,zipper,UK|US,google|youtube,2,60.6,93.6,100.0,0.0,50.0,50.0
-2026-12-19,closet,closet,UK|US,google|youtube,2,60.6,93.6,100.0,0.0,50.0,50.0
-2026-12-19,guide homeschooling parent,homeschooling guide for parents,UK|US,google,1,60.6,85.2,100.0,20.0,50.0,25.0
-2026-12-19,camping forever guide wow,camping guide wow forever,UK|US,google,1,60.6,85.2,100.0,20.0,50.0,25.0
-2026-12-19,fishing forever guide wow,fishing guide wow forever,UK|US,google,1,60.6,85.2,100.0,20.0,50.0,25.0
-2026-12-19,automatically facebook playing video,videos from automatically playing on facebook,UK|US,google,1,60.6,85.2,100.0,20.0,50.0,25.0
-2026-12-19,free online quickbook,quickbooks online for free,UK|US,google,1,60.6,85.2,100.0,20.0,50.0,25.0
-2026-12-19,oven,oven,UK|US,google|youtube,2,60.5,93.3,100.0,0.0,50.0,50.0
-2026-12-19,slime,slime,UK|US,google|youtube,2,60.4,92.9,100.0,0.0,50.0,50.0
+2026-12-19,zipper,zipper,UK|US,google|youtube,2,60.6,93.7,100.0,0.0,50.0,50.0
+2026-12-19,oven,oven,UK|US,google|youtube,2,60.5,93.4,100.0,0.0,50.0,50.0
+2026-12-19,guide homeschooling parent,homeschooling guide for parents,UK|US,google,1,60.5,85.1,100.0,20.0,50.0,25.0
+2026-12-19,camping forever guide wow,camping guide wow forever,UK|US,google,1,60.5,85.1,100.0,20.0,50.0,25.0
+2026-12-19,fishing forever guide wow,fishing guide wow forever,UK|US,google,1,60.5,85.1,100.0,20.0,50.0,25.0
+2026-12-19,automatically facebook playing video,videos from automatically playing on facebook,UK|US,google,1,60.5,85.1,100.0,20.0,50.0,25.0
+2026-12-19,free online quickbook,quickbooks online for free,UK|US,google,1,60.5,85.1,100.0,20.0,50.0,25.0
+2026-12-19,slime,slime,UK|US,google|youtube,2,60.4,93.0,100.0,0.0,50.0,50.0
+2026-12-19,closet,closet,UK|US,google|youtube,2,60.4,93.0,100.0,0.0,50.0,50.0
+2026-12-19,german,german,UK|US,google|youtube,2,60.4,93.0,100.0,0.0,50.0,50.0
 2026-12-19,roache,roaches,UK|US,google|youtube,2,60.2,92.5,100.0,0.0,50.0,50.0
-2026-12-19,posture,posture,UK|US,google|youtube,2,60.2,92.4,100.0,0.0,50.0,50.0
+2026-12-19,posture,posture,UK|US,google|youtube,2,60.2,92.3,100.0,0.0,50.0,50.0
 2026-12-19,disposal garbage,garbage disposal,UK|US,google|youtube,2,60.2,92.5,100.0,0.0,50.0,50.0
-2026-12-19,potatoe,potatoes,UK|US,google|youtube,2,60.1,92.0,100.0,0.0,50.0,50.0
-2026-12-19,german,german,UK|US,google|youtube,2,60.1,92.0,100.0,0.0,50.0,50.0
-2026-12-19,language sign,sign language,UK|US,google|youtube,1,60.0,91.5,100.0,0.0,50.0,50.0
-2026-12-19,app iphone,apps on iphone,UK|US,google|youtube,1,60.0,91.5,100.0,0.0,50.0,50.0
+2026-12-19,language sign,sign language,UK|US,google|youtube,1,60.2,92.5,100.0,0.0,50.0,50.0
+2026-12-19,mushroom,mushrooms,UK|US,google|youtube,3,60.1,92.0,100.0,0.0,50.0,50.0
+2026-12-19,potatoe,potatoes,UK|US,google|youtube,2,60.0,91.5,100.0,0.0,50.0,50.0
+2026-12-19,app iphone,apps on iphone,UK|US,google|youtube,1,60.0,91.6,100.0,0.0,50.0,50.0
 2026-12-19,eye twitching,eye from twitching,UK|US,google,6,59.9,99.6,100.0,0.0,50.0,25.0
-2026-12-19,fly fruit,fruit flies,UK|US,google|youtube,1,59.8,91.0,100.0,0.0,50.0,50.0
+2026-12-19,fly fruit,fruit flies,UK|US,google|youtube,1,59.8,91.1,100.0,0.0,50.0,50.0
 2026-12-19,sore throat,sore throat,UK|US,google,6,59.8,99.5,100.0,0.0,50.0,25.0
 2026-12-19,bag eye under,bags under eyes,UK|US,google,5,59.8,99.5,100.0,0.0,50.0,25.0
 2026-12-19,vertigo,vertigo,UK|US,google,5,59.8,99.2,100.0,0.0,50.0,25.0
@@ -146,56 +146,56 @@ date,key,label,markets,sources,queries,total,demand,intent,product_fit,evergreen
 2026-12-19,ear,ears,UK|US,google,4,59.7,98.9,100.0,0.0,50.0,25.0
 2026-12-19,dandruff,dandruff,UK|US,google|youtube,1,59.6,90.5,100.0,0.0,50.0,50.0
 2026-12-19,blackhead,blackheads,UK|US,google|youtube,1,59.6,90.5,100.0,0.0,50.0,50.0
-2026-12-19,conversation girl,conversation with a girl,UK|US,google,4,59.6,98.7,100.0,0.0,50.0,25.0
+2026-12-19,faster hair,hair faster,UK|US,google,4,59.6,98.8,100.0,0.0,50.0,25.0
+2026-12-19,conversation girl,conversation with a girl,UK|US,google,4,59.6,98.6,100.0,0.0,50.0,25.0
 2026-12-19,brand clothing,clothing brand,UK|US,google|youtube,3,59.6,90.5,100.0,0.0,50.0,50.0
 2026-12-19,account,x account,UK|US,google,4,59.6,98.6,100.0,0.0,50.0,25.0
-2026-12-19,google map route,route on google maps,UK|US,google,4,59.6,98.8,100.0,0.0,50.0,25.0
-2026-12-19,sourdough starter,sourdough starter,UK|US,google,5,59.5,98.4,100.0,0.0,50.0,25.0
-2026-12-19,circle dark eye under,dark circles under eyes,UK|US,google,4,59.5,98.5,100.0,0.0,50.0,25.0
-2026-12-19,ingrown toenail,ingrown toenail,UK|US,google,5,59.5,98.2,100.0,0.0,50.0,25.0
-2026-12-19,controller drift stick xbox,xbox controller stick drift,UK|US,google,3,59.5,98.4,100.0,0.0,50.0,25.0
+2026-12-19,google map route,route on google maps,UK|US,google,4,59.6,98.7,100.0,0.0,50.0,25.0
+2026-12-19,sourdough starter,sourdough starter,UK|US,google,5,59.5,98.3,100.0,0.0,50.0,25.0
+2026-12-19,circle dark eye under,dark circles under eyes,UK|US,google,4,59.5,98.4,100.0,0.0,50.0,25.0
+2026-12-19,controller drift stick xbox,xbox controller stick drift,UK|US,google,3,59.5,98.3,100.0,0.0,50.0,25.0
 2026-12-19,ear ringing,ears from ringing,UK|US,google,3,59.5,98.2,100.0,0.0,50.0,25.0
-2026-12-19,nose runny,runny nose,UK|US,google,4,59.4,97.9,100.0,0.0,50.0,25.0
-2026-12-19,idea old potty training year,potty training ideas for 3 year old,UK|US,google,3,59.4,98.0,100.0,0.0,50.0,25.0
+2026-12-19,idea old potty training year,potty training ideas for 3 year old,UK|US,google,3,59.4,97.9,100.0,0.0,50.0,25.0
+2026-12-19,ingrown toenail,ingrown toenail,UK|US,google,5,59.4,98.1,100.0,0.0,50.0,25.0
+2026-12-19,nose runny,runny nose,UK|US,google,4,59.3,97.8,100.0,0.0,50.0,25.0
 2026-12-19,biting puppy,puppy biting,UK|US,google|youtube,2,59.3,89.5,100.0,0.0,50.0,50.0
 2026-12-19,shoe suede,suede shoes,UK|US,google|youtube,2,59.3,89.5,100.0,0.0,50.0,50.0
 2026-12-19,kidney stone,kidney stones,UK|US,google,3,59.3,97.7,100.0,0.0,50.0,25.0
-2026-12-19,language new,new language,UK|US,google,4,59.3,97.8,100.0,0.0,50.0,25.0
+2026-12-19,language new,new language,UK|US,google,4,59.3,97.7,100.0,0.0,50.0,25.0
 2026-12-19,etsy shop,etsy shop,UK|US,google,3,59.2,97.3,100.0,0.0,50.0,25.0
-2026-12-19,uti,uti,UK|US,google,3,59.2,97.2,100.0,0.0,50.0,25.0
-2026-12-19,quinoa,quinoa,UK|US,google,3,59.2,97.5,100.0,0.0,50.0,25.0
+2026-12-19,controller drift ps5 stick,ps5 controller stick drift,UK|US,google,3,59.2,97.2,100.0,0.0,50.0,25.0
+2026-12-19,quinoa,quinoa,UK|US,google,3,59.2,97.4,100.0,0.0,50.0,25.0
 2026-12-19,rice,rice,UK|US,google,3,59.2,97.3,100.0,0.0,50.0,25.0
 2026-12-19,silver,silver,UK|US,google|youtube,2,59.2,89.0,100.0,0.0,50.0,50.0
 2026-12-19,box kitten litter use,kitten to use a litter box,UK|US,google,3,59.2,97.3,100.0,0.0,50.0,25.0
-2026-12-19,screen tv,tv screen,UK|US,google,3,59.1,97.0,100.0,0.0,50.0,25.0
-2026-12-19,faster hair,hair faster,UK|US,google,3,59.1,97.1,100.0,0.0,50.0,25.0
-2026-12-19,heartburn,heartburn,UK|US,google,4,59.1,97.0,100.0,0.0,50.0,25.0
+2026-12-19,screen tv,tv screen,UK|US,google,3,59.1,97.1,100.0,0.0,50.0,25.0
+2026-12-19,heartburn,heartburn,UK|US,google,4,59.1,97.1,100.0,0.0,50.0,25.0
 2026-12-19,driving gta,driving in gta 6,UK|US,google,3,59.1,96.9,100.0,0.0,50.0,25.0
-2026-12-19,controller drift ps5 stick,ps5 controller stick drift,UK|US,google,3,59.1,97.1,100.0,0.0,50.0,25.0
 2026-12-19,nose stuffy,stuffy nose,UK|US,google|youtube,2,59.0,88.2,100.0,0.0,50.0,50.0
 2026-12-19,drywall hole,holes in drywall,UK|US,google|youtube,2,59.0,88.2,100.0,0.0,50.0,50.0
 2026-12-19,snoring,snoring,UK|US,google|youtube,1,59.0,88.2,100.0,0.0,50.0,50.0
-2026-12-19,drip nasal post,post nasal drip,UK|US,google,3,59.0,96.6,100.0,0.0,50.0,25.0
+2026-12-19,drip nasal post,post nasal drip,UK|US,google,3,59.0,96.7,100.0,0.0,50.0,25.0
 2026-12-19,airplane paper,paper airplane,UK|US,google|youtube,1,59.0,88.2,100.0,0.0,50.0,50.0
 2026-12-19,russian,russian,UK|US,google|youtube,1,59.0,88.2,100.0,0.0,50.0,50.0
-2026-12-19,schedule sleep,sleep schedule,UK|US,google,3,59.0,96.6,100.0,0.0,50.0,25.0
-2026-12-19,box cat litter use,cat to use a litter box,UK|US,google,3,59.0,96.7,100.0,0.0,50.0,25.0
-2026-12-19,baby shower,baby shower,UK|US,google,3,59.0,96.6,100.0,0.0,50.0,25.0
+2026-12-19,schedule sleep,sleep schedule,UK|US,google,3,59.0,96.7,100.0,0.0,50.0,25.0
+2026-12-19,box cat litter use,cat to use a litter box,UK|US,google,3,59.0,96.8,100.0,0.0,50.0,25.0
+2026-12-19,baby shower,baby shower,UK|US,google,3,59.0,96.7,100.0,0.0,50.0,25.0
+2026-12-19,room,room,UK|US,youtube,2,58.9,96.2,100.0,0.0,50.0,25.0
 2026-12-19,zit,zits,UK|US,google,2,58.9,96.4,100.0,0.0,50.0,25.0
+2026-12-19,drift quest stick,quest 2 stick drift,UK|US,google,2,58.9,96.2,100.0,0.0,50.0,25.0
 2026-12-19,nose running,nose from running,UK|US,google,3,58.9,96.3,100.0,0.0,50.0,25.0
+2026-12-19,coffee keurig maker,keurig coffee maker,UK|US,google,3,58.9,96.2,100.0,0.0,50.0,25.0
 2026-12-19,grip strength,grip strength,UK|US,google,2,58.9,96.4,100.0,0.0,50.0,25.0
 2026-12-19,low mode resolution sery xbox,xbox series x in low resolution mode,UK|US,google,2,58.9,96.4,100.0,0.0,50.0,25.0
 2026-12-19,google map trip,trip on google maps,UK|US,google,2,58.9,96.4,100.0,0.0,50.0,25.0
-2026-12-19,room,room,UK|US,youtube,2,58.8,96.1,100.0,0.0,50.0,25.0
+2026-12-19,day kerala trip,kerala trip for 7 days,UK|US,google,3,58.9,96.2,100.0,0.0,50.0,25.0
 2026-12-19,jam spotify,jam on spotify,UK|US,google,2,58.8,96.0,100.0,0.0,50.0,25.0
-2026-12-19,drift quest stick,quest 2 stick drift,UK|US,google,2,58.8,96.1,100.0,0.0,50.0,25.0
-2026-12-19,coffee keurig maker,keurig coffee maker,UK|US,google,3,58.8,96.1,100.0,0.0,50.0,25.0
-2026-12-19,inside windshield,inside of windshield,UK|US,google,2,58.8,95.9,100.0,0.0,50.0,25.0
+2026-12-19,drift stick xbox,xbox stick drift,UK|US,google,3,58.8,95.9,100.0,0.0,50.0,25.0
+2026-12-19,inside windshield,inside of windshield,UK|US,google,2,58.8,96.0,100.0,0.0,50.0,25.0
 2026-12-19,dog leash walk,dog to walk on a leash,UK|US,google,3,58.8,96.0,100.0,0.0,50.0,25.0
-2026-12-19,day kerala trip,kerala trip for 7 days,UK|US,google,3,58.8,96.1,100.0,0.0,50.0,25.0
-2026-12-19,ocarina song storm time,song of storms ocarina of time,UK|US,google,2,58.8,95.9,100.0,0.0,50.0,25.0
+2026-12-19,ocarina song storm time,song of storms ocarina of time,UK|US,google,2,58.8,96.0,100.0,0.0,50.0,25.0
 2026-12-19,pancake,pancakes,UK|US,google|youtube,1,58.7,87.3,100.0,0.0,50.0,50.0
 2026-12-19,plant potatoe,plant potatoes,UK|US,google|youtube,1,58.7,87.3,100.0,0.0,50.0,50.0
-2026-12-19,drift stick xbox,xbox stick drift,UK|US,google,3,58.7,95.8,100.0,0.0,50.0,25.0
 2026-12-19,about someone thinking,thinking about someone,UK|US,google|youtube,1,58.7,87.3,100.0,0.0,50.0,50.0
-2026-12-19,extract vanilla,vanilla extract,UK|US,google,2,58.7,95.6,100.0,0.0,50.0,25.0
+2026-12-19,extract vanilla,vanilla extract,UK|US,google,2,58.7,95.7,100.0,0.0,50.0,25.0
+2026-12-19,air fryer,air fryer,UK|US,google|youtube,2,58.7,87.3,100.0,0.0,50.0,50.0

@@ -6,6 +6,105 @@
   ],
   "top": [
     {
+      "topic": "what to do when bored",
+      "core": "bored",
+      "key": "bored",
+      "score": 87.3,
+      "scores": {
+        "demand": 99.4,
+        "intent": 100.0,
+        "product_fit": 100.0,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "what to do when bored",
+        "what to do when you are bored at home",
+        "what to do when your bored",
+        "what to do when your bored at home"
+      ],
+      "product_queries": [
+        "bored pdf",
+        "boredom pdf",
+        "bored pile pdf",
+        "bored panda pdf",
+        "bored of lunch pdf",
+        "bored felicita sala pdf",
+        "bored guide",
+        "the i'm bored guide",
+        "bored scottish tour guide",
+        "bored kitty game guide"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
+      "links": []
+    },
+    {
+      "topic": "start business",
+      "core": "business",
+      "key": "business",
+      "score": 86.6,
+      "scores": {
+        "demand": 99.7,
+        "intent": 100.0,
+        "product_fit": 96.7,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to start a business",
+        "how to start my own business",
+        "how to start up a business",
+        "how to start your own business",
+        "how to start business"
+      ],
+      "product_queries": [
+        "business pdf",
+        "business pdf templates",
+        "business pdf notes",
+        "business pdf class 11",
+        "business pdf textbook",
+        "business pdf class 12",
+        "what is business studies pdf",
+        "how to start a business pdf",
+        "business guides",
+        "business guide bitlife"
+      ],
+      "free_queries": [
+        "business templates free",
+        "business templates free download",
+        "business printables free",
+        "printable business cards free",
+        "printable business card template free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
       "topic": "start knitting",
       "core": "knitting",
       "key": "knitting",
@@ -13,7 +112,7 @@
       "scores": {
         "demand": 99.9,
         "intent": 100.0,
-        "product_fit": 95.5,
+        "product_fit": 95.4,
         "evergreen": 50.0,
         "breadth": 50.0
       },
@@ -63,11 +162,11 @@
       "topic": "camping for beginners",
       "core": "camping",
       "key": "camping",
-      "score": 86.1,
+      "score": 86.0,
       "scores": {
-        "demand": 98.1,
+        "demand": 98.0,
         "intent": 100.0,
-        "product_fit": 96.7,
+        "product_fit": 96.6,
         "evergreen": 50.0,
         "breadth": 50.0
       },
@@ -119,7 +218,7 @@
       "scores": {
         "demand": 99.9,
         "intent": 94.4,
-        "product_fit": 98.8,
+        "product_fit": 98.7,
         "evergreen": 50.0,
         "breadth": 50.0
       },
@@ -145,12 +244,12 @@
         "chess pdf books",
         "chess pdf for beginners",
         "chess pdf openings",
-        "chess pdf reader",
-        "chess pdf browser",
         "chess pdfcoffee",
         "chess pdf book for beginners",
         "chess pdf strategy",
-        "chess pdf file"
+        "chess pdf file",
+        "chess guide",
+        "chess guide for beginners"
       ],
       "free_queries": [
         "chess template free download",
@@ -163,14 +262,14 @@
       "links": []
     },
     {
-      "topic": "tips for drawing",
+      "topic": "drawing guide",
       "core": "drawing",
       "key": "drawing",
       "score": 84.6,
       "scores": {
         "demand": 99.2,
         "intent": 90.9,
-        "product_fit": 96.8,
+        "product_fit": 96.6,
         "evergreen": 50.0,
         "breadth": 50.0
       },
@@ -198,10 +297,10 @@
         "drawing pdf book",
         "drawing pdf for kids free",
         "drawing pdf file download",
-        "drawing pdf editor",
         "drawing pdf file",
         "drawing pdf for beginners",
-        "drawing pdf for child"
+        "drawing pdf for child",
+        "drawing guides"
       ],
       "free_queries": [
         "drawing pdf free",
@@ -217,7 +316,7 @@
       "links": []
     },
     {
-      "topic": "sourdough guide pdf",
+      "topic": "sourdough guide",
       "core": "sourdough",
       "key": "sourdough",
       "score": 84.2,
@@ -268,7 +367,7 @@
       "links": []
     },
     {
-      "topic": "gardening guide pdf",
+      "topic": "gardening guide",
       "core": "gardening",
       "key": "gardening",
       "score": 84.1,
@@ -318,53 +417,45 @@
       "links": []
     },
     {
-      "topic": "canva for beginners",
-      "core": "canva",
-      "key": "canva",
-      "score": 84.0,
+      "topic": "clean washing machine",
+      "core": "washing machine",
+      "key": "machine washing",
+      "score": 84.1,
       "scores": {
-        "demand": 99.8,
+        "demand": 99.0,
         "intent": 100.0,
-        "product_fit": 96.2,
+        "product_fit": 87.5,
         "evergreen": 50.0,
-        "breadth": 25.0
+        "breadth": 50.0
       },
       "markets": [
         "UK",
         "US"
       ],
       "sources": [
-        "google"
+        "google",
+        "youtube"
       ],
-      "query_count": 9,
+      "query_count": 4,
       "example_queries": [
-        "canva for beginners 2026",
-        "canva for beginners step by step",
-        "canva for beginners pdf",
-        "canva for beginners 2025",
-        "canva guide for beginners",
-        "canva guide template"
+        "how to clean washing machine",
+        "how to clean a washing machine",
+        "how to clean your washing machine",
+        "how to clean my washing machine"
       ],
       "product_queries": [
-        "canva pdf editor",
-        "canva pdf",
-        "canva pdf converter",
-        "canva pdf to jpg",
-        "canva pdf to png",
-        "canva pdf to ppt",
-        "canva pdf compressor",
-        "canva pdf maker",
-        "canva pdf merger",
-        "canva pdf to jpg converter"
+        "washing machine pdf",
+        "washing machine guide",
+        "washing machine guide symbols",
+        "washing machine guidelines",
+        "washing machine guide saddle",
+        "washing machine guide reddit",
+        "washing machine guide to buying",
+        "washing machine checklist",
+        "washing machine maintenance checklist",
+        "washing machine maintenance checklist pdf"
       ],
-      "free_queries": [
-        "canva checklist template free",
-        "canva templates free",
-        "canva templates free download",
-        "canva workbook template free",
-        "canva workbook template free download",
-        "canva planner template free"
-      ],
+      "free_queries": [],
       "trend_traffic": 0,
       "reddit_upvotes": 0,
       "days_seen_before": 0,
@@ -372,12 +463,12 @@
       "links": []
     },
     {
-      "topic": "baking for beginners pdf",
+      "topic": "baking for beginners",
       "core": "baking",
       "key": "baking",
       "score": 84.0,
       "scores": {
-        "demand": 97.5,
+        "demand": 97.4,
         "intent": 100.0,
         "product_fit": 99.1,
         "evergreen": 50.0,
@@ -418,14 +509,14 @@
       "links": []
     },
     {
-      "topic": "excel guide pdf",
+      "topic": "excel guide",
       "core": "excel",
       "key": "excel",
-      "score": 83.8,
+      "score": 83.9,
       "scores": {
         "demand": 99.6,
         "intent": 100.0,
-        "product_fit": 95.5,
+        "product_fit": 95.9,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -447,22 +538,21 @@
       ],
       "product_queries": [
         "excel pdf",
-        "excel pdf converter",
         "excel pdf cheat sheet",
-        "excel pdf import",
         "excel pdf book",
-        "excel pdf cutting off text",
         "excel pdf notes",
         "excel pdf çevirme",
         "excel pdf download free",
-        "excel pdf editor"
+        "excel guide",
+        "excel guide for beginners",
+        "excel guided project 1-3",
+        "excel guide pdf"
       ],
       "free_queries": [
         "excel pdf download free",
         "excel checklist template free",
         "excel templates free",
         "excel templates free download",
-        "excel workbook text converter download for mac",
         "excel planner template free",
         "excel planner template free download"
       ],
@@ -473,14 +563,68 @@
       "links": []
     },
     {
-      "topic": "journaling guide pdf",
+      "topic": "canva for beginners",
+      "core": "canva",
+      "key": "canva",
+      "score": 83.9,
+      "scores": {
+        "demand": 99.8,
+        "intent": 100.0,
+        "product_fit": 95.7,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 9,
+      "example_queries": [
+        "canva for beginners 2026",
+        "canva for beginners step by step",
+        "canva for beginners pdf",
+        "canva for beginners 2025",
+        "canva guide for beginners",
+        "canva guide template"
+      ],
+      "product_queries": [
+        "canva pdf",
+        "canva pdf compressor",
+        "canva pdf merger",
+        "canva guides",
+        "canva guidelines",
+        "canva guides and rulers",
+        "canva guide for beginners",
+        "canva guide template",
+        "canva guidebook template",
+        "canva guide pdf"
+      ],
+      "free_queries": [
+        "canva checklist template free",
+        "canva templates free",
+        "canva templates free download",
+        "canva workbook template free",
+        "canva workbook template free download",
+        "canva planner template free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "journaling guide",
       "core": "journaling",
       "key": "journaling",
       "score": 83.8,
       "scores": {
         "demand": 99.8,
         "intent": 100.0,
-        "product_fit": 95.5,
+        "product_fit": 95.3,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -576,14 +720,118 @@
       "links": []
     },
     {
-      "topic": "cricut guide pdf",
+      "topic": "grow hair",
+      "core": "hair",
+      "key": "hair",
+      "score": 83.7,
+      "scores": {
+        "demand": 99.3,
+        "intent": 100.0,
+        "product_fit": 85.5,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to grow hair fast",
+        "how to grow your hair",
+        "how to grow hair",
+        "how to grow out your hair",
+        "how to grow your hair fast"
+      ],
+      "product_queries": [
+        "hair pdf",
+        "hair pdf notes",
+        "hair pdf download",
+        "hairdressing pdf",
+        "pdf hair treatment",
+        "hairstyle pdf",
+        "hairdressing pdf notes",
+        "pdf hair restoration",
+        "hairstyle pdf download",
+        "pdf hair growth"
+      ],
+      "free_queries": [
+        "hair pdf download",
+        "hairstyle pdf download",
+        "hair template free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "train your dragon",
+      "core": "dragon",
+      "key": "dragon",
+      "score": 83.6,
+      "scores": {
+        "demand": 100.0,
+        "intent": 100.0,
+        "product_fit": 84.5,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 8,
+      "example_queries": [
+        "how to train your dragon",
+        "how to train your dragon 2",
+        "how to train your dragon 4",
+        "how to train your dragon 3",
+        "how to train your dragon 2 2027",
+        "how to train your dragon 1"
+      ],
+      "product_queries": [
+        "dragon pdf coloring page",
+        "dragon pdf coloring",
+        "pdf dragon puppet template",
+        "pdf dragon mask",
+        "dragon book pdf",
+        "dragon guide fourth wing",
+        "dragon guide",
+        "dragon guide threshing",
+        "dragon guide book",
+        "dragon guide fourth wing how to approach"
+      ],
+      "free_queries": [
+        "dragon template free",
+        "dragon template free download",
+        "dragon printable coloring pages free",
+        "dragon printable free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "cricut guide",
       "core": "cricut",
       "key": "cricut",
-      "score": 83.4,
+      "score": 83.3,
       "scores": {
-        "demand": 98.9,
+        "demand": 98.8,
         "intent": 100.0,
-        "product_fit": 95.0,
+        "product_fit": 94.6,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -605,14 +853,14 @@
       "product_queries": [
         "cricut pdf",
         "cricut pdf print and cut",
-        "cricut pdf to svg",
         "cricut pdf guide",
         "cricut pdf files",
-        "cricut pdf calibration sheet",
         "cricut pdf free download",
-        "cricut pdf import",
         "pdf cricut design space",
-        "cricut manual pdf"
+        "cricut manual pdf",
+        "cricut guide",
+        "cricut guide book",
+        "cricut guide heat"
       ],
       "free_queries": [
         "cricut pdf free download",
@@ -629,14 +877,14 @@
       "links": []
     },
     {
-      "topic": "resume ideas",
+      "topic": "resume guide",
       "core": "resume",
       "key": "resume",
-      "score": 83.2,
+      "score": 83.1,
       "scores": {
-        "demand": 97.8,
+        "demand": 97.7,
         "intent": 100.0,
-        "product_fit": 95.3,
+        "product_fit": 95.1,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -658,14 +906,14 @@
       "product_queries": [
         "resume pdf",
         "resume pdf template",
-        "resume pdf editor",
-        "resume pdf maker",
         "resume pdf free",
         "resume pdf or docx",
         "resume pdf name",
         "resume pdf example",
         "resume pdf or word",
-        "resume pdf template free download"
+        "resume pdf template free download",
+        "resume guide",
+        "resume guidelines"
       ],
       "free_queries": [
         "resume pdf free",
@@ -675,6 +923,63 @@
         "resume printable free download",
         "resume printable pdf free download",
         "printable resume templates free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "sewing guide",
+      "core": "sewing",
+      "key": "sewing",
+      "score": 83.0,
+      "scores": {
+        "demand": 98.9,
+        "intent": 100.0,
+        "product_fit": 93.4,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "sewing for beginners pdf",
+        "sewing guide for beginners",
+        "sewing guide pdf",
+        "sewing guide printable",
+        "sewing ideas for beginners"
+      ],
+      "product_queries": [
+        "sewing pdf",
+        "sewing pdf patterns",
+        "sewing pdf patterns free",
+        "sewing pdf free download",
+        "sewing pdf books",
+        "sewing pdf free download for beginners",
+        "sewing pdf free",
+        "pdf sewing patterns australia",
+        "pdf sewing patterns for women",
+        "pdf sewing pattern printing"
+      ],
+      "free_queries": [
+        "sewing pdf patterns free",
+        "sewing pdf free download",
+        "sewing pdf free download for beginners",
+        "sewing pdf free",
+        "sewing templates free",
+        "printable sewing patterns free",
+        "sewing planner pdf free",
+        "sewing planner template free",
+        "sewing planner free",
+        "sewing planner free printable"
       ],
       "trend_traffic": 0,
       "reddit_upvotes": 0,
@@ -731,127 +1036,14 @@
       "links": []
     },
     {
-      "topic": "dog training guide pdf",
-      "core": "dog training",
-      "key": "dog training",
-      "score": 82.7,
-      "scores": {
-        "demand": 99.8,
-        "intent": 100.0,
-        "product_fit": 91.0,
-        "evergreen": 50.0,
-        "breadth": 25.0
-      },
-      "markets": [
-        "UK",
-        "US"
-      ],
-      "sources": [
-        "google"
-      ],
-      "query_count": 7,
-      "example_queries": [
-        "dog training for beginners",
-        "dog training for beginners at home",
-        "dog training guide pdf",
-        "dog training guide at home",
-        "dog training guide for beginners",
-        "dog training ideas"
-      ],
-      "product_queries": [
-        "dog training pdf",
-        "dog training pdf free download",
-        "dog training pdf free",
-        "dog training pdf download",
-        "dog training pdf book",
-        "dog training pdf in hindi",
-        "dog training guide",
-        "dog training guide pdf",
-        "dog training guide free",
-        "dog training guide at home by mark hurd"
-      ],
-      "free_queries": [
-        "dog training pdf free download",
-        "dog training pdf free",
-        "dog training pdf download",
-        "dog training guide free",
-        "dog training guide pdf free download",
-        "dog training checklist printable free",
-        "dog training template free",
-        "dog training printable free",
-        "dog training books free"
-      ],
-      "trend_traffic": 0,
-      "reddit_upvotes": 0,
-      "days_seen_before": 0,
-      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-      "links": []
-    },
-    {
-      "topic": "sewing guide pdf",
-      "core": "sewing",
-      "key": "sewing",
-      "score": 82.7,
-      "scores": {
-        "demand": 97.7,
-        "intent": 100.0,
-        "product_fit": 93.6,
-        "evergreen": 50.0,
-        "breadth": 25.0
-      },
-      "markets": [
-        "UK",
-        "US"
-      ],
-      "sources": [
-        "google"
-      ],
-      "query_count": 4,
-      "example_queries": [
-        "sewing for beginners pdf",
-        "sewing guide for beginners",
-        "sewing guide pdf",
-        "sewing guide printable"
-      ],
-      "product_queries": [
-        "sewing pdf",
-        "sewing pdf patterns",
-        "sewing pdf patterns free",
-        "sewing pdf free download",
-        "sewing pdf books",
-        "sewing pdf free download for beginners",
-        "sewing pdf free",
-        "pdf sewing patterns australia",
-        "pdf sewing patterns for women",
-        "pdf sewing pattern printing"
-      ],
-      "free_queries": [
-        "sewing pdf patterns free",
-        "sewing pdf free download",
-        "sewing pdf free download for beginners",
-        "sewing pdf free",
-        "sewing templates free",
-        "printable sewing patterns free",
-        "sewing planner pdf free",
-        "sewing planner template free",
-        "sewing planner free",
-        "sewing planner free printable"
-      ],
-      "trend_traffic": 0,
-      "reddit_upvotes": 0,
-      "days_seen_before": 0,
-      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-      "links": []
-    },
-    {
       "topic": "homeschooling guide",
       "core": "homeschooling",
       "key": "homeschooling",
       "score": 82.7,
       "scores": {
-        "demand": 97.0,
+        "demand": 97.1,
         "intent": 100.0,
-        "product_fit": 94.4,
+        "product_fit": 94.3,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -895,14 +1087,122 @@
       "links": []
     },
     {
-      "topic": "crochet guide pdf",
+      "topic": "plan for a funeral",
+      "core": "funeral",
+      "key": "funeral",
+      "score": 82.7,
+      "scores": {
+        "demand": 96.0,
+        "intent": 100.0,
+        "product_fit": 95.7,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to plan for a funeral",
+        "how to plan my own funeral",
+        "how to plan your own funeral checklist"
+      ],
+      "product_queries": [
+        "funeral pdf",
+        "funeral pdf template",
+        "pdf funeral program template",
+        "pdf funeral program",
+        "pdf funeral sermons",
+        "pdf funeral home",
+        "funeral rosary pdf",
+        "funeral brochure pdf",
+        "funeral checklist pdf",
+        "funeral receipt pdf"
+      ],
+      "free_queries": [
+        "funeral checklist template free",
+        "funeral templates free",
+        "funeral templates free printable",
+        "funeral template free download",
+        "funeral planner template free",
+        "funeral bookmark template free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "dog training guide",
+      "core": "dog training",
+      "key": "dog training",
+      "score": 82.6,
+      "scores": {
+        "demand": 99.8,
+        "intent": 100.0,
+        "product_fit": 90.6,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 7,
+      "example_queries": [
+        "dog training for beginners",
+        "dog training for beginners at home",
+        "dog training guide pdf",
+        "dog training guide at home",
+        "dog training guide for beginners",
+        "dog training ideas"
+      ],
+      "product_queries": [
+        "dog training pdf",
+        "dog training pdf free download",
+        "dog training pdf free",
+        "dog training pdf download",
+        "dog training pdf book",
+        "dog training guide",
+        "dog training guide pdf",
+        "dog training guide free",
+        "dog training guide at home by mark hurd",
+        "dog training guide pdf free download"
+      ],
+      "free_queries": [
+        "dog training pdf free download",
+        "dog training pdf free",
+        "dog training pdf download",
+        "dog training guide free",
+        "dog training guide pdf free download",
+        "dog training checklist printable free",
+        "dog training template free",
+        "dog training printable free",
+        "dog training books free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "crochet guide",
       "core": "crochet",
       "key": "crochet",
-      "score": 82.5,
+      "score": 82.4,
       "scores": {
         "demand": 100.0,
         "intent": 100.0,
-        "product_fit": 90.0,
+        "product_fit": 89.5,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -953,71 +1253,14 @@
       "links": []
     },
     {
-      "topic": "laundry guide",
-      "core": "laundry",
-      "key": "laundry",
-      "score": 82.5,
-      "scores": {
-        "demand": 98.1,
-        "intent": 100.0,
-        "product_fit": 92.2,
-        "evergreen": 50.0,
-        "breadth": 25.0
-      },
-      "markets": [
-        "UK",
-        "US"
-      ],
-      "sources": [
-        "google"
-      ],
-      "query_count": 5,
-      "example_queries": [
-        "laundry guide for beginners",
-        "how to do laundry for beginners pdf",
-        "laundry guide printable",
-        "laundry guide pdf",
-        "laundry guide uk"
-      ],
-      "product_queries": [
-        "laundry pdf",
-        "laundry pdf notes",
-        "pdf laundry symbols",
-        "laundry guide pdf free download",
-        "laundry guide pdf",
-        "laundry symbols pdf free download",
-        "laundry sop pdf free download",
-        "laundry book pdf",
-        "french laundry pdf",
-        "laundry checklist pdf"
-      ],
-      "free_queries": [
-        "laundry guide pdf free download",
-        "laundry symbols pdf free download",
-        "laundry sop pdf free download",
-        "laundry template free download",
-        "laundry template free download pdf",
-        "laundry template free download word",
-        "laundry template free",
-        "laundry printables free",
-        "laundry list workbook pdf free download",
-        "laundry planner free"
-      ],
-      "trend_traffic": 0,
-      "reddit_upvotes": 0,
-      "days_seen_before": 0,
-      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-      "links": []
-    },
-    {
       "topic": "event planning guide",
       "core": "event planning",
       "key": "event planning",
       "score": 82.4,
       "scores": {
-        "demand": 98.3,
+        "demand": 98.2,
         "intent": 100.0,
-        "product_fit": 91.8,
+        "product_fit": 91.7,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -1067,14 +1310,71 @@
       "links": []
     },
     {
-      "topic": "meal prep guide pdf",
+      "topic": "laundry guide",
+      "core": "laundry",
+      "key": "laundry",
+      "score": 82.4,
+      "scores": {
+        "demand": 98.0,
+        "intent": 100.0,
+        "product_fit": 91.9,
+        "evergreen": 50.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "laundry guide for beginners",
+        "how to do laundry for beginners pdf",
+        "laundry guide printable",
+        "laundry guide pdf",
+        "laundry guide uk"
+      ],
+      "product_queries": [
+        "laundry pdf",
+        "laundry pdf notes",
+        "pdf laundry symbols",
+        "laundry guide pdf free download",
+        "laundry guide pdf",
+        "laundry symbols pdf free download",
+        "laundry sop pdf free download",
+        "laundry book pdf",
+        "french laundry pdf",
+        "laundry checklist pdf"
+      ],
+      "free_queries": [
+        "laundry guide pdf free download",
+        "laundry symbols pdf free download",
+        "laundry sop pdf free download",
+        "laundry template free download",
+        "laundry template free download pdf",
+        "laundry template free download word",
+        "laundry template free",
+        "laundry printables free",
+        "laundry list workbook pdf free download",
+        "laundry planner free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "meal prep guide",
       "core": "meal prep",
       "key": "meal prep",
       "score": 82.3,
       "scores": {
-        "demand": 98.8,
+        "demand": 98.7,
         "intent": 100.0,
-        "product_fit": 90.5,
+        "product_fit": 90.8,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -1123,12 +1423,12 @@
       "links": []
     },
     {
-      "topic": "wedding planning guide pdf",
+      "topic": "wedding planning guide",
       "core": "wedding planning",
       "key": "planning wedding",
       "score": 81.9,
       "scores": {
-        "demand": 98.9,
+        "demand": 98.8,
         "intent": 100.0,
         "product_fit": 89.0,
         "evergreen": 50.0,
@@ -1180,7 +1480,7 @@
       "links": []
     },
     {
-      "topic": "spanish study guide pdf",
+      "topic": "spanish study guide",
       "core": "spanish study",
       "key": "spanish study",
       "score": 81.7,
@@ -1231,9 +1531,9 @@
       "key": "planner travel",
       "score": 81.4,
       "scores": {
-        "demand": 97.0,
+        "demand": 97.1,
         "intent": 100.0,
-        "product_fit": 89.2,
+        "product_fit": 89.0,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -1279,104 +1579,1116 @@
       "days_seen_before": 0,
       "suggested_angle": "Planner + checklist pack (printable), with a timeline",
       "links": []
-    },
+    }
+  ],
+  "per_market": {
+    "US": [
+      {
+        "topic": "what to do when bored",
+        "core": "bored",
+        "key": "bored",
+        "score": 87.3,
+        "scores": {
+          "demand": 99.4,
+          "intent": 100.0,
+          "product_fit": 100.0,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "what to do when bored",
+          "what to do when you are bored at home",
+          "what to do when your bored",
+          "what to do when your bored at home"
+        ],
+        "product_queries": [
+          "bored pdf",
+          "boredom pdf",
+          "bored pile pdf",
+          "bored panda pdf",
+          "bored of lunch pdf",
+          "bored felicita sala pdf",
+          "bored guide",
+          "the i'm bored guide",
+          "bored scottish tour guide",
+          "bored kitty game guide"
+        ],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
+        "links": []
+      },
+      {
+        "topic": "start business",
+        "core": "business",
+        "key": "business",
+        "score": 86.6,
+        "scores": {
+          "demand": 99.7,
+          "intent": 100.0,
+          "product_fit": 96.7,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "how to start a business",
+          "how to start my own business",
+          "how to start up a business",
+          "how to start your own business",
+          "how to start business"
+        ],
+        "product_queries": [
+          "business pdf",
+          "business pdf templates",
+          "business pdf notes",
+          "business pdf class 11",
+          "business pdf textbook",
+          "business pdf class 12",
+          "what is business studies pdf",
+          "how to start a business pdf",
+          "business guides",
+          "business guide bitlife"
+        ],
+        "free_queries": [
+          "business templates free",
+          "business templates free download",
+          "business printables free",
+          "printable business cards free",
+          "printable business card template free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "start knitting",
+        "core": "knitting",
+        "key": "knitting",
+        "score": 86.3,
+        "scores": {
+          "demand": 99.9,
+          "intent": 100.0,
+          "product_fit": 95.4,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 7,
+        "example_queries": [
+          "knitting for beginners step by step",
+          "knitting guide for beginners",
+          "knitting guide pdf",
+          "knitting guide for beginners pdf",
+          "knitting ideas for beginners",
+          "how to start knitting"
+        ],
+        "product_queries": [
+          "knitting pdf",
+          "knitting pdf free download",
+          "knitting pdf book",
+          "knitting pdf patterns",
+          "pdf knitting patterns free download",
+          "pdf knitting patterns free",
+          "knitting abbreviations pdf",
+          "vogue knitting pdf",
+          "knitting guide",
+          "knitting guide for beginners"
+        ],
+        "free_queries": [
+          "knitting pdf free download",
+          "pdf knitting patterns free download",
+          "pdf knitting patterns free",
+          "printable knitting patterns free",
+          "printable knitting graph paper free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "camping for beginners",
+        "core": "camping",
+        "key": "camping",
+        "score": 86.0,
+        "scores": {
+          "demand": 98.0,
+          "intent": 100.0,
+          "product_fit": 96.6,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "checklist for camping",
+          "camping for beginners checklist",
+          "camping for beginners uk",
+          "camping guide for beginners"
+        ],
+        "product_queries": [
+          "camping pdf",
+          "pdf camping checklist",
+          "pdf camping list",
+          "pdf camping trip",
+          "camping knots pdf",
+          "camping knots pdf free download",
+          "camping worksheets pdf",
+          "camping cookbook pdf",
+          "camping checklist pdf rei",
+          "camping skills 2 pdf"
+        ],
+        "free_queries": [
+          "camping knots pdf free download",
+          "camping template free",
+          "camping invitations templates free",
+          "camping printables free",
+          "camping trip planner free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn chess",
+        "core": "chess",
+        "key": "chess",
+        "score": 86.0,
+        "scores": {
+          "demand": 99.9,
+          "intent": 94.4,
+          "product_fit": 98.7,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 10,
+        "example_queries": [
+          "chess for beginners pdf",
+          "chess guide for beginners",
+          "chess guide pdf",
+          "chess ideas for beginners",
+          "chess ideas pdf",
+          "how to plan in chess"
+        ],
+        "product_queries": [
+          "chess pdf",
+          "chess pdf books",
+          "chess pdf for beginners",
+          "chess pdf openings",
+          "chess pdfcoffee",
+          "chess pdf book for beginners",
+          "chess pdf strategy",
+          "chess pdf file",
+          "chess guide",
+          "chess guide for beginners"
+        ],
+        "free_queries": [
+          "chess template free download",
+          "chess template free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "checklist for starting a business",
+        "core": "starting a business",
+        "key": "business starting",
+        "score": 83.7,
+        "scores": {
+          "demand": 90.5,
+          "intent": 100.0,
+          "product_fit": 96.0,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 2,
+        "example_queries": [
+          "step by step guide to starting a business",
+          "checklist for starting a business"
+        ],
+        "product_queries": [
+          "starting a business pdf",
+          "starting a business pdf free download",
+          "starting a business pdf download",
+          "starting a business checklist pdf",
+          "starting a business 101 pdf",
+          "starting a business checklist pdf free download",
+          "starting a business book pdf",
+          "starting a small business pdf",
+          "starting a business guide pdf",
+          "starting a business guide"
+        ],
+        "free_queries": [
+          "starting a business pdf free download",
+          "starting a business pdf download",
+          "starting a business checklist pdf free download",
+          "starting a business template free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "drawing guide",
+        "core": "drawing",
+        "key": "drawing",
+        "score": 84.6,
+        "scores": {
+          "demand": 99.2,
+          "intent": 90.9,
+          "product_fit": 96.6,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 7,
+        "example_queries": [
+          "ideas for drawing",
+          "drawing for beginners step by step",
+          "drawing for beginners pdf",
+          "drawing guide pdf",
+          "tips for drawing",
+          "drawing guide for beginners"
+        ],
+        "product_queries": [
+          "drawing pdf",
+          "drawing pdf free",
+          "drawing pdf for kids",
+          "drawing pdf book",
+          "drawing pdf for kids free",
+          "drawing pdf file download",
+          "drawing pdf file",
+          "drawing pdf for beginners",
+          "drawing pdf for child",
+          "drawing guides"
+        ],
+        "free_queries": [
+          "drawing pdf free",
+          "drawing pdf for kids free",
+          "drawing pdf file download",
+          "drawing templates free",
+          "drawing printable free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "sourdough guide",
+        "core": "sourdough",
+        "key": "sourdough",
+        "score": 84.2,
+        "scores": {
+          "demand": 99.1,
+          "intent": 100.0,
+          "product_fit": 97.7,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google"
+        ],
+        "query_count": 6,
+        "example_queries": [
+          "beginners guide to sourdough",
+          "sourdough for beginners guide",
+          "sourdough for beginners step by step",
+          "sourdough guide for beginners",
+          "sourdough guide pdf",
+          "sourdough for beginners uk"
+        ],
+        "product_queries": [
+          "sourdough pdf",
+          "sourdough pdf free download",
+          "sourdough pdf book",
+          "sourdough pdf for beginners",
+          "sourdough pdf guide",
+          "sourdough pdf recipe",
+          "pdf sourdough starter",
+          "sourdough schedule pdf",
+          "sourdough schedule pdf free download",
+          "sourdough 101 pdf"
+        ],
+        "free_queries": [
+          "sourdough pdf free download",
+          "sourdough schedule pdf free download",
+          "sourdough label template free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "gardening guide",
+        "core": "gardening",
+        "key": "gardening",
+        "score": 84.1,
+        "scores": {
+          "demand": 99.0,
+          "intent": 100.0,
+          "product_fit": 97.5,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "gardening for beginners pdf",
+          "gardening for beginners uk",
+          "gardening guide for beginners",
+          "gardening ideas for beginners",
+          "gardening guide pdf"
+        ],
+        "product_queries": [
+          "gardening pdf",
+          "gardening pdf free download",
+          "gardening pdf books",
+          "gardening pdf notes",
+          "gardening vocabulary pdf",
+          "kitchen gardening pdf",
+          "vertical gardening pdf",
+          "terrace gardening pdf",
+          "vegetable gardening pdf",
+          "gardening worksheets pdf"
+        ],
+        "free_queries": [
+          "gardening pdf free download",
+          "gardening templates free",
+          "gardening printables free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "clean washing machine",
+        "core": "washing machine",
+        "key": "machine washing",
+        "score": 84.1,
+        "scores": {
+          "demand": 99.0,
+          "intent": 100.0,
+          "product_fit": 87.5,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to clean washing machine",
+          "how to clean a washing machine",
+          "how to clean your washing machine",
+          "how to clean my washing machine"
+        ],
+        "product_queries": [
+          "washing machine pdf",
+          "washing machine guide",
+          "washing machine guide symbols",
+          "washing machine guidelines",
+          "washing machine guide saddle",
+          "washing machine guide reddit",
+          "washing machine guide to buying",
+          "washing machine checklist",
+          "washing machine maintenance checklist",
+          "washing machine maintenance checklist pdf"
+        ],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      }
+    ],
+    "UK": [
+      {
+        "topic": "what to do when bored",
+        "core": "bored",
+        "key": "bored",
+        "score": 87.3,
+        "scores": {
+          "demand": 99.4,
+          "intent": 100.0,
+          "product_fit": 100.0,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "what to do when bored",
+          "what to do when you are bored at home",
+          "what to do when your bored",
+          "what to do when your bored at home"
+        ],
+        "product_queries": [
+          "bored pdf",
+          "boredom pdf",
+          "bored pile pdf",
+          "bored panda pdf",
+          "bored of lunch pdf",
+          "bored felicita sala pdf",
+          "bored guide",
+          "the i'm bored guide",
+          "bored scottish tour guide",
+          "bored kitty game guide"
+        ],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
+        "links": []
+      },
+      {
+        "topic": "start business",
+        "core": "business",
+        "key": "business",
+        "score": 86.6,
+        "scores": {
+          "demand": 99.7,
+          "intent": 100.0,
+          "product_fit": 96.7,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "how to start a business",
+          "how to start my own business",
+          "how to start up a business",
+          "how to start your own business",
+          "how to start business"
+        ],
+        "product_queries": [
+          "business pdf",
+          "business pdf templates",
+          "business pdf notes",
+          "business pdf class 11",
+          "business pdf textbook",
+          "business pdf class 12",
+          "what is business studies pdf",
+          "how to start a business pdf",
+          "business guides",
+          "business guide bitlife"
+        ],
+        "free_queries": [
+          "business templates free",
+          "business templates free download",
+          "business printables free",
+          "printable business cards free",
+          "printable business card template free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "start knitting",
+        "core": "knitting",
+        "key": "knitting",
+        "score": 86.3,
+        "scores": {
+          "demand": 99.9,
+          "intent": 100.0,
+          "product_fit": 95.4,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 7,
+        "example_queries": [
+          "knitting for beginners step by step",
+          "knitting guide for beginners",
+          "knitting guide pdf",
+          "knitting guide for beginners pdf",
+          "knitting ideas for beginners",
+          "how to start knitting"
+        ],
+        "product_queries": [
+          "knitting pdf",
+          "knitting pdf free download",
+          "knitting pdf book",
+          "knitting pdf patterns",
+          "pdf knitting patterns free download",
+          "pdf knitting patterns free",
+          "knitting abbreviations pdf",
+          "vogue knitting pdf",
+          "knitting guide",
+          "knitting guide for beginners"
+        ],
+        "free_queries": [
+          "knitting pdf free download",
+          "pdf knitting patterns free download",
+          "pdf knitting patterns free",
+          "printable knitting patterns free",
+          "printable knitting graph paper free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn chess",
+        "core": "chess",
+        "key": "chess",
+        "score": 86.0,
+        "scores": {
+          "demand": 99.9,
+          "intent": 94.4,
+          "product_fit": 98.7,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 10,
+        "example_queries": [
+          "chess for beginners pdf",
+          "chess guide for beginners",
+          "chess guide pdf",
+          "chess ideas for beginners",
+          "chess ideas pdf",
+          "how to plan in chess"
+        ],
+        "product_queries": [
+          "chess pdf",
+          "chess pdf books",
+          "chess pdf for beginners",
+          "chess pdf openings",
+          "chess pdfcoffee",
+          "chess pdf book for beginners",
+          "chess pdf strategy",
+          "chess pdf file",
+          "chess guide",
+          "chess guide for beginners"
+        ],
+        "free_queries": [
+          "chess template free download",
+          "chess template free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "camping for beginners",
+        "core": "camping",
+        "key": "camping",
+        "score": 86.0,
+        "scores": {
+          "demand": 98.0,
+          "intent": 100.0,
+          "product_fit": 96.6,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "checklist for camping",
+          "camping for beginners checklist",
+          "camping for beginners uk",
+          "camping guide for beginners"
+        ],
+        "product_queries": [
+          "camping pdf",
+          "pdf camping checklist",
+          "pdf camping list",
+          "pdf camping trip",
+          "camping knots pdf",
+          "camping knots pdf free download",
+          "camping worksheets pdf",
+          "camping cookbook pdf",
+          "camping checklist pdf rei",
+          "camping skills 2 pdf"
+        ],
+        "free_queries": [
+          "camping knots pdf free download",
+          "camping template free",
+          "camping invitations templates free",
+          "camping printables free",
+          "camping trip planner free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "drawing guide",
+        "core": "drawing",
+        "key": "drawing",
+        "score": 84.6,
+        "scores": {
+          "demand": 99.2,
+          "intent": 90.9,
+          "product_fit": 96.6,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 7,
+        "example_queries": [
+          "ideas for drawing",
+          "drawing for beginners step by step",
+          "drawing for beginners pdf",
+          "drawing guide pdf",
+          "tips for drawing",
+          "drawing guide for beginners"
+        ],
+        "product_queries": [
+          "drawing pdf",
+          "drawing pdf free",
+          "drawing pdf for kids",
+          "drawing pdf book",
+          "drawing pdf for kids free",
+          "drawing pdf file download",
+          "drawing pdf file",
+          "drawing pdf for beginners",
+          "drawing pdf for child",
+          "drawing guides"
+        ],
+        "free_queries": [
+          "drawing pdf free",
+          "drawing pdf for kids free",
+          "drawing pdf file download",
+          "drawing templates free",
+          "drawing printable free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "sourdough guide",
+        "core": "sourdough",
+        "key": "sourdough",
+        "score": 84.2,
+        "scores": {
+          "demand": 99.1,
+          "intent": 100.0,
+          "product_fit": 97.7,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google"
+        ],
+        "query_count": 6,
+        "example_queries": [
+          "beginners guide to sourdough",
+          "sourdough for beginners guide",
+          "sourdough for beginners step by step",
+          "sourdough guide for beginners",
+          "sourdough guide pdf",
+          "sourdough for beginners uk"
+        ],
+        "product_queries": [
+          "sourdough pdf",
+          "sourdough pdf free download",
+          "sourdough pdf book",
+          "sourdough pdf for beginners",
+          "sourdough pdf guide",
+          "sourdough pdf recipe",
+          "pdf sourdough starter",
+          "sourdough schedule pdf",
+          "sourdough schedule pdf free download",
+          "sourdough 101 pdf"
+        ],
+        "free_queries": [
+          "sourdough pdf free download",
+          "sourdough schedule pdf free download",
+          "sourdough label template free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "clean washing machine",
+        "core": "washing machine",
+        "key": "machine washing",
+        "score": 84.1,
+        "scores": {
+          "demand": 99.0,
+          "intent": 100.0,
+          "product_fit": 87.5,
+          "evergreen": 50.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to clean washing machine",
+          "how to clean a washing machine",
+          "how to clean your washing machine",
+          "how to clean my washing machine"
+        ],
+        "product_queries": [
+          "washing machine pdf",
+          "washing machine guide",
+          "washing machine guide symbols",
+          "washing machine guidelines",
+          "washing machine guide saddle",
+          "washing machine guide reddit",
+          "washing machine guide to buying",
+          "washing machine checklist",
+          "washing machine maintenance checklist",
+          "washing machine maintenance checklist pdf"
+        ],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "gardening guide",
+        "core": "gardening",
+        "key": "gardening",
+        "score": 84.1,
+        "scores": {
+          "demand": 99.0,
+          "intent": 100.0,
+          "product_fit": 97.5,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "gardening for beginners pdf",
+          "gardening for beginners uk",
+          "gardening guide for beginners",
+          "gardening ideas for beginners",
+          "gardening guide pdf"
+        ],
+        "product_queries": [
+          "gardening pdf",
+          "gardening pdf free download",
+          "gardening pdf books",
+          "gardening pdf notes",
+          "gardening vocabulary pdf",
+          "kitchen gardening pdf",
+          "vertical gardening pdf",
+          "terrace gardening pdf",
+          "vegetable gardening pdf",
+          "gardening worksheets pdf"
+        ],
+        "free_queries": [
+          "gardening pdf free download",
+          "gardening templates free",
+          "gardening printables free"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "baking for beginners",
+        "core": "baking",
+        "key": "baking",
+        "score": 84.0,
+        "scores": {
+          "demand": 97.4,
+          "intent": 100.0,
+          "product_fit": 99.1,
+          "evergreen": 50.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google"
+        ],
+        "query_count": 3,
+        "example_queries": [
+          "baking for beginners pdf",
+          "baking guide for beginners",
+          "baking guide for beginners pdf"
+        ],
+        "product_queries": [
+          "baking pdf",
+          "baking pdf books",
+          "baking pdf notes",
+          "baking pdf recipes",
+          "professional baking pdf",
+          "baking yesteryear pdf",
+          "baking terminologies pdf",
+          "baking guide",
+          "baking guide eq",
+          "baking guide for beginners"
+        ],
+        "free_queries": [
+          "baking templates free download"
+        ],
+        "trend_traffic": 0,
+        "reddit_upvotes": 0,
+        "days_seen_before": 0,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      }
+    ]
+  },
+  "new_problems": [
     {
-      "topic": "chicken guide",
-      "core": "chicken",
-      "key": "chicken",
-      "score": 81.0,
+      "topic": "what to do when bored",
+      "core": "bored",
+      "key": "bored",
+      "score": 87.3,
       "scores": {
         "demand": 99.4,
         "intent": 100.0,
-        "product_fit": 84.7,
+        "product_fit": 100.0,
         "evergreen": 50.0,
-        "breadth": 25.0
+        "breadth": 50.0
       },
       "markets": [
         "UK",
         "US"
       ],
       "sources": [
-        "google"
+        "google",
+        "youtube"
       ],
-      "query_count": 5,
+      "query_count": 4,
       "example_queries": [
-        "chickens for beginners uk",
-        "best chickens for beginners",
-        "chicken guide",
-        "chicken guide for beginners",
-        "chicken ideas"
+        "what to do when bored",
+        "what to do when you are bored at home",
+        "what to do when your bored",
+        "what to do when your bored at home"
       ],
       "product_queries": [
-        "chicken pdf",
-        "chicken pdf free download",
-        "chicken pdf recipe",
-        "pdf chicken soup for the soul",
-        "pdf chicken farming",
-        "pdf chicken coop plans",
-        "pdf chicken salad chick menu",
-        "pdf chicken soup",
-        "pdf chicken coop",
-        "chicken pox pdf"
+        "bored pdf",
+        "boredom pdf",
+        "bored pile pdf",
+        "bored panda pdf",
+        "bored of lunch pdf",
+        "bored felicita sala pdf",
+        "bored guide",
+        "the i'm bored guide",
+        "bored scottish tour guide",
+        "bored kitty game guide"
       ],
-      "free_queries": [
-        "chicken pdf free download",
-        "chicken template free printable",
-        "chicken template free",
-        "chicken printable free"
-      ],
+      "free_queries": [],
       "trend_traffic": 0,
       "reddit_upvotes": 0,
       "days_seen_before": 0,
-      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
       "links": []
     },
     {
-      "topic": "photography guide pdf",
-      "core": "photography",
-      "key": "photography",
-      "score": 80.7,
+      "topic": "start business",
+      "core": "business",
+      "key": "business",
+      "score": 86.6,
       "scores": {
         "demand": 99.7,
         "intent": 100.0,
-        "product_fit": 83.2,
+        "product_fit": 96.7,
         "evergreen": 50.0,
-        "breadth": 25.0
+        "breadth": 50.0
       },
       "markets": [
         "UK",
         "US"
       ],
       "sources": [
-        "google"
+        "google",
+        "youtube"
       ],
-      "query_count": 6,
+      "query_count": 5,
       "example_queries": [
-        "photography for beginners pdf",
-        "photography guide for beginners",
-        "photography guide pdf",
-        "photography ideas for beginners",
-        "photography ideas at home",
-        "photography ideas at home for beginners"
+        "how to start a business",
+        "how to start my own business",
+        "how to start up a business",
+        "how to start your own business",
+        "how to start business"
       ],
       "product_queries": [
-        "photography pdf",
-        "photography pdf notes",
-        "photography pdf books",
-        "photography pdf portfolio examples",
-        "photography pdf download",
-        "photography pdf portfolio",
-        "photography pdf guide",
-        "photography pdf notes free download",
-        "photography pdf course",
-        "photography guide"
+        "business pdf",
+        "business pdf templates",
+        "business pdf notes",
+        "business pdf class 11",
+        "business pdf textbook",
+        "business pdf class 12",
+        "what is business studies pdf",
+        "how to start a business pdf",
+        "business guides",
+        "business guide bitlife"
       ],
       "free_queries": [
-        "photography pdf download",
-        "photography pdf notes free download",
-        "photography guide free",
-        "photography templates free download",
-        "photography booking app free"
+        "business templates free",
+        "business templates free download",
+        "business printables free",
+        "printable business cards free",
+        "printable business card template free"
       ],
       "trend_traffic": 0,
       "reddit_upvotes": 0,
@@ -1385,14 +2697,261 @@
       "links": []
     },
     {
-      "topic": "moving house guide",
-      "core": "moving house",
-      "key": "house moving",
-      "score": 80.2,
+      "topic": "clean washing machine",
+      "core": "washing machine",
+      "key": "machine washing",
+      "score": 84.1,
       "scores": {
-        "demand": 97.5,
+        "demand": 99.0,
         "intent": 100.0,
-        "product_fit": 84.0,
+        "product_fit": 87.5,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to clean washing machine",
+        "how to clean a washing machine",
+        "how to clean your washing machine",
+        "how to clean my washing machine"
+      ],
+      "product_queries": [
+        "washing machine pdf",
+        "washing machine guide",
+        "washing machine guide symbols",
+        "washing machine guidelines",
+        "washing machine guide saddle",
+        "washing machine guide reddit",
+        "washing machine guide to buying",
+        "washing machine checklist",
+        "washing machine maintenance checklist",
+        "washing machine maintenance checklist pdf"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "checklist for starting a business",
+      "core": "starting a business",
+      "key": "business starting",
+      "score": 83.7,
+      "scores": {
+        "demand": 90.5,
+        "intent": 100.0,
+        "product_fit": 96.0,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "step by step guide to starting a business",
+        "checklist for starting a business"
+      ],
+      "product_queries": [
+        "starting a business pdf",
+        "starting a business pdf free download",
+        "starting a business pdf download",
+        "starting a business checklist pdf",
+        "starting a business 101 pdf",
+        "starting a business checklist pdf free download",
+        "starting a business book pdf",
+        "starting a small business pdf",
+        "starting a business guide pdf",
+        "starting a business guide"
+      ],
+      "free_queries": [
+        "starting a business pdf free download",
+        "starting a business pdf download",
+        "starting a business checklist pdf free download",
+        "starting a business template free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "grow hair",
+      "core": "hair",
+      "key": "hair",
+      "score": 83.7,
+      "scores": {
+        "demand": 99.3,
+        "intent": 100.0,
+        "product_fit": 85.5,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to grow hair fast",
+        "how to grow your hair",
+        "how to grow hair",
+        "how to grow out your hair",
+        "how to grow your hair fast"
+      ],
+      "product_queries": [
+        "hair pdf",
+        "hair pdf notes",
+        "hair pdf download",
+        "hairdressing pdf",
+        "pdf hair treatment",
+        "hairstyle pdf",
+        "hairdressing pdf notes",
+        "pdf hair restoration",
+        "hairstyle pdf download",
+        "pdf hair growth"
+      ],
+      "free_queries": [
+        "hair pdf download",
+        "hairstyle pdf download",
+        "hair template free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "train your dragon",
+      "core": "dragon",
+      "key": "dragon",
+      "score": 83.6,
+      "scores": {
+        "demand": 100.0,
+        "intent": 100.0,
+        "product_fit": 84.5,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 8,
+      "example_queries": [
+        "how to train your dragon",
+        "how to train your dragon 2",
+        "how to train your dragon 4",
+        "how to train your dragon 3",
+        "how to train your dragon 2 2027",
+        "how to train your dragon 1"
+      ],
+      "product_queries": [
+        "dragon pdf coloring page",
+        "dragon pdf coloring",
+        "pdf dragon puppet template",
+        "pdf dragon mask",
+        "dragon book pdf",
+        "dragon guide fourth wing",
+        "dragon guide",
+        "dragon guide threshing",
+        "dragon guide book",
+        "dragon guide fourth wing how to approach"
+      ],
+      "free_queries": [
+        "dragon template free",
+        "dragon template free download",
+        "dragon printable coloring pages free",
+        "dragon printable free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "checklist for buying a house",
+      "core": "buying a house",
+      "key": "buying house",
+      "score": 82.8,
+      "scores": {
+        "demand": 96.3,
+        "intent": 100.0,
+        "product_fit": 85.6,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "step by step guide to buying a house",
+        "checklist for buying a house",
+        "step by step guide to buying a house uk"
+      ],
+      "product_queries": [
+        "buying a house pdf",
+        "buying a house checklist pdf",
+        "buying a house checklist uk pdf",
+        "buying a house for dummies pdf",
+        "buying a house checklist uk pdf free download",
+        "buying a house checklist uk pdf free",
+        "buying a home 101 pdf",
+        "buying a house worksheet for students pdf",
+        "buying a council house new rules pdf",
+        "contract for buying a house from owner pdf"
+      ],
+      "free_queries": [
+        "buying a house checklist uk pdf free download",
+        "buying a house checklist uk pdf free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "plan for a funeral",
+      "core": "funeral",
+      "key": "funeral",
+      "score": 82.7,
+      "scores": {
+        "demand": 96.0,
+        "intent": 100.0,
+        "product_fit": 95.7,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -1405,28 +2964,29 @@
       ],
       "query_count": 3,
       "example_queries": [
-        "moving house guide uk",
-        "moving house guide checklist",
-        "checklist for moving house"
+        "how to plan for a funeral",
+        "how to plan my own funeral",
+        "how to plan your own funeral checklist"
       ],
       "product_queries": [
-        "moving out pdf",
-        "moving house checklist pdf",
-        "moving house checklist pdf free download",
-        "moving house checklist uk pdf",
-        "moving house social story pdf",
-        "moving house dolphin readers pdf",
-        "moving house checklist australia pdf",
-        "moving house checklist template pdf",
-        "moving house checklist printable pdf free",
-        "moving house by jean sng pdf"
+        "funeral pdf",
+        "funeral pdf template",
+        "pdf funeral program template",
+        "pdf funeral program",
+        "pdf funeral sermons",
+        "pdf funeral home",
+        "funeral rosary pdf",
+        "funeral brochure pdf",
+        "funeral checklist pdf",
+        "funeral receipt pdf"
       ],
       "free_queries": [
-        "moving house checklist pdf free download",
-        "moving house checklist printable pdf free",
-        "moving house templates free",
-        "moving house template free download",
-        "moving house planner free"
+        "funeral checklist template free",
+        "funeral templates free",
+        "funeral templates free printable",
+        "funeral template free download",
+        "funeral planner template free",
+        "funeral bookmark template free"
       ],
       "trend_traffic": 0,
       "reddit_upvotes": 0,
@@ -1435,14 +2995,61 @@
       "links": []
     },
     {
-      "topic": "canning guide pdf",
-      "core": "canning",
-      "key": "canning",
+      "topic": "start selling on amazon",
+      "core": "selling on amazon",
+      "key": "amazon selling",
+      "score": 80.4,
+      "scores": {
+        "demand": 89.0,
+        "intent": 100.0,
+        "product_fit": 84.8,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "step by step guide to selling on amazon",
+        "how to start selling on amazon"
+      ],
+      "product_queries": [
+        "selling on amazon pdf",
+        "selling on amazon guide pdf",
+        "selling on amazon book pdf",
+        "selling on amazon for dummies pdf",
+        "selling on amazon for dummies pdf free download",
+        "selling on amazon for dummies pdf download",
+        "selling pdfs on amazon",
+        "beginner's guide to selling on amazon pdf",
+        "selling on amazon guide",
+        "selling on amazon beginners guide"
+      ],
+      "free_queries": [
+        "selling on amazon for dummies pdf free download",
+        "selling on amazon for dummies pdf download"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start writing a book",
+      "core": "writing a book",
+      "key": "book writing",
       "score": 79.4,
       "scores": {
-        "demand": 98.7,
+        "demand": 94.2,
         "intent": 100.0,
-        "product_fit": 79.2,
+        "product_fit": 84.4,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -1452,54 +3059,234 @@
       ],
       "sources": [
         "google"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to start writing a book",
+        "how to plan out writing a book"
+      ],
+      "product_queries": [
+        "writing a book pdf",
+        "writing a story pdf",
+        "writing a book template pdf",
+        "writing a book review pdf",
+        "writing a children's book pdf",
+        "writing a book report pdf",
+        "writing book pdf for kids",
+        "writing book pdf in english",
+        "writing a book for beginners pdf",
+        "writing a book template free pdf"
+      ],
+      "free_queries": [
+        "writing a book template free pdf",
+        "writing a book template free",
+        "writing a book template free printable"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start dropshipping",
+      "core": "dropshipping",
+      "key": "dropshipping",
+      "score": 78.8,
+      "scores": {
+        "demand": 87.3,
+        "intent": 100.0,
+        "product_fit": 80.4,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to start dropshipping",
+        "step by step guide to dropshipping"
+      ],
+      "product_queries": [
+        "dropshipping pdf",
+        "dropshipping pdf free download",
+        "dropshipping pdf download",
+        "dropshipping pdf 2025",
+        "dropshipping pdf course",
+        "dropshipping pdf book",
+        "dropshipping pdf guide",
+        "dropshipping pdf free download for beginners",
+        "dropshipping pdf 2026",
+        "dropshipping 101 pdf"
+      ],
+      "free_queries": [
+        "dropshipping pdf free download",
+        "dropshipping pdf download",
+        "dropshipping pdf free download for beginners",
+        "dropshipping template free",
+        "dropshipping website template free",
+        "dropshipping excel template free",
+        "dropshipping books pdf free download"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "checklist for buying a used car",
+      "core": "buying a used car",
+      "key": "buying car used",
+      "score": 77.9,
+      "scores": {
+        "demand": 91.1,
+        "intent": 100.0,
+        "product_fit": 72.1,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 1,
+      "example_queries": [
+        "checklist for buying a used car"
+      ],
+      "product_queries": [
+        "buying a used car checklist pdf",
+        "buying a used car checklist pdf free",
+        "buying a used car checklist pdf free download",
+        "buying a used car listening answers pdf",
+        "printable checklist for buying a used car pdf",
+        "checklist for buying a used car from private seller pdf",
+        "buying a used car guide",
+        "buying a used car guide reddit",
+        "buying a used car guidelines",
+        "buying a used car guide uk"
+      ],
+      "free_queries": [
+        "buying a used car checklist pdf free",
+        "buying a used car checklist pdf free download"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Planner + checklist pack (printable), with a timeline",
+      "links": []
+    },
+    {
+      "topic": "beginners guide to deadlock",
+      "core": "deadlock",
+      "key": "deadlock",
+      "score": 77.8,
+      "scores": {
+        "demand": 89.3,
+        "intent": 100.0,
+        "product_fit": 74.2,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 1,
+      "example_queries": [
+        "beginners guide to deadlock"
+      ],
+      "product_queries": [
+        "deadlock pdf",
+        "deadlock pdf in os",
+        "deadlock pdf notes",
+        "deadlock prevention pdf",
+        "deadlock avoidance pdf",
+        "deadlock guide pdf",
+        "deadlock in os pdf notes",
+        "deadlock in dbms pdf",
+        "operating system deadlock pdf",
+        "deadlock in os pdf download"
+      ],
+      "free_queries": [
+        "deadlock in os pdf download"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "stop hiccups",
+      "core": "hiccups",
+      "key": "hiccup",
+      "score": 74.8,
+      "scores": {
+        "demand": 99.4,
+        "intent": 100.0,
+        "product_fit": 50.0,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
       ],
       "query_count": 5,
       "example_queries": [
-        "canning for beginners pdf",
-        "canning for beginners uk",
-        "canning guide pdf",
-        "canning guide for beginners",
-        "canning ideas for beginners"
+        "how to get rid of hiccups",
+        "how to stop hiccups",
+        "how to get rid of hiccups fast",
+        "how to get rid of the hiccups",
+        "how to stop hiccups fast"
       ],
       "product_queries": [
-        "canning pdf",
-        "canning pdf free download",
-        "canning pdf download",
-        "canning pdf notes",
-        "canning book pdf",
-        "canning process pdf",
-        "canning recipes pdf",
-        "canning guide pdf",
-        "canning 101 pdf",
-        "canning guidelines"
+        "hiccups treatment pdf",
+        "hiccups map pdf",
+        "hiccups for elephant pdf",
+        "hiccups nutrition menu pdf",
+        "hiccups guidelines",
+        "hiccups guide to dragons",
+        "hiccups treatment guidelines",
+        "hiccups management guidelines",
+        "hiccups nice guidelines",
+        "hiccups nhs guidelines"
       ],
-      "free_queries": [
-        "canning pdf free download",
-        "canning pdf download",
-        "canning guide pdf free download",
-        "canning label template free",
-        "canning jar labels template free",
-        "printable canning labels free",
-        "free printable canning jar labels",
-        "free printable canning labels templates",
-        "free canning planner",
-        "canning stock route planner free"
-      ],
+      "free_queries": [],
       "trend_traffic": 0,
       "reddit_upvotes": 0,
       "days_seen_before": 0,
-      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
       "links": []
     },
     {
-      "topic": "composting guide pdf",
-      "core": "composting",
-      "key": "composting",
-      "score": 74.6,
+      "topic": "make my facebook private",
+      "core": "facebook private",
+      "key": "facebook private",
+      "score": 67.0,
       "scores": {
-        "demand": 99.7,
+        "demand": 86.9,
         "intent": 100.0,
-        "product_fit": 58.9,
+        "product_fit": 43.8,
         "evergreen": 50.0,
         "breadth": 25.0
       },
@@ -1509,33 +3296,67 @@
       ],
       "sources": [
         "google"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to make my facebook private",
+        "how to make your facebook private"
+      ],
+      "product_queries": [
+        "facebook privacy policy pdf",
+        "facebook privacy policy pdf free download",
+        "facebook privacy policy pdf download",
+        "facebook privacy policy pdf 2020",
+        "facebook privacy policy pdf 2022",
+        "facebook privacy policy pdf free download 2020",
+        "facebook privacy policy pdf free",
+        "facebook privacy policy pdf 2021",
+        "facebook privacy guide",
+        "facebook privacy guidelines"
+      ],
+      "free_queries": [
+        "facebook privacy policy pdf free download",
+        "facebook privacy policy pdf download",
+        "facebook privacy policy pdf free download 2020",
+        "facebook privacy policy pdf free"
+      ],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "plan wedding",
+      "core": "wedding",
+      "key": "wedding",
+      "score": 62.2,
+      "scores": {
+        "demand": 99.1,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
       ],
       "query_count": 6,
       "example_queries": [
-        "composting for beginners at home",
-        "composting for beginners pdf",
-        "composting for beginners uk",
-        "composting guide pdf",
-        "composting guide for beginners",
-        "composting guide uk"
+        "how to plan a wedding",
+        "how to plan for a wedding",
+        "how to plan my own wedding",
+        "how to plan wedding",
+        "how to plan your own wedding",
+        "how to plan a wedding step by step"
       ],
-      "product_queries": [
-        "composting pdf",
-        "composting pdf free download",
-        "composting pdf notes",
-        "composting pdf download",
-        "bokashi composting pdf",
-        "bio composting pdf",
-        "composting 101 pdf",
-        "windrow composting pdf",
-        "composting book pdf",
-        "composting guide"
-      ],
-      "free_queries": [
-        "composting pdf free download",
-        "composting pdf download",
-        "composting books free"
-      ],
+      "product_queries": [],
+      "free_queries": [],
       "trend_traffic": 0,
       "reddit_upvotes": 0,
       "days_seen_before": 0,
@@ -1543,30 +3364,132 @@
       "links": []
     },
     {
-      "topic": "learn woodworking",
-      "core": "woodworking",
-      "key": "woodworking",
-      "score": 69.6,
+      "topic": "learn japanese",
+      "core": "japanese",
+      "key": "japanese",
+      "score": 62.1,
       "scores": {
-        "demand": 98.6,
+        "demand": 98.8,
         "intent": 100.0,
-        "product_fit": 40.0,
+        "product_fit": 0.0,
         "evergreen": 50.0,
-        "breadth": 25.0
+        "breadth": 50.0
       },
       "markets": [
         "UK",
         "US"
       ],
       "sources": [
-        "google"
+        "google",
+        "youtube"
       ],
       "query_count": 4,
       "example_queries": [
-        "woodworking for beginners pdf",
-        "woodworking guide pdf",
-        "woodworking ideas for beginners",
-        "how to learn woodworking"
+        "how to learn japanese",
+        "how to learn japanese by yourself",
+        "how to learn japanese fast",
+        "how to learn japanese for beginners"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn guitar",
+      "core": "guitar",
+      "key": "guitar",
+      "score": 62.0,
+      "scores": {
+        "demand": 98.4,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to learn guitar",
+        "how to learn guitar by yourself",
+        "how to learn guitar at home"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn korean",
+      "core": "korean",
+      "key": "korean",
+      "score": 62.0,
+      "scores": {
+        "demand": 98.5,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to learn korean",
+        "how to learn korean fast",
+        "how to learn korean by yourself"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "reddit_upvotes": 0,
+      "days_seen_before": 0,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "clean xbox series x",
+      "core": "xbox series x",
+      "key": "sery xbox",
+      "score": 61.9,
+      "scores": {
+        "demand": 97.9,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 50.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to clean xbox series x",
+        "how to clean xbox series s"
       ],
       "product_queries": [],
       "free_queries": [],
@@ -1577,1085 +3500,31 @@
       "links": []
     }
   ],
-  "per_market": {
-    "US": [
-      {
-        "topic": "start knitting",
-        "core": "knitting",
-        "key": "knitting",
-        "score": 86.3,
-        "scores": {
-          "demand": 99.9,
-          "intent": 100.0,
-          "product_fit": 95.5,
-          "evergreen": 50.0,
-          "breadth": 50.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google",
-          "youtube"
-        ],
-        "query_count": 7,
-        "example_queries": [
-          "knitting for beginners step by step",
-          "knitting guide for beginners",
-          "knitting guide pdf",
-          "knitting guide for beginners pdf",
-          "knitting ideas for beginners",
-          "how to start knitting"
-        ],
-        "product_queries": [
-          "knitting pdf",
-          "knitting pdf free download",
-          "knitting pdf book",
-          "knitting pdf patterns",
-          "pdf knitting patterns free download",
-          "pdf knitting patterns free",
-          "knitting abbreviations pdf",
-          "vogue knitting pdf",
-          "knitting guide",
-          "knitting guide for beginners"
-        ],
-        "free_queries": [
-          "knitting pdf free download",
-          "pdf knitting patterns free download",
-          "pdf knitting patterns free",
-          "printable knitting patterns free",
-          "printable knitting graph paper free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "camping for beginners",
-        "core": "camping",
-        "key": "camping",
-        "score": 86.1,
-        "scores": {
-          "demand": 98.1,
-          "intent": 100.0,
-          "product_fit": 96.7,
-          "evergreen": 50.0,
-          "breadth": 50.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google",
-          "youtube"
-        ],
-        "query_count": 4,
-        "example_queries": [
-          "checklist for camping",
-          "camping for beginners checklist",
-          "camping for beginners uk",
-          "camping guide for beginners"
-        ],
-        "product_queries": [
-          "camping pdf",
-          "pdf camping checklist",
-          "pdf camping list",
-          "pdf camping trip",
-          "camping knots pdf",
-          "camping knots pdf free download",
-          "camping worksheets pdf",
-          "camping cookbook pdf",
-          "camping checklist pdf rei",
-          "camping skills 2 pdf"
-        ],
-        "free_queries": [
-          "camping knots pdf free download",
-          "camping template free",
-          "camping invitations templates free",
-          "camping printables free",
-          "camping trip planner free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "learn chess",
-        "core": "chess",
-        "key": "chess",
-        "score": 86.0,
-        "scores": {
-          "demand": 99.9,
-          "intent": 94.4,
-          "product_fit": 98.8,
-          "evergreen": 50.0,
-          "breadth": 50.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google",
-          "youtube"
-        ],
-        "query_count": 10,
-        "example_queries": [
-          "chess for beginners pdf",
-          "chess guide for beginners",
-          "chess guide pdf",
-          "chess ideas for beginners",
-          "chess ideas pdf",
-          "how to plan in chess"
-        ],
-        "product_queries": [
-          "chess pdf",
-          "chess pdf books",
-          "chess pdf for beginners",
-          "chess pdf openings",
-          "chess pdf reader",
-          "chess pdf browser",
-          "chess pdfcoffee",
-          "chess pdf book for beginners",
-          "chess pdf strategy",
-          "chess pdf file"
-        ],
-        "free_queries": [
-          "chess template free download",
-          "chess template free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "tips for drawing",
-        "core": "drawing",
-        "key": "drawing",
-        "score": 84.6,
-        "scores": {
-          "demand": 99.2,
-          "intent": 90.9,
-          "product_fit": 96.8,
-          "evergreen": 50.0,
-          "breadth": 50.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google",
-          "youtube"
-        ],
-        "query_count": 7,
-        "example_queries": [
-          "ideas for drawing",
-          "drawing for beginners step by step",
-          "drawing for beginners pdf",
-          "drawing guide pdf",
-          "tips for drawing",
-          "drawing guide for beginners"
-        ],
-        "product_queries": [
-          "drawing pdf",
-          "drawing pdf free",
-          "drawing pdf for kids",
-          "drawing pdf book",
-          "drawing pdf for kids free",
-          "drawing pdf file download",
-          "drawing pdf editor",
-          "drawing pdf file",
-          "drawing pdf for beginners",
-          "drawing pdf for child"
-        ],
-        "free_queries": [
-          "drawing pdf free",
-          "drawing pdf for kids free",
-          "drawing pdf file download",
-          "drawing templates free",
-          "drawing printable free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "sourdough guide pdf",
-        "core": "sourdough",
-        "key": "sourdough",
-        "score": 84.2,
-        "scores": {
-          "demand": 99.1,
-          "intent": 100.0,
-          "product_fit": 97.7,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 6,
-        "example_queries": [
-          "beginners guide to sourdough",
-          "sourdough for beginners guide",
-          "sourdough for beginners step by step",
-          "sourdough guide for beginners",
-          "sourdough guide pdf",
-          "sourdough for beginners uk"
-        ],
-        "product_queries": [
-          "sourdough pdf",
-          "sourdough pdf free download",
-          "sourdough pdf book",
-          "sourdough pdf for beginners",
-          "sourdough pdf guide",
-          "sourdough pdf recipe",
-          "pdf sourdough starter",
-          "sourdough schedule pdf",
-          "sourdough schedule pdf free download",
-          "sourdough 101 pdf"
-        ],
-        "free_queries": [
-          "sourdough pdf free download",
-          "sourdough schedule pdf free download",
-          "sourdough label template free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "gardening guide pdf",
-        "core": "gardening",
-        "key": "gardening",
-        "score": 84.1,
-        "scores": {
-          "demand": 99.0,
-          "intent": 100.0,
-          "product_fit": 97.5,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 5,
-        "example_queries": [
-          "gardening for beginners pdf",
-          "gardening for beginners uk",
-          "gardening guide for beginners",
-          "gardening ideas for beginners",
-          "gardening guide pdf"
-        ],
-        "product_queries": [
-          "gardening pdf",
-          "gardening pdf free download",
-          "gardening pdf books",
-          "gardening pdf notes",
-          "gardening vocabulary pdf",
-          "kitchen gardening pdf",
-          "vertical gardening pdf",
-          "terrace gardening pdf",
-          "vegetable gardening pdf",
-          "gardening worksheets pdf"
-        ],
-        "free_queries": [
-          "gardening pdf free download",
-          "gardening templates free",
-          "gardening printables free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "canva for beginners",
-        "core": "canva",
-        "key": "canva",
-        "score": 84.0,
-        "scores": {
-          "demand": 99.8,
-          "intent": 100.0,
-          "product_fit": 96.2,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 9,
-        "example_queries": [
-          "canva for beginners 2026",
-          "canva for beginners step by step",
-          "canva for beginners pdf",
-          "canva for beginners 2025",
-          "canva guide for beginners",
-          "canva guide template"
-        ],
-        "product_queries": [
-          "canva pdf editor",
-          "canva pdf",
-          "canva pdf converter",
-          "canva pdf to jpg",
-          "canva pdf to png",
-          "canva pdf to ppt",
-          "canva pdf compressor",
-          "canva pdf maker",
-          "canva pdf merger",
-          "canva pdf to jpg converter"
-        ],
-        "free_queries": [
-          "canva checklist template free",
-          "canva templates free",
-          "canva templates free download",
-          "canva workbook template free",
-          "canva workbook template free download",
-          "canva planner template free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "baking for beginners pdf",
-        "core": "baking",
-        "key": "baking",
-        "score": 84.0,
-        "scores": {
-          "demand": 97.5,
-          "intent": 100.0,
-          "product_fit": 99.1,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 3,
-        "example_queries": [
-          "baking for beginners pdf",
-          "baking guide for beginners",
-          "baking guide for beginners pdf"
-        ],
-        "product_queries": [
-          "baking pdf",
-          "baking pdf books",
-          "baking pdf notes",
-          "baking pdf recipes",
-          "professional baking pdf",
-          "baking yesteryear pdf",
-          "baking terminologies pdf",
-          "baking guide",
-          "baking guide eq",
-          "baking guide for beginners"
-        ],
-        "free_queries": [
-          "baking templates free download"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "excel guide pdf",
-        "core": "excel",
-        "key": "excel",
-        "score": 83.8,
-        "scores": {
-          "demand": 99.6,
-          "intent": 100.0,
-          "product_fit": 95.5,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 7,
-        "example_queries": [
-          "excel for beginners pdf",
-          "excel guide for beginners",
-          "excel guide pdf",
-          "excel guide for beginners pdf",
-          "excel ideas for beginners",
-          "excel ideas template"
-        ],
-        "product_queries": [
-          "excel pdf",
-          "excel pdf converter",
-          "excel pdf cheat sheet",
-          "excel pdf import",
-          "excel pdf book",
-          "excel pdf cutting off text",
-          "excel pdf notes",
-          "excel pdf çevirme",
-          "excel pdf download free",
-          "excel pdf editor"
-        ],
-        "free_queries": [
-          "excel pdf download free",
-          "excel checklist template free",
-          "excel templates free",
-          "excel templates free download",
-          "excel workbook text converter download for mac",
-          "excel planner template free",
-          "excel planner template free download"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "journaling guide pdf",
-        "core": "journaling",
-        "key": "journaling",
-        "score": 83.8,
-        "scores": {
-          "demand": 99.8,
-          "intent": 100.0,
-          "product_fit": 95.5,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 8,
-        "example_queries": [
-          "journaling for beginners pdf",
-          "journaling for beginners step by step",
-          "journaling for beginners ideas",
-          "journaling guide for beginners",
-          "journaling guide pdf",
-          "journaling ideas for beginners"
-        ],
-        "product_queries": [
-          "journaling pdf",
-          "journaling pdf template",
-          "journaling pdf for mental health",
-          "journaling pdf free download",
-          "pdf journaling bible",
-          "quran journaling pdf",
-          "immanuel journaling pdf",
-          "journaling ideas pdf",
-          "journaling guide",
-          "journaling guidelines"
-        ],
-        "free_queries": [
-          "journaling pdf free download",
-          "journaling templates free",
-          "journaling printables free",
-          "journaling workbook pdf free download",
-          "free bible journaling workbook pdf",
-          "free bible journaling workbook"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      }
-    ],
-    "UK": [
-      {
-        "topic": "start knitting",
-        "core": "knitting",
-        "key": "knitting",
-        "score": 86.3,
-        "scores": {
-          "demand": 99.9,
-          "intent": 100.0,
-          "product_fit": 95.5,
-          "evergreen": 50.0,
-          "breadth": 50.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google",
-          "youtube"
-        ],
-        "query_count": 7,
-        "example_queries": [
-          "knitting for beginners step by step",
-          "knitting guide for beginners",
-          "knitting guide pdf",
-          "knitting guide for beginners pdf",
-          "knitting ideas for beginners",
-          "how to start knitting"
-        ],
-        "product_queries": [
-          "knitting pdf",
-          "knitting pdf free download",
-          "knitting pdf book",
-          "knitting pdf patterns",
-          "pdf knitting patterns free download",
-          "pdf knitting patterns free",
-          "knitting abbreviations pdf",
-          "vogue knitting pdf",
-          "knitting guide",
-          "knitting guide for beginners"
-        ],
-        "free_queries": [
-          "knitting pdf free download",
-          "pdf knitting patterns free download",
-          "pdf knitting patterns free",
-          "printable knitting patterns free",
-          "printable knitting graph paper free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "camping for beginners",
-        "core": "camping",
-        "key": "camping",
-        "score": 86.1,
-        "scores": {
-          "demand": 98.1,
-          "intent": 100.0,
-          "product_fit": 96.7,
-          "evergreen": 50.0,
-          "breadth": 50.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google",
-          "youtube"
-        ],
-        "query_count": 4,
-        "example_queries": [
-          "checklist for camping",
-          "camping for beginners checklist",
-          "camping for beginners uk",
-          "camping guide for beginners"
-        ],
-        "product_queries": [
-          "camping pdf",
-          "pdf camping checklist",
-          "pdf camping list",
-          "pdf camping trip",
-          "camping knots pdf",
-          "camping knots pdf free download",
-          "camping worksheets pdf",
-          "camping cookbook pdf",
-          "camping checklist pdf rei",
-          "camping skills 2 pdf"
-        ],
-        "free_queries": [
-          "camping knots pdf free download",
-          "camping template free",
-          "camping invitations templates free",
-          "camping printables free",
-          "camping trip planner free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "learn chess",
-        "core": "chess",
-        "key": "chess",
-        "score": 86.0,
-        "scores": {
-          "demand": 99.9,
-          "intent": 94.4,
-          "product_fit": 98.8,
-          "evergreen": 50.0,
-          "breadth": 50.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google",
-          "youtube"
-        ],
-        "query_count": 10,
-        "example_queries": [
-          "chess for beginners pdf",
-          "chess guide for beginners",
-          "chess guide pdf",
-          "chess ideas for beginners",
-          "chess ideas pdf",
-          "how to plan in chess"
-        ],
-        "product_queries": [
-          "chess pdf",
-          "chess pdf books",
-          "chess pdf for beginners",
-          "chess pdf openings",
-          "chess pdf reader",
-          "chess pdf browser",
-          "chess pdfcoffee",
-          "chess pdf book for beginners",
-          "chess pdf strategy",
-          "chess pdf file"
-        ],
-        "free_queries": [
-          "chess template free download",
-          "chess template free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "tips for drawing",
-        "core": "drawing",
-        "key": "drawing",
-        "score": 84.6,
-        "scores": {
-          "demand": 99.2,
-          "intent": 90.9,
-          "product_fit": 96.8,
-          "evergreen": 50.0,
-          "breadth": 50.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google",
-          "youtube"
-        ],
-        "query_count": 7,
-        "example_queries": [
-          "ideas for drawing",
-          "drawing for beginners step by step",
-          "drawing for beginners pdf",
-          "drawing guide pdf",
-          "tips for drawing",
-          "drawing guide for beginners"
-        ],
-        "product_queries": [
-          "drawing pdf",
-          "drawing pdf free",
-          "drawing pdf for kids",
-          "drawing pdf book",
-          "drawing pdf for kids free",
-          "drawing pdf file download",
-          "drawing pdf editor",
-          "drawing pdf file",
-          "drawing pdf for beginners",
-          "drawing pdf for child"
-        ],
-        "free_queries": [
-          "drawing pdf free",
-          "drawing pdf for kids free",
-          "drawing pdf file download",
-          "drawing templates free",
-          "drawing printable free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "sourdough guide pdf",
-        "core": "sourdough",
-        "key": "sourdough",
-        "score": 84.2,
-        "scores": {
-          "demand": 99.1,
-          "intent": 100.0,
-          "product_fit": 97.7,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 6,
-        "example_queries": [
-          "beginners guide to sourdough",
-          "sourdough for beginners guide",
-          "sourdough for beginners step by step",
-          "sourdough guide for beginners",
-          "sourdough guide pdf",
-          "sourdough for beginners uk"
-        ],
-        "product_queries": [
-          "sourdough pdf",
-          "sourdough pdf free download",
-          "sourdough pdf book",
-          "sourdough pdf for beginners",
-          "sourdough pdf guide",
-          "sourdough pdf recipe",
-          "pdf sourdough starter",
-          "sourdough schedule pdf",
-          "sourdough schedule pdf free download",
-          "sourdough 101 pdf"
-        ],
-        "free_queries": [
-          "sourdough pdf free download",
-          "sourdough schedule pdf free download",
-          "sourdough label template free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "gardening guide pdf",
-        "core": "gardening",
-        "key": "gardening",
-        "score": 84.1,
-        "scores": {
-          "demand": 99.0,
-          "intent": 100.0,
-          "product_fit": 97.5,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 5,
-        "example_queries": [
-          "gardening for beginners pdf",
-          "gardening for beginners uk",
-          "gardening guide for beginners",
-          "gardening ideas for beginners",
-          "gardening guide pdf"
-        ],
-        "product_queries": [
-          "gardening pdf",
-          "gardening pdf free download",
-          "gardening pdf books",
-          "gardening pdf notes",
-          "gardening vocabulary pdf",
-          "kitchen gardening pdf",
-          "vertical gardening pdf",
-          "terrace gardening pdf",
-          "vegetable gardening pdf",
-          "gardening worksheets pdf"
-        ],
-        "free_queries": [
-          "gardening pdf free download",
-          "gardening templates free",
-          "gardening printables free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "canva for beginners",
-        "core": "canva",
-        "key": "canva",
-        "score": 84.0,
-        "scores": {
-          "demand": 99.8,
-          "intent": 100.0,
-          "product_fit": 96.2,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 9,
-        "example_queries": [
-          "canva for beginners 2026",
-          "canva for beginners step by step",
-          "canva for beginners pdf",
-          "canva for beginners 2025",
-          "canva guide for beginners",
-          "canva guide template"
-        ],
-        "product_queries": [
-          "canva pdf editor",
-          "canva pdf",
-          "canva pdf converter",
-          "canva pdf to jpg",
-          "canva pdf to png",
-          "canva pdf to ppt",
-          "canva pdf compressor",
-          "canva pdf maker",
-          "canva pdf merger",
-          "canva pdf to jpg converter"
-        ],
-        "free_queries": [
-          "canva checklist template free",
-          "canva templates free",
-          "canva templates free download",
-          "canva workbook template free",
-          "canva workbook template free download",
-          "canva planner template free"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "baking for beginners pdf",
-        "core": "baking",
-        "key": "baking",
-        "score": 84.0,
-        "scores": {
-          "demand": 97.5,
-          "intent": 100.0,
-          "product_fit": 99.1,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 3,
-        "example_queries": [
-          "baking for beginners pdf",
-          "baking guide for beginners",
-          "baking guide for beginners pdf"
-        ],
-        "product_queries": [
-          "baking pdf",
-          "baking pdf books",
-          "baking pdf notes",
-          "baking pdf recipes",
-          "professional baking pdf",
-          "baking yesteryear pdf",
-          "baking terminologies pdf",
-          "baking guide",
-          "baking guide eq",
-          "baking guide for beginners"
-        ],
-        "free_queries": [
-          "baking templates free download"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "excel guide pdf",
-        "core": "excel",
-        "key": "excel",
-        "score": 83.8,
-        "scores": {
-          "demand": 99.6,
-          "intent": 100.0,
-          "product_fit": 95.5,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 7,
-        "example_queries": [
-          "excel for beginners pdf",
-          "excel guide for beginners",
-          "excel guide pdf",
-          "excel guide for beginners pdf",
-          "excel ideas for beginners",
-          "excel ideas template"
-        ],
-        "product_queries": [
-          "excel pdf",
-          "excel pdf converter",
-          "excel pdf cheat sheet",
-          "excel pdf import",
-          "excel pdf book",
-          "excel pdf cutting off text",
-          "excel pdf notes",
-          "excel pdf çevirme",
-          "excel pdf download free",
-          "excel pdf editor"
-        ],
-        "free_queries": [
-          "excel pdf download free",
-          "excel checklist template free",
-          "excel templates free",
-          "excel templates free download",
-          "excel workbook text converter download for mac",
-          "excel planner template free",
-          "excel planner template free download"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      },
-      {
-        "topic": "journaling guide pdf",
-        "core": "journaling",
-        "key": "journaling",
-        "score": 83.8,
-        "scores": {
-          "demand": 99.8,
-          "intent": 100.0,
-          "product_fit": 95.5,
-          "evergreen": 50.0,
-          "breadth": 25.0
-        },
-        "markets": [
-          "UK",
-          "US"
-        ],
-        "sources": [
-          "google"
-        ],
-        "query_count": 8,
-        "example_queries": [
-          "journaling for beginners pdf",
-          "journaling for beginners step by step",
-          "journaling for beginners ideas",
-          "journaling guide for beginners",
-          "journaling guide pdf",
-          "journaling ideas for beginners"
-        ],
-        "product_queries": [
-          "journaling pdf",
-          "journaling pdf template",
-          "journaling pdf for mental health",
-          "journaling pdf free download",
-          "pdf journaling bible",
-          "quran journaling pdf",
-          "immanuel journaling pdf",
-          "journaling ideas pdf",
-          "journaling guide",
-          "journaling guidelines"
-        ],
-        "free_queries": [
-          "journaling pdf free download",
-          "journaling templates free",
-          "journaling printables free",
-          "journaling workbook pdf free download",
-          "free bible journaling workbook pdf",
-          "free bible journaling workbook"
-        ],
-        "trend_traffic": 0,
-        "reddit_upvotes": 0,
-        "days_seen_before": 0,
-        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
-        "links": []
-      }
-    ]
-  },
   "spikes": [
     {
       "market": "UK",
-      "query": "carrow road",
-      "traffic": 1000,
-      "url": "https://www.bbc.co.uk/news/videos/c64gnge0zn17o"
-    },
-    {
-      "market": "UK",
-      "query": "william kate family trip 2027",
+      "query": "best steam winter sale games",
       "traffic": 200,
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po"
+      "url": "https://www.forbes.com/sites/barrycollins/2026/12/19/10-great-strategy-games-that-are-90-off-in-the-steam-winter-sale/"
     }
   ],
   "reddit_questions": [],
   "stats": {
-    "signals_suggest_US": 4330,
+    "signals_suggest_US": 4329,
     "signals_trends_US": 10,
-    "signals_suggest_UK": 4336,
+    "signals_suggest_UK": 4337,
     "signals_trends_UK": 10,
     "signals_reddit_UK": 0,
     "signals_reddit_global": 0,
-    "excluded_health": 242,
+    "excluded_health": 241,
     "excluded_noise": 89,
     "excluded_money": 162,
     "too_generic": 19,
     "topics_found": 4093,
-    "topics_ranked": 2647,
-    "http_calls": 1160,
+    "topics_ranked": 2646,
+    "http_calls": 1264,
     "http_failures": 6,
-    "http suggestqueries.google.com 200": 1152,
+    "http suggestqueries.google.com 200": 1256,
     "http trends.google.com 200": 2,
     "http www.reddit.com 403": 6
   }
