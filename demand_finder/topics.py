@@ -114,12 +114,16 @@ TITLE_PREFIXES = re.compile(
 )
 
 
+TITLE_TAIL = re.compile(r"(\s+(uk|usa|us|20\d\d))+$")
+
+
 def readable_title(core: str, queries: Counter) -> str:
     """Prefer the shortest popular query with only the question words removed,
     e.g. 'get rid of fruit flies' rather than just 'fruit flies'."""
     best = None
     for q, _ in queries.most_common(5):
         cand = TITLE_PREFIXES.sub("", clean(q)).strip()
+        cand = TITLE_TAIL.sub("", cand).strip()
         if core in cand and (best is None or len(cand) < len(best)):
             best = cand
     return best or core

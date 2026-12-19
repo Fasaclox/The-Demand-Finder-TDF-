@@ -197,3 +197,28 @@ def test_end_to_end(tmp_path, monkeypatch):
 def test_unknown_market_fails_cleanly():
     with pytest.raises(SystemExit):
         cli.main(["--markets", "XX"])
+
+
+# ---------- http throttling ----------
+
+class _Resp:
+    def __init__(self, code):
+        self.status_code = code
+
+
+def test_http_backs_off_and_slows_down(monkeypatch):
+    from demand_finder.http import Http
+
+    slept = []
+    http = Http(delay=0.0, retries=3, cooldown=60, sleep=slept.append)
+    codes = iter([429, 429, 200])
+    monkeypatch.setattr(http.session, "get", lambda *a, **k: _Resp(next(codes)))
+    assert http.get("https://suggestqueries.google.com/x") is not None
+    assert http.host_delay["suggestqueries.google.com"] > 0
+    assert http.status["suggestqueries.google.com 429"] == 2
+    assert sum(slept) >= 15  # 5s + 10s backoff
+
+
+def test_readable_title_drops_market_words():
+    from demand_finder.topics import readable_title
+    assert readable_title("aquarium", Counter({"aquarium for beginners uk": 2})) == "aquarium for beginners"

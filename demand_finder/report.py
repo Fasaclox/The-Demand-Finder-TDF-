@@ -88,6 +88,9 @@ def write(
     for code, items in per_market.items():
         L.append(f"## Top 10 in {markets[code]['name']}")
         L.append("")
+        if not items:
+            L.append("_No suggestion data came back for this market in this run (the source refused or throttled us). See run details._")
+            L.append("")
         for i, t in enumerate(items[:10], 1):
             L.append(f"{i}. **{_md_escape(t.title or t.label)}** ({t.total:.0f}): {_md_escape('; '.join(t.examples[:2]))}")
         L.append("")

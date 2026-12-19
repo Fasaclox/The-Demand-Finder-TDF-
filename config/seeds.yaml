@@ -3,8 +3,8 @@
 # intent_seeds   - problem/"buying intent" openers. Each is sent to Google and
 #                  YouTube suggestions, and the top ones are expanded a..z
 #                  ("how to get rid of a", "how to get rid of b", ...).
-# category_seeds - openers combined with the niches in settings.yaml
-#                  ("how to <niche>", "best <niche> for").
+# category_seeds - templates combined with the niches in settings.yaml
+#                  ("<niche> for beginners", "<niche> guide"). Google only.
 # product_probes - suffixes used to test whether people look for a
 #                  downloadable answer ("<topic> pdf", "<topic> checklist").
 # free_markers   - words that show people expect the answer for free.
@@ -36,7 +36,6 @@ en:
     - can i
     - tips for
   category_seeds:
-    - "how to {niche}"
     - "{niche} for beginners"
     - "{niche} guide"
     - "{niche} ideas"

@@ -20,7 +20,7 @@ from . import history, report, scoring
 from .http import Http
 from .models import Signal
 from .sources import autocomplete, reddit, trends
-from .topics import build_topics, compile_exclusions, excluded
+from .topics import build_topics, compile_exclusions, excluded, intents
 
 ROOT = Path(__file__).resolve().parent.parent
 log = logging.getLogger("demand_finder")
@@ -54,7 +54,7 @@ def run(args: argparse.Namespace) -> int:
     collect_cfg = dict(settings.get("collect", {}))
     if args.quick:
         collect_cfg.update(alphabet_expand_top=2, probe_top_topics=10)
-    http = Http(delay=float(collect_cfg.get("request_delay", 0.35)))
+    http = Http(delay=float(collect_cfg.get("request_delay", 1.0)))
     stats: Counter = Counter()
     exclusions = compile_exclusions(settings.get("exclude", {}))
     seeds_by_market = {c: seeds_all[m["seeds"]] for c, m in markets.items()}
@@ -117,15 +117,21 @@ def run(args: argparse.Namespace) -> int:
         c: [t for t in ranked if c in t.markets] for c in markets
     }
 
+    # Trends is mostly news and sport. Keep only spikes that look like a
+    # problem to solve or touch one of our niches.
+    niche_words = {w for code, m in markets.items() for n in settings.get("niches", {}).get(m["seeds"], []) for w in n.split() if len(w) > 3}
     spikes = [
         s for s in signals
-        if s.source == "trends" and not excluded(s.text, exclusions) and len(s.text.split()) >= 2
+        if s.source == "trends" and not excluded(s.text, exclusions)
+        and (intents(s.text) or niche_words & set(s.text.split()))
     ]
     spikes.sort(key=lambda s: s.weight, reverse=True)
     reddit_unmatched.sort(key=lambda s: s.weight, reverse=True)
 
     stats["http_calls"] = http.calls
     stats["http_failures"] = http.failures
+    for k, v in http.status.items():
+        stats[f"http {k}"] = v
     top_n = int(settings.get("report", {}).get("top_n", 30))
     md, js = report.write(Path(args.out), today, markets_all, ranked, per_market, spikes, reddit_unmatched, stats, top_n)
     if not args.no_history:

@@ -57,7 +57,7 @@ def collect(http: Http, market_code: str, market: dict, seeds: dict, niches: lis
     # (query, also ask YouTube?)
     queries: list[tuple[str, bool]] = [(s, True) for s in seeds.get("intent_seeds", [])]
     for tpl in seeds.get("category_seeds", []):
-        queries.extend((tpl.format(niche=n), True) for n in niches)
+        queries.extend((tpl.format(niche=n), False) for n in niches)
     # a..z expansion on the strongest intent seeds digs up long-tail problems.
     # Google only, to keep the number of calls reasonable.
     for seed in seeds.get("intent_seeds", [])[:expand_top]:
