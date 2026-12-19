@@ -41,6 +41,7 @@ def write(
     markets: dict[str, dict],
     ranked: list[Topic],
     per_market: dict[str, list[Topic]],
+    found: list[Topic],
     spikes: list[Signal],
     reddit_questions: list[Signal],
     stats: Counter,
@@ -85,6 +86,20 @@ def write(
             L.append(f"- **{_md_escape(t.title or t.label)}**: " + "; ".join(_md_escape(q) for q in qs))
         L.append("")
 
+    if found:
+        L.append("## New problems found (outside the niche list)")
+        L.append("")
+        L.append("Found through open problem searches (\"how to get rid of...\", \"why does my...\", \"what to do when...\"), "
+                 "not from the niches we feed in. This is where fresh ideas come from.")
+        L.append("")
+        L.append("| # | Topic | Score | Product fit | Markets | Example searches | PDF angle |")
+        L.append("|---|---|---|---|---|---|---|")
+        for i, t in enumerate(found[:20], 1):
+            ex = "; ".join(_md_escape(q) for q in t.examples[:3])
+            L.append(f"| {i} | **{_md_escape(t.title or t.label)}** | {t.total:.0f} | {t.scores['product_fit']:.0f} | "
+                     f"{', '.join(sorted(t.markets))} | {ex} | {t.angle} |")
+        L.append("")
+
     for code, items in per_market.items():
         L.append(f"## Top 10 in {markets[code]['name']}")
         L.append("")
@@ -92,7 +107,7 @@ def write(
             L.append("_No suggestion data came back for this market in this run (the source refused or throttled us). See run details._")
             L.append("")
         for i, t in enumerate(items[:10], 1):
-            L.append(f"{i}. **{_md_escape(t.title or t.label)}** ({t.total:.0f}): {_md_escape('; '.join(t.examples[:2]))}")
+            L.append(f"{i}. **{_md_escape(t.title or t.label)}** ({t.market_total.get(code, t.total):.0f}): {_md_escape('; '.join(t.examples[:2]))}")
         L.append("")
 
     if spikes:
@@ -125,6 +140,7 @@ def write(
         "markets": list(per_market),
         "top": [topic_dict(t) for t in ranked[:top_n]],
         "per_market": {c: [topic_dict(t) for t in items[:10]] for c, items in per_market.items()},
+        "new_problems": [topic_dict(t) for t in found[:20]],
         "spikes": [{"market": s.market, "query": s.text, "traffic": int(s.weight), "url": s.url} for s in spikes[:25]],
         "reddit_questions": [{"title": s.text, "sub": s.seed, "upvotes": int(s.weight), "url": s.url} for s in reddit_questions[:25]],
         "stats": dict(stats),

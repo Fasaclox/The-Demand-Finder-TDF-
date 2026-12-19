@@ -114,7 +114,7 @@ TITLE_PREFIXES = re.compile(
 )
 
 
-TITLE_TAIL = re.compile(r"(\s+(uk|usa|us|20\d\d))+$")
+TITLE_TAIL = re.compile(r"(\s+(uk|usa|us|20\d\d|pdf|free|download|printable))+$")
 
 
 def readable_title(core: str, queries: Counter) -> str:
@@ -184,7 +184,11 @@ def build_topics(
         t.hits += 1
         t.sources.add(sig.source)
         t.markets.add(sig.market)
-        t.demand_raw += _demand_contribution(sig)
+        contrib = _demand_contribution(sig)
+        t.demand_raw += contrib
+        t.market_demand[sig.market] = t.market_demand.get(sig.market, 0.0) + contrib
+        if sig.origin:
+            t.origins.add(sig.origin)
         if intents(sig.text):
             t.intent_hits += 1
         if sig.source == "trends":
@@ -210,6 +214,8 @@ def build_topics(
                 hit.markets.add(sig.market)
             hit.reddit_score += int(sig.weight)
             hit.demand_raw += _demand_contribution(sig)
+            if sig.market != "GLOBAL":
+                hit.market_demand[sig.market] = hit.market_demand.get(sig.market, 0.0) + _demand_contribution(sig)
             if sig.url and len(hit.links) < 5:
                 hit.links.append(sig.url)
         else:

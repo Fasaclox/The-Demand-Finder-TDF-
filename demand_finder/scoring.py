@@ -67,3 +67,24 @@ def score(topics: list[Topic], weights: dict, history_window: int = 14) -> list[
         t.total = round(sum(t.scores[k] * weights.get(k, 0) for k in t.scores) / total_w, 1)
         t.angle = ANGLES[dominant_intent(t)]
     return sorted(topics, key=lambda t: t.total, reverse=True)
+
+
+def rank_for_market(topics: list[Topic], market: str, weights: dict) -> list[Topic]:
+    """Re-rank using only this market's own search demand, so each country
+    gets its own list instead of a copy of the overall one."""
+    mine = [t for t in topics if t.market_demand.get(market)]
+    if not mine:
+        return []
+    demand = _percentiles([t.market_demand[market] for t in mine])
+    total_w = sum(weights.values()) or 1.0
+    wd = weights.get("demand", 0)
+    for t, d in zip(mine, demand):
+        others = sum(t.scores[k] * weights.get(k, 0) for k in t.scores if k != "demand")
+        t.market_total[market] = round((others + d * wd) / total_w, 1)
+    return sorted(mine, key=lambda t: t.market_total[market], reverse=True)
+
+
+def discoveries(topics: list[Topic]) -> list[Topic]:
+    """Topics found only through open problem searches ("how to get rid of...",
+    "why does my..."), not through the niche list: new ideas, not ones we fed in."""
+    return [t for t in topics if "intent" in t.origins and "niche" not in t.origins]

@@ -222,3 +222,24 @@ def test_http_backs_off_and_slows_down(monkeypatch):
 def test_readable_title_drops_market_words():
     from demand_finder.topics import readable_title
     assert readable_title("aquarium", Counter({"aquarium for beginners uk": 2})) == "aquarium for beginners"
+
+
+def test_per_market_ranking_and_discoveries():
+    a = _topic("knitting", 6, 6, markets=("US", "UK"))
+    a.market_demand = {"US": 1.0, "UK": 9.0}
+    a.origins = {"niche"}
+    b = _topic("fruit fly", 6, 6, markets=("US", "UK"))
+    b.market_demand = {"US": 9.0, "UK": 1.0}
+    b.origins = {"intent"}
+    ranked = scoring.score([a, b], SETTINGS["weights"])
+    assert scoring.rank_for_market(ranked, "US", SETTINGS["weights"])[0] is b
+    assert scoring.rank_for_market(ranked, "UK", SETTINGS["weights"])[0] is a
+    assert scoring.discoveries(ranked) == [b]
+
+
+def test_probe_ignores_software_queries(monkeypatch):
+    replies = {"canva pdf": ["canva pdf", "canva pdf editor", "canva pdf to jpg"], "canva guide": ["canva guide for beginners"]}
+    monkeypatch.setattr(autocomplete, "suggest", lambda http, q, hl, gl, youtube=False: replies.get(q, []))
+    found, free, hits = autocomplete.probe(None, "canva", {"hl": "en", "gl": "us"}, SEEDS["en"])
+    assert found == ["canva pdf", "canva guide for beginners"]
+    assert hits == 2

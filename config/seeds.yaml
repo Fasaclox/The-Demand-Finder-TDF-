@@ -8,6 +8,7 @@
 # product_probes - suffixes used to test whether people look for a
 #                  downloadable answer ("<topic> pdf", "<topic> checklist").
 # free_markers   - words that show people expect the answer for free.
+# probe_ignore   - probe results to ignore (software/file queries, not guides).
 # strip_prefixes - removed from a query to get its core topic.
 
 en:
@@ -49,6 +50,9 @@ en:
     - planner
     - book
   free_markers: [free, "free pdf", "free printable", download]
+  # Probe results that are about software or files, not about buying a guide.
+  probe_ignore: [editor, converter, convert, reader, viewer, "to jpg", "to png", "to word", "to ppt", "to svg",
+                 import, merge, compress, calibration, browser, maker, "cutting off", app, online, "in hindi", "in urdu"]
   strip_prefixes:
     - how to get rid of
     - how to fix

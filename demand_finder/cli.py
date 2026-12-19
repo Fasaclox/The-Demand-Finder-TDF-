@@ -105,7 +105,8 @@ def run(args: argparse.Namespace) -> int:
 
     # Product-fit probe on the leaders, then re-score.
     probe_n = int(collect_cfg.get("probe_top_topics", 40))
-    for t in ranked[:probe_n]:
+    to_probe = ranked[:probe_n] + [t for t in scoring.discoveries(ranked)[: max(probe_n // 2, 5)] if t not in ranked[:probe_n]]
+    for t in to_probe:
         code = next((c for c in markets if c in t.markets), next(iter(markets)))
         t.product_queries, t.free_queries, t.probes_with_hits = autocomplete.probe(
             http, t.label, markets[code], seeds_by_market[code]
@@ -113,17 +114,16 @@ def run(args: argparse.Namespace) -> int:
         t.probes_run = len(seeds_by_market[code].get("product_probes", []))
     ranked = scoring.score(ranked, weights, window)
 
-    per_market = {
-        c: [t for t in ranked if c in t.markets] for c in markets
-    }
+    per_market = {c: scoring.rank_for_market(ranked, c, weights) for c in markets}
+    found = scoring.discoveries(ranked)
 
     # Trends is mostly news and sport. Keep only spikes that look like a
     # problem to solve or touch one of our niches.
-    niche_words = {w for code, m in markets.items() for n in settings.get("niches", {}).get(m["seeds"], []) for w in n.split() if len(w) > 3}
+    niche_phrases = {n.lower() for m in markets.values() for n in settings.get("niches", {}).get(m["seeds"], [])}
     spikes = [
         s for s in signals
         if s.source == "trends" and not excluded(s.text, exclusions)
-        and (intents(s.text) or niche_words & set(s.text.split()))
+        and (intents(s.text) or any(n in s.text for n in niche_phrases))
     ]
     spikes.sort(key=lambda s: s.weight, reverse=True)
     reddit_unmatched.sort(key=lambda s: s.weight, reverse=True)
@@ -133,7 +133,7 @@ def run(args: argparse.Namespace) -> int:
     for k, v in http.status.items():
         stats[f"http {k}"] = v
     top_n = int(settings.get("report", {}).get("top_n", 30))
-    md, js = report.write(Path(args.out), today, markets_all, ranked, per_market, spikes, reddit_unmatched, stats, top_n)
+    md, js = report.write(Path(args.out), today, markets_all, ranked, per_market, found, spikes, reddit_unmatched, stats, top_n)
     if not args.no_history:
         history.append(hist_path, today, ranked)
     log.info("Report written: %s and %s", md, js)

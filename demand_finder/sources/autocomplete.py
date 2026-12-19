@@ -7,6 +7,7 @@ popularity, per country and language. No API key is needed.
 from __future__ import annotations
 
 import json
+import re
 import logging
 import string
 
@@ -40,12 +41,12 @@ def suggest(http: Http, query: str, hl: str, gl: str, youtube: bool = False) -> 
     return parse_suggest(body)
 
 
-def _signals(results: list[str], seed: str, source: str, market: str) -> list[Signal]:
+def _signals(results: list[str], seed: str, source: str, market: str, origin: str) -> list[Signal]:
     out = []
     for rank, text in enumerate(results):
         text = text.strip().lower()
         if text and text != seed.lower():
-            out.append(Signal(text=text, source=source, market=market, rank=rank, seed=seed))
+            out.append(Signal(text=text, source=source, market=market, rank=rank, seed=seed, origin=origin))
     return out
 
 
@@ -54,20 +55,20 @@ def collect(http: Http, market_code: str, market: dict, seeds: dict, niches: lis
     use_yt = cfg.get("youtube", True)
     expand_top = int(cfg.get("alphabet_expand_top", 10))
 
-    # (query, also ask YouTube?)
-    queries: list[tuple[str, bool]] = [(s, True) for s in seeds.get("intent_seeds", [])]
+    # (query, also ask YouTube?, origin)
+    queries: list[tuple[str, bool, str]] = [(s, True, "intent") for s in seeds.get("intent_seeds", [])]
     for tpl in seeds.get("category_seeds", []):
-        queries.extend((tpl.format(niche=n), False) for n in niches)
+        queries.extend((tpl.format(niche=n), False, "niche") for n in niches)
     # a..z expansion on the strongest intent seeds digs up long-tail problems.
     # Google only, to keep the number of calls reasonable.
     for seed in seeds.get("intent_seeds", [])[:expand_top]:
-        queries.extend((f"{seed} {c}", False) for c in string.ascii_lowercase)
+        queries.extend((f"{seed} {c}", False, "intent") for c in string.ascii_lowercase)
 
     signals: list[Signal] = []
-    for q, with_yt in queries:
-        signals += _signals(suggest(http, q, hl, gl), q, "google", market_code)
+    for q, with_yt, origin in queries:
+        signals += _signals(suggest(http, q, hl, gl), q, "google", market_code, origin)
         if use_yt and with_yt:
-            signals += _signals(suggest(http, q, hl, gl, youtube=True), q, "youtube", market_code)
+            signals += _signals(suggest(http, q, hl, gl, youtube=True), q, "youtube", market_code, origin)
     log.info("[%s] suggestions: %d signals from %d seed queries", market_code, len(signals), len(queries))
     return signals
 
@@ -79,13 +80,17 @@ def probe(http: Http, topic: str, market: dict, seeds: dict) -> tuple[list[str],
     """
     hl, gl = market["hl"], market["gl"]
     free_markers = [m.lower() for m in seeds.get("free_markers", [])]
+    ignore = [w.lower() for w in seeds.get("probe_ignore", [])]
     found: list[str] = []
     free: list[str] = []
     hits = 0
     for suffix in seeds.get("product_probes", []):
         q = f"{topic} {suffix}"
         res = [r.lower() for r in suggest(http, q, hl, gl)]
-        matched = [r for r in res if suffix in r and topic.split()[0] in r]
+        matched = [
+            r for r in res
+            if suffix in r and topic.split()[0] in r and not any(re.search(rf"\b{re.escape(w)}\b", r) for w in ignore)
+        ]
         if matched:
             hits += 1
             for r in matched:
