@@ -28,7 +28,9 @@ def topic_dict(t: Topic) -> dict:
         "product_queries": t.product_queries[:10],
         "free_queries": t.free_queries[:10],
         "trend_traffic": t.trend_traffic,
-        "reddit_upvotes": t.reddit_score,
+        "question_votes": t.question_votes,
+        "search_volume": t.volumes,
+        "total_monthly_searches": t.total_volume,
         "days_seen_before": t.days_seen,
         "suggested_angle": t.angle,
         "links": t.links[:5],
@@ -43,7 +45,7 @@ def write(
     per_market: dict[str, list[Topic]],
     found: list[Topic],
     spikes: list[Signal],
-    reddit_questions: list[Signal],
+    questions: list[Signal],
     stats: Counter,
     top_n: int,
 ) -> tuple[Path, Path]:
@@ -121,11 +123,12 @@ def write(
             L.append(f"- {s.market}: **{_md_escape(s.text)}**, ~{int(s.weight):,} searches{link}")
         L.append("")
 
-    if reddit_questions:
-        L.append("## Popular questions on Reddit this week")
+    if questions:
+        L.append("## Popular questions this week (Stack Exchange / Reddit)")
         L.append("")
-        for s in reddit_questions[:15]:
-            L.append(f"- [{_md_escape(s.text)}]({s.url}) ({s.seed}, {int(s.weight):,} upvotes)")
+        for s in questions[:15]:
+            unit = "views" if s.source == "stackexchange" else "upvotes"
+            L.append(f"- [{_md_escape(s.text)}]({s.url}) ({s.seed}, {int(s.weight):,} {unit})")
         L.append("")
 
     L.append("## Run details")
@@ -142,7 +145,7 @@ def write(
         "per_market": {c: [topic_dict(t) for t in items[:10]] for c, items in per_market.items()},
         "new_problems": [topic_dict(t) for t in found[:20]],
         "spikes": [{"market": s.market, "query": s.text, "traffic": int(s.weight), "url": s.url} for s in spikes[:25]],
-        "reddit_questions": [{"title": s.text, "sub": s.seed, "upvotes": int(s.weight), "url": s.url} for s in reddit_questions[:25]],
+        "questions": [{"title": s.text, "source": s.source, "where": s.seed, "weight": int(s.weight), "url": s.url} for s in questions[:25]],
         "stats": dict(stats),
     }
     json_path.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")

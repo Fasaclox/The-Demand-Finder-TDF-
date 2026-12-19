@@ -129,12 +129,15 @@ def readable_title(core: str, queries: Counter) -> str:
     return best or core
 
 
+QUESTION_SOURCES = {"reddit", "stackexchange"}
+
+
 def _demand_contribution(sig: Signal) -> float:
     if sig.source in ("google", "youtube"):
         return max(0.1, (10 - sig.rank) / 10)          # top suggestion = 1.0
     if sig.source == "trends":
         return math.log10(max(sig.weight, 10)) / 2      # 100k+ searches ~ 2.5
-    if sig.source == "reddit":
+    if sig.source in QUESTION_SOURCES:
         return math.log10(max(sig.weight, 1) + 1) / 2
     return 0.5
 
@@ -158,7 +161,7 @@ def build_topics(
         if group:
             stats[f"excluded_{group}"] += 1
             continue
-        if sig.source == "reddit":
+        if sig.source in QUESTION_SOURCES:
             reddit_pending.append(sig)
             continue
         dedupe = (sig.text, sig.source, sig.market)
@@ -209,10 +212,10 @@ def build_topics(
         words = {stem(w) for w in clean(sig.text).split()}
         hit = next((t for t in index if len(t.key.split()) >= 2 and set(t.key.split()) <= words), None)
         if hit:
-            hit.sources.add("reddit")
+            hit.sources.add(sig.source)
             if sig.market != "GLOBAL":
                 hit.markets.add(sig.market)
-            hit.reddit_score += int(sig.weight)
+            hit.question_votes += int(sig.weight)
             hit.demand_raw += _demand_contribution(sig)
             if sig.market != "GLOBAL":
                 hit.market_demand[sig.market] = hit.market_demand.get(sig.market, 0.0) + _demand_contribution(sig)

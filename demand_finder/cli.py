@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import datetime as dt
 import logging
 import sys
@@ -19,7 +20,8 @@ import yaml
 from . import history, report, scoring
 from .http import Http
 from .models import Signal
-from .sources import autocomplete, reddit, trends
+from . import mailer, pdf
+from .sources import autocomplete, reddit, stackexchange, trends, volume
 from .topics import build_topics, compile_exclusions, excluded, intents
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -59,6 +61,9 @@ def run(args: argparse.Namespace) -> int:
     exclusions = compile_exclusions(settings.get("exclude", {}))
     seeds_by_market = {c: seeds_all[m["seeds"]] for c, m in markets.items()}
 
+    use_reddit = not args.no_reddit and reddit.enabled()
+    if not args.no_reddit and not use_reddit:
+        log.info("Reddit skipped: no REDDIT_CLIENT_ID / REDDIT_CLIENT_SECRET (see README).")
     signals: list[Signal] = []
     for code, m in markets.items():
         seeds = seeds_by_market[code]
@@ -73,15 +78,22 @@ def run(args: argparse.Namespace) -> int:
             got = trends.collect(http, code, m)
             stats[f"signals_trends_{code}"] = len(got)
             signals += got
-        if not args.no_reddit and m.get("reddit"):
+        if use_reddit and m.get("reddit"):
             got = reddit.collect(http, m["reddit"], code, settings.get("reddit", {}))
             stats[f"signals_reddit_{code}"] = len(got)
             signals += got
-    if not args.no_reddit:
+    if use_reddit:
         rcfg = settings.get("reddit", {})
         subs = rcfg.get("subreddits", [])[: 6 if args.quick else None]
         got = reddit.collect(http, subs, "GLOBAL", rcfg)
         stats["signals_reddit_global"] = len(got)
+        signals += got
+
+    if not args.no_stackexchange:
+        secfg = settings.get("stackexchange", {})
+        sites = secfg.get("sites", [])[: 4 if args.quick else None]
+        got = stackexchange.collect(http, sites, secfg)
+        stats["signals_stackexchange"] = len(got)
         signals += got
 
     if not signals:
@@ -114,6 +126,23 @@ def run(args: argparse.Namespace) -> int:
         t.probes_run = len(seeds_by_market[code].get("product_probes", []))
     ranked = scoring.score(ranked, weights, window)
 
+    # Real monthly search volumes (optional, needs DataForSEO keys).
+    if volume.enabled() and not args.no_volume:
+        n = int(settings.get("volume", {}).get("lookup_top", 150))
+        if args.quick:
+            n = 20
+        priced = 0
+        for code, m in markets.items():
+            if not m.get("ads_location"):
+                continue
+            pool = [t for t in ranked if code in t.markets][:n]
+            pool += [t for t in scoring.discoveries(ranked) if code in t.markets and t not in pool][: n // 5]
+            priced += volume.apply(pool, code, int(m["ads_location"]), m["hl"])
+        stats["keywords_priced"] = priced
+        ranked = scoring.score(ranked, weights, window)
+    else:
+        log.info("Search volumes skipped: no DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD (see README).")
+
     per_market = {c: scoring.rank_for_market(ranked, c, weights) for c in markets}
     found = scoring.discoveries(ranked)
 
@@ -137,6 +166,18 @@ def run(args: argparse.Namespace) -> int:
     if not args.no_history:
         history.append(hist_path, today, ranked)
     log.info("Report written: %s and %s", md, js)
+
+    if not args.no_pdf:
+        names = {c: m["name"] for c, m in markets_all.items()}
+        pdf_path = pdf.build_from_json(js, js.with_suffix(".pdf"), names)
+        log.info("PDF written: %s", pdf_path)
+        if args.email:
+            payload = json.loads(js.read_text(encoding="utf-8"))
+            ecfg = settings.get("email", {})
+            ok = mailer.send(f"Demand report {today.isoformat()}: top picks inside", mailer.summary_text(payload),
+                             pdf_path, ecfg.get("smtp_host", "smtp.gmail.com"), int(ecfg.get("smtp_port", 465)))
+            if not ok and mailer.configured():
+                return 3
     print(md)
     return 0
 
@@ -147,6 +188,10 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--quick", action="store_true", help="Fewer seeds and probes, for a fast test run.")
     p.add_argument("--no-trends", action="store_true", help="Skip Google Trends.")
     p.add_argument("--no-reddit", action="store_true", help="Skip Reddit.")
+    p.add_argument("--no-stackexchange", action="store_true", help="Skip Stack Exchange.")
+    p.add_argument("--no-volume", action="store_true", help="Skip DataForSEO search volumes even if keys are set.")
+    p.add_argument("--no-pdf", action="store_true", help="Do not build the PDF summary.")
+    p.add_argument("--email", action="store_true", help="Email the PDF (needs SMTP_USER, SMTP_PASSWORD, REPORT_EMAIL_TO).")
     p.add_argument("--no-history", action="store_true", help="Do not update data/history.csv.")
     p.add_argument("--date", help="Report date (YYYY-MM-DD). Default: today.")
     p.add_argument("--config", default=str(ROOT / "config"))

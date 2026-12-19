@@ -3,6 +3,7 @@
 #   hl      - language code for Google suggestions
 #   gl      - country code for Google suggestions
 #   trends  - geo code for the Google Trends daily RSS feed
+#   ads_location - Google Ads location code (used for real search volumes)
 #   seeds   - which seed set in config/seeds.yaml to use (by language)
 #   reddit  - extra subreddits that are local to this market (optional)
 
@@ -13,6 +14,7 @@ markets:
     hl: en
     gl: us
     trends: US
+    ads_location: 2840   # Google Ads geo code, for search volumes
     seeds: en
     reddit: []
   UK:
@@ -21,6 +23,7 @@ markets:
     hl: en
     gl: gb
     trends: GB
+    ads_location: 2826   # Google Ads geo code, for search volumes
     seeds: en
     reddit: [AskUK, DIYUK, GardeningUK, CasualUK]
 
@@ -31,6 +34,7 @@ markets:
     hl: en
     gl: ie
     trends: IE
+    ads_location: 2372   # Google Ads geo code, for search volumes
     seeds: en
     reddit: [ireland]
   DE:
@@ -39,6 +43,7 @@ markets:
     hl: de
     gl: de
     trends: DE
+    ads_location: 2276   # Google Ads geo code, for search volumes
     seeds: de
     reddit: [de, Garten]
   AT:
@@ -47,6 +52,7 @@ markets:
     hl: de
     gl: at
     trends: AT
+    ads_location: 2040   # Google Ads geo code, for search volumes
     seeds: de
     reddit: [Austria]
   FR:
@@ -55,6 +61,7 @@ markets:
     hl: fr
     gl: fr
     trends: FR
+    ads_location: 2250   # Google Ads geo code, for search volumes
     seeds: fr
     reddit: [france]
   ES:
@@ -63,6 +70,7 @@ markets:
     hl: es
     gl: es
     trends: ES
+    ads_location: 2724   # Google Ads geo code, for search volumes
     seeds: es
     reddit: [spain]
   IT:
@@ -71,6 +79,7 @@ markets:
     hl: it
     gl: it
     trends: IT
+    ads_location: 2380   # Google Ads geo code, for search volumes
     seeds: it
     reddit: [italy]
   NL:
@@ -79,6 +88,7 @@ markets:
     hl: nl
     gl: nl
     trends: NL
+    ads_location: 2528   # Google Ads geo code, for search volumes
     seeds: nl
     reddit: [thenetherlands]
   SE:
@@ -87,6 +97,7 @@ markets:
     hl: sv
     gl: se
     trends: SE
+    ads_location: 2752   # Google Ads geo code, for search volumes
     seeds: en   # many Swedes search in English too; add a 'sv' seed set for native queries
     reddit: [sweden]
   PL:
@@ -95,5 +106,6 @@ markets:
     hl: pl
     gl: pl
     trends: PL
+    ads_location: 2616   # Google Ads geo code, for search volumes
     seeds: en   # add a 'pl' seed set for native queries
     reddit: [Polska]

@@ -24,6 +24,11 @@ QUESTION_RE = re.compile(
 )
 
 
+def enabled() -> bool:
+    """Reddit only answers cloud servers through OAuth, so run it only with keys."""
+    return bool(os.getenv("REDDIT_CLIENT_ID") and os.getenv("REDDIT_CLIENT_SECRET"))
+
+
 def _token() -> str | None:
     cid, secret = os.getenv("REDDIT_CLIENT_ID"), os.getenv("REDDIT_CLIENT_SECRET")
     if not cid or not secret:

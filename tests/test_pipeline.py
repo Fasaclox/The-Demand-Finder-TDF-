@@ -102,7 +102,7 @@ def test_build_topics_groups_and_attaches_reddit():
     t = topics[topic_key("fruit flies")]
     assert t.sources == {"google", "youtube", "reddit"}
     assert t.markets == {"US", "UK"}
-    assert t.reddit_score == 120
+    assert t.question_votes == 120
     assert stats["excluded_health"] == 1
     assert t.title == "get rid of fruit flies"
     assert [s.text for s in unmatched] == ["what is the best stitch for a blanket?"]
@@ -180,7 +180,7 @@ def test_end_to_end(tmp_path, monkeypatch):
     monkeypatch.setattr(autocomplete, "suggest", fake_suggest)
     monkeypatch.setattr(trends.Http, "get", lambda self, *a, **k: None)
     out, data = tmp_path / "reports", tmp_path / "data"
-    rc = cli.main(["--markets", "US,UK", "--quick", "--no-reddit", "--date", "2026-12-19",
+    rc = cli.main(["--markets", "US,UK", "--quick", "--no-reddit", "--no-stackexchange", "--date", "2026-12-19",
                    "--out", str(out), "--data", str(data)])
     assert rc == 0
     md = (out / "2026-12-19.md").read_text()
@@ -192,6 +192,7 @@ def test_end_to_end(tmp_path, monkeypatch):
     assert top["scores"]["product_fit"] > 0
     assert "Top 10 in United Kingdom" in md
     assert (data / "history.csv").exists()
+    assert (out / "2026-12-19.pdf").read_bytes()[:4] == b"%PDF"
 
 
 def test_unknown_market_fails_cleanly():

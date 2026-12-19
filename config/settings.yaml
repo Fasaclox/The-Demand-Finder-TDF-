@@ -89,6 +89,23 @@ reddit:
   min_score: 5          # ignore posts with fewer upvotes than this
   per_sub_limit: 50
 
+# Stack Exchange Q&A sites scanned each run (questions from the last `days`).
+stackexchange:
+  sites: [diy, gardening, cooking, pets, crafts, woodworking, travel, outdoors, bicycles, mechanics,
+          lifehacks, parenting, photo, chess, homebrew, sustainability, superuser, webapps, interpersonal]
+  days: 7
+  min_score: 1
+
+# Real monthly search volumes (DataForSEO). Only used when DATAFORSEO_LOGIN
+# and DATAFORSEO_PASSWORD are set. One request per market per run.
+volume:
+  lookup_top: 150         # topics per market to price (each sends up to 5 keywords; 1,000 max)
+
+# Emailing the PDF summary. Uses SMTP_USER / SMTP_PASSWORD / REPORT_EMAIL_TO secrets.
+email:
+  smtp_host: smtp.gmail.com
+  smtp_port: 465
+
 # Topics that match these words are dropped everywhere.
 exclude:
   health:

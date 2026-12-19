@@ -2,7 +2,10 @@
 
 from __future__ import annotations
 
+import math
+
 from .models import Topic
+from .sources.volume import seasonality
 from .topics import ANGLES, dominant_intent
 
 
@@ -40,10 +43,31 @@ def product_fit(t: Topic) -> float:
 
 def evergreen(t: Topic, history_window: int) -> float:
     """0..1. Suggestions are steady demand; Trends-only topics are spikes.
-    Repeated appearances across days push the score up."""
+    Repeated appearances across days push the score up, and so does a flat
+    12-month search curve (when search volumes are available)."""
     base = 0.5 if (t.sources & {"google", "youtube"}) else 0.1
     repeat = min(t.days_seen / max(history_window, 1), 1.0)
-    return min(1.0, base + 0.5 * repeat) if t.days_seen else base
+    value = base + 0.5 * repeat
+    seasons = [x for x in (seasonality(v.get("monthly") or []) for v in t.volumes.values()) if x]
+    if seasons:
+        peak = max(seasons)
+        if peak <= 1.5:
+            value += 0.2      # steady all year
+        elif peak >= 3:
+            value -= 0.2      # one short season
+    return max(0.0, min(1.0, value))
+
+
+def _blend_volume(suggest_pct: list[float], volumes: list[int | None]) -> list[float]:
+    """Where real search volumes exist, demand = 60% volume rank + 40% suggestion rank."""
+    looked_up = [i for i, v in enumerate(volumes) if v is not None]
+    if not looked_up:
+        return suggest_pct
+    vol_pct = _percentiles([math.log10((volumes[i] or 0) + 1) for i in looked_up])
+    out = list(suggest_pct)
+    for i, vp in zip(looked_up, vol_pct):
+        out[i] = 0.6 * vp + 0.4 * suggest_pct[i]
+    return out
 
 
 def breadth(t: Topic) -> float:
@@ -53,7 +77,10 @@ def breadth(t: Topic) -> float:
 def score(topics: list[Topic], weights: dict, history_window: int = 14) -> list[Topic]:
     if not topics:
         return []
-    demand = _percentiles([t.demand_raw + 0.3 * len(t.queries) for t in topics])
+    demand = _blend_volume(
+        _percentiles([t.demand_raw + 0.3 * len(t.queries) for t in topics]),
+        [t.total_volume if t.volumes else None for t in topics],
+    )
     intent = [min(100.0, 100 * t.intent_hits / max(t.hits, 1)) for t in topics]
     total_w = sum(weights.values()) or 1.0
     for t, d, i in zip(topics, demand, intent):
@@ -75,7 +102,10 @@ def rank_for_market(topics: list[Topic], market: str, weights: dict) -> list[Top
     mine = [t for t in topics if t.market_demand.get(market)]
     if not mine:
         return []
-    demand = _percentiles([t.market_demand[market] for t in mine])
+    demand = _blend_volume(
+        _percentiles([t.market_demand[market] for t in mine]),
+        [int(t.volumes[market].get("volume") or 0) if market in t.volumes else None for t in mine],
+    )
     total_w = sum(weights.values()) or 1.0
     wd = weights.get("demand", 0)
     for t, d in zip(mine, demand):

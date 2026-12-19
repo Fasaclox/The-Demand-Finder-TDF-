@@ -43,19 +43,33 @@ jobs:
         env:
           REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
           REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+          STACKEXCHANGE_KEY: ${{ secrets.STACKEXCHANGE_KEY }}
+          DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}
+          DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
           IN_MARKETS: ${{ github.event.inputs.markets }}
           IN_QUICK: ${{ github.event.inputs.quick }}
         run: |
-          ARGS=()
+          ARGS=(--email)
           if [ -n "$IN_MARKETS" ]; then ARGS+=(--markets "$IN_MARKETS"); fi
           if [ "$IN_QUICK" = "true" ]; then ARGS+=(--quick); fi
+          set +e
           python -m demand_finder "${ARGS[@]}"
-          cp "reports/$(date -u +%F).md" reports/LATEST.md
+          rc=$?
+          set -e
+          cp "reports/$(date -u +%F).md" reports/LATEST.md || true
+          cp "reports/$(date -u +%F).pdf" reports/LATEST.pdf || true
+          # rc 3 = report built but the email failed: keep the report, fail the run so GitHub alerts you
+          exit $rc
 
       - name: Add report to the run summary
+        if: always()
         run: cat reports/LATEST.md >> "$GITHUB_STEP_SUMMARY"
 
       - name: Commit report
+        if: always()
         run: |
           git config user.name "demand-finder-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
