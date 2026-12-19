@@ -1,0 +1,42 @@
+name: Check keys
+
+# Quick test of the DataForSEO and email secrets, without a full run.
+on:
+  workflow_dispatch:
+    inputs:
+      email:
+        description: "Also send a test email"
+        type: boolean
+        default: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: DataForSEO
+        env:
+          DATAFORSEO_LOGIN: ${{ secrets.DATAFORSEO_LOGIN }}
+          DATAFORSEO_PASSWORD: ${{ secrets.DATAFORSEO_PASSWORD }}
+        run: python -m demand_finder.sources.volume
+      - name: Email
+        if: ${{ github.event.inputs.email == 'true' }}
+        env:
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          REPORT_EMAIL_TO: ${{ secrets.REPORT_EMAIL_TO }}
+        run: |
+          python - <<'PY'
+          import smtplib, ssl, os
+          from email.message import EmailMessage
+          m = EmailMessage(); m["Subject"] = "Demand Finder test email"; m["From"] = os.environ["SMTP_USER"]; m["To"] = os.environ["REPORT_EMAIL_TO"]
+          m.set_content("Email from The Demand Finder works.")
+          with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context()) as s:
+              s.login(os.environ["SMTP_USER"], os.environ["SMTP_PASSWORD"]); s.send_message(m)
+          print("sent")
+          PY

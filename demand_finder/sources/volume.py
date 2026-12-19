@@ -73,7 +73,14 @@ def fetch(keywords: list[str], location_code: int, language_code: str) -> dict[s
             auth=(os.environ["DATAFORSEO_LOGIN"], os.environ["DATAFORSEO_PASSWORD"]),
             timeout=120,
         )
-        r.raise_for_status()
+        if r.status_code != 200:
+            try:
+                info = r.json()
+                msg = f"{info.get('status_code')} {info.get('status_message')}"
+            except ValueError:
+                msg = r.text[:300]
+            log.warning("DataForSEO refused the request (HTTP %s): %s", r.status_code, msg)
+            return {}
         return parse_response(r.json())
     except (requests.RequestException, ValueError, KeyError) as exc:
         log.warning("DataForSEO request failed: %s", exc)
@@ -112,3 +119,33 @@ def apply(topics: list[Topic], market: str, location_code: int, language_code: s
                 t.volumes[market] = {"keyword": kw, **info}
     log.info("[%s] search volumes: %d keywords priced", market, len(results))
     return len(results)
+
+
+def check() -> int:
+    """Price one keyword and print what DataForSEO says. Used by the 'Check keys' workflow."""
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    if not enabled():
+        print("DATAFORSEO_LOGIN / DATAFORSEO_PASSWORD are not set.")
+        return 1
+    r = requests.post(
+        LIVE_URL,
+        json=[{"keywords": ["sourdough starter"], "location_code": 2840, "language_code": "en"}],
+        auth=(os.environ["DATAFORSEO_LOGIN"], os.environ["DATAFORSEO_PASSWORD"]),
+        timeout=120,
+    )
+    print("HTTP", r.status_code)
+    try:
+        data = r.json()
+    except ValueError:
+        print(r.text[:500])
+        return 1
+    print("status:", data.get("status_code"), data.get("status_message"))
+    for t in data.get("tasks") or []:
+        print("task:", t.get("status_code"), t.get("status_message"), "cost:", t.get("cost"))
+    res = parse_response(data)
+    print("result:", {k: v["volume"] for k, v in res.items()})
+    return 0 if res else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(check())
