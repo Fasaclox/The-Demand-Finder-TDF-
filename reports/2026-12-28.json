@@ -1,0 +1,3747 @@
+{
+  "date": "2026-12-28",
+  "markets": [
+    "US",
+    "UK"
+  ],
+  "top": [
+    {
+      "topic": "learn korean",
+      "core": "korean",
+      "key": "korean",
+      "score": 90.9,
+      "scores": {
+        "demand": 98.9,
+        "intent": 100.0,
+        "product_fit": 100.0,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to learn korean",
+        "how to learn korean fast",
+        "how to learn korean by yourself",
+        "how to learn korean for beginners"
+      ],
+      "product_queries": [
+        "korean pdf",
+        "korean pdf workbook",
+        "korean pdf learning",
+        "korean pdf book",
+        "korean pdfcoffee",
+        "korean pdf to english",
+        "numbers in korean pdf",
+        "korean guide",
+        "korean guide book",
+        "korean guide book pdf"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "camping guide",
+      "core": "camping",
+      "key": "camping",
+      "score": 90.5,
+      "scores": {
+        "demand": 98.8,
+        "intent": 100.0,
+        "product_fit": 98.6,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "checklist for camping",
+        "camping for beginners checklist",
+        "camping for beginners uk",
+        "camping guide for beginners",
+        "camping guide pdf"
+      ],
+      "product_queries": [
+        "camping pdf",
+        "pdf camping checklist",
+        "pdf camping list",
+        "pdf camping trip",
+        "camping knots pdf",
+        "camping worksheets pdf",
+        "camping cookbook pdf",
+        "camping skills 1 pdf",
+        "camping merit badge pdf",
+        "camping skills 2 pdf"
+      ],
+      "free_queries": [
+        "camping invitations templates free",
+        "camping trip planner free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "plan wedding",
+      "core": "wedding",
+      "key": "wedding",
+      "score": 90.5,
+      "scores": {
+        "demand": 99.1,
+        "intent": 100.0,
+        "product_fit": 97.9,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to plan a wedding",
+        "how to plan for a wedding",
+        "how to plan wedding",
+        "how to plan your own wedding",
+        "how to plan a wedding step by step"
+      ],
+      "product_queries": [
+        "wedding pdf",
+        "wedding pdf card",
+        "wedding pdf design",
+        "wedding pdf template",
+        "wedding pdf planner",
+        "wedding pdf checklist",
+        "pdf wedding planning checklist",
+        "pdf wedding planner free",
+        "wedding guide",
+        "wedding guide template"
+      ],
+      "free_queries": [
+        "pdf wedding planner free",
+        "wedding templates for free",
+        "wedding printables free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn japanese",
+      "core": "japanese",
+      "key": "japanese",
+      "score": 90.4,
+      "scores": {
+        "demand": 99.1,
+        "intent": 100.0,
+        "product_fit": 97.7,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to learn japanese",
+        "how to learn japanese by yourself",
+        "how to learn japanese fast",
+        "how to learn japanese for beginners"
+      ],
+      "product_queries": [
+        "japanese pdf",
+        "japanese pdf free download",
+        "japanese pdf book",
+        "japanese pdf n5",
+        "japanese pdf download",
+        "japanese pdf ocr",
+        "japanese pdf sewing patterns",
+        "how to learn japanese pdf",
+        "japanese guide",
+        "japanese guided missile ww2"
+      ],
+      "free_queries": [
+        "japanese pdf free download",
+        "japanese pdf download",
+        "japanese workbook free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn piano",
+      "core": "piano",
+      "key": "piano",
+      "score": 90.3,
+      "scores": {
+        "demand": 98.2,
+        "intent": 100.0,
+        "product_fit": 98.5,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to learn piano",
+        "how to learn piano without a piano",
+        "how to learn piano on your own",
+        "how to learn piano by yourself"
+      ],
+      "product_queries": [
+        "piano pdf",
+        "piano pdf sheet music",
+        "piano pdf book",
+        "piano pdf christmas",
+        "piano pdfcoffee",
+        "piano pdf songs",
+        "piano pdf pop",
+        "piano pdf easy",
+        "piano pdf level 1",
+        "piano guide"
+      ],
+      "free_queries": [
+        "piano template free download",
+        "piano templates free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "drawing guide",
+      "core": "drawing",
+      "key": "drawing",
+      "score": 90.2,
+      "scores": {
+        "demand": 98.2,
+        "intent": 100.0,
+        "product_fit": 97.9,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "ideas for drawing",
+        "drawing for beginners step by step",
+        "drawing for beginners pdf",
+        "drawing guide pdf"
+      ],
+      "product_queries": [
+        "drawing pdf",
+        "drawing pdf for kids",
+        "drawing pdf for kids free",
+        "drawing pdf download free",
+        "drawing pdf file",
+        "drawing pdf for beginners",
+        "drawing pdf paul clark watercolor templates",
+        "drawing pdf book for kids",
+        "drawing guides",
+        "drawing guide book"
+      ],
+      "free_queries": [
+        "drawing pdf for kids free",
+        "drawing pdf download free",
+        "drawing templates free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn guitar",
+      "core": "guitar",
+      "key": "guitar",
+      "score": 90.2,
+      "scores": {
+        "demand": 98.8,
+        "intent": 100.0,
+        "product_fit": 97.2,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to learn guitar",
+        "how to learn guitar by yourself",
+        "how to learn guitar at home"
+      ],
+      "product_queries": [
+        "guitar pdf",
+        "guitar pdf notes",
+        "guitar pdf templates",
+        "guitar pdfcoffee",
+        "guitar pdf tabs",
+        "guitar pdf vk",
+        "guitar pdf chords",
+        "how to play guitar for beginners pdf",
+        "guitar guide",
+        "guitar guide for beginners"
+      ],
+      "free_queries": [
+        "guitar templates free printable",
+        "guitar template printable pdf free download",
+        "guitar template free",
+        "guitar printable free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start knitting",
+      "core": "knitting",
+      "key": "knitting",
+      "score": 90.0,
+      "scores": {
+        "demand": 99.8,
+        "intent": 100.0,
+        "product_fit": 95.4,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 6,
+      "example_queries": [
+        "knitting for beginners step by step",
+        "knitting guide pdf",
+        "knitting guide for beginners pdf",
+        "knitting ideas for beginners",
+        "how to start knitting",
+        "knitting for beginners uk"
+      ],
+      "product_queries": [
+        "knitting pdf free download",
+        "knitting pdf book",
+        "knitting pdf patterns",
+        "pdf knitting patterns free download",
+        "knitting abbreviations pdf",
+        "vogue knitting pdf",
+        "simple knitting pdf free download",
+        "knitting comfortably pdf",
+        "knitting technology pdf",
+        "knitting guide"
+      ],
+      "free_queries": [
+        "knitting pdf free download",
+        "pdf knitting patterns free download",
+        "simple knitting pdf free download",
+        "printable knitting patterns free",
+        "printable knitting graph paper free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn chess",
+      "core": "chess",
+      "key": "chess",
+      "score": 89.4,
+      "scores": {
+        "demand": 100.0,
+        "intent": 93.3,
+        "product_fit": 98.0,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 9,
+      "example_queries": [
+        "chess for beginners pdf",
+        "chess guide for beginners",
+        "chess guide pdf",
+        "chess guide for beginners pdf",
+        "chess ideas for beginners",
+        "how to plan in chess"
+      ],
+      "product_queries": [
+        "chess pdf",
+        "chess pdf for beginners",
+        "chess pdf openings",
+        "chess pdfcoffee",
+        "rules for chess pdf",
+        "how to play chess pdf",
+        "how not to play chess pdf",
+        "chess guide",
+        "chess guide for beginners",
+        "chess guide cheat"
+      ],
+      "free_queries": [
+        "chess template free download",
+        "chess template free",
+        "chess printable pdf free download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "excel guide",
+      "core": "excel",
+      "key": "excel",
+      "score": 88.2,
+      "scores": {
+        "demand": 99.8,
+        "intent": 100.0,
+        "product_fit": 97.9,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 6,
+      "example_queries": [
+        "excel for beginners pdf",
+        "excel for beginners 2026",
+        "excel guide for beginners",
+        "excel guide pdf",
+        "excel ideas for beginners",
+        "how to learn excel"
+      ],
+      "product_queries": [
+        "excel pdf",
+        "excel pdf cheat sheet",
+        "excel pdf book",
+        "excel pdf notes",
+        "excel pdf çevirme",
+        "excel guide",
+        "excel guide for beginners",
+        "excel guide pdf",
+        "excel guided project 1-3",
+        "excel guide book"
+      ],
+      "free_queries": [
+        "excel checklist template free",
+        "excel templates free",
+        "excel planner template free download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "gardening guide",
+      "core": "gardening",
+      "key": "gardening",
+      "score": 88.1,
+      "scores": {
+        "demand": 99.4,
+        "intent": 100.0,
+        "product_fit": 98.3,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 6,
+      "example_queries": [
+        "gardening for beginners pdf",
+        "gardening for beginners uk",
+        "gardening for beginners at home",
+        "gardening guide for beginners",
+        "gardening guide pdf",
+        "gardening ideas for beginners"
+      ],
+      "product_queries": [
+        "gardening pdf",
+        "gardening pdf free download",
+        "gardening vocabulary pdf",
+        "kitchen gardening pdf",
+        "vertical gardening pdf",
+        "terrace gardening pdf",
+        "gardening worksheets pdf",
+        "vegetable gardening pdf",
+        "container gardening pdf",
+        "landscape gardening pdf"
+      ],
+      "free_queries": [
+        "gardening pdf free download",
+        "gardening templates free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "canva for beginners",
+      "core": "canva",
+      "key": "canva",
+      "score": 88.1,
+      "scores": {
+        "demand": 99.6,
+        "intent": 100.0,
+        "product_fit": 97.8,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 6,
+      "example_queries": [
+        "canva for beginners 2026",
+        "canva for beginners 2025",
+        "canva guide for beginners",
+        "canva guide template",
+        "canva guide for beginners pdf",
+        "canva ideas for beginners"
+      ],
+      "product_queries": [
+        "canva pdf",
+        "canva pdf compressor",
+        "canva pdf merger",
+        "canva pdf signer",
+        "canva guides",
+        "canva guidelines",
+        "canva guide for beginners",
+        "canva guide template",
+        "canva guide book",
+        "canva guide book pdf"
+      ],
+      "free_queries": [
+        "canva guide pdf free download",
+        "canva templates free",
+        "canva workbook template free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "moving out guide",
+      "core": "moving",
+      "key": "moving",
+      "score": 88.1,
+      "scores": {
+        "demand": 99.2,
+        "intent": 100.0,
+        "product_fit": 98.4,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "checklist for moving",
+        "moving out for beginners",
+        "moving out guide",
+        "moving out ideas"
+      ],
+      "product_queries": [
+        "moving pdf",
+        "pdf moving checklist",
+        "moving guide",
+        "moving guide usps",
+        "moving guidelines",
+        "moving guidelines reverse camera",
+        "guide moving out 2",
+        "moving episode guide",
+        "moving out guide",
+        "moving house guide"
+      ],
+      "free_queries": [
+        "moving template free",
+        "moving planner template free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "baking for beginners",
+      "core": "baking",
+      "key": "baking",
+      "score": 87.9,
+      "scores": {
+        "demand": 97.9,
+        "intent": 100.0,
+        "product_fit": 99.1,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "baking for beginners pdf",
+        "baking guide for beginners",
+        "baking guide for beginners pdf",
+        "baking ideas for beginners"
+      ],
+      "product_queries": [
+        "baking pdf",
+        "baking pdf notes",
+        "baking pdf recipes",
+        "professional baking pdf",
+        "baking yesteryear pdf",
+        "baking technology pdf",
+        "baking terminologies pdf",
+        "baking syllabus pdf",
+        "baking guide",
+        "baking guide eq"
+      ],
+      "free_queries": [
+        "baking templates free download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "what to do when bored",
+      "core": "bored",
+      "key": "bored",
+      "score": 87.9,
+      "scores": {
+        "demand": 99.4,
+        "intent": 100.0,
+        "product_fit": 87.5,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "what to do when bored",
+        "what to do when you are bored at home",
+        "what to do when your bored",
+        "what to do when your bored at home",
+        "what to do when bored at home"
+      ],
+      "product_queries": [
+        "bored pdf",
+        "boredom pdf",
+        "bored pile pdf",
+        "bored panda pdf",
+        "bored of lunch pdf",
+        "bored felicita sala pdf",
+        "bored guide",
+        "the i'm bored guide",
+        "bored scottish tour guide",
+        "bored kitty game guide"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
+      "links": []
+    },
+    {
+      "topic": "journaling guide",
+      "core": "journaling",
+      "key": "journaling",
+      "score": 87.7,
+      "scores": {
+        "demand": 99.9,
+        "intent": 100.0,
+        "product_fit": 96.0,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 7,
+      "example_queries": [
+        "journaling for beginners pdf",
+        "journaling for beginners step by step",
+        "journaling for beginners ideas",
+        "journaling guide pdf",
+        "journaling ideas for beginners",
+        "how to start journaling"
+      ],
+      "product_queries": [
+        "journaling pdf",
+        "journaling pdf template",
+        "journaling pdf for mental health",
+        "journaling pdf free download",
+        "pdf journaling bible",
+        "quran journaling pdf",
+        "immanuel journaling pdf",
+        "journaling ideas pdf",
+        "digital bible journaling pdf",
+        "journaling guide"
+      ],
+      "free_queries": [
+        "journaling pdf free download",
+        "journaling templates free",
+        "journaling printables free",
+        "journaling workbook pdf free download",
+        "free bible journaling workbook pdf"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "beginners guide to 3d printing",
+      "core": "3d printing",
+      "key": "3d printing",
+      "score": 87.7,
+      "scores": {
+        "demand": 90.9,
+        "intent": 100.0,
+        "product_fit": 96.8,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 1,
+      "example_queries": [
+        "beginners guide to 3d printing"
+      ],
+      "product_queries": [
+        "3d printing pdf free download",
+        "3d printing pdfs",
+        "3d printer pdf free download",
+        "3d printer pdf download",
+        "print 3d pdf from revit",
+        "print 3d pdf from autocad",
+        "print 3d pdf from navisworks",
+        "3d printing failures pdf",
+        "3d printing presentation pdf",
+        "3d printing handbook pdf"
+      ],
+      "free_queries": [
+        "3d printing pdf free download",
+        "3d printer pdf free download",
+        "3d printer pdf download",
+        "3d printing templates download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start youtube channel",
+      "core": "youtube channel",
+      "key": "channel youtube",
+      "score": 87.6,
+      "scores": {
+        "demand": 99.2,
+        "intent": 100.0,
+        "product_fit": 86.5,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to make a youtube channel",
+        "how to start a youtube channel",
+        "ideas for youtube channel",
+        "how to grow your youtube channel",
+        "how to start youtube channel"
+      ],
+      "product_queries": [
+        "youtube channel pdf",
+        "faceless youtube channel pdf",
+        "youtube channel list pdf",
+        "youtube channel book pdf",
+        "youtube channel plan pdf",
+        "youtube channel growth pdf",
+        "youtube channel settings pdf",
+        "youtube channel guidelines pdf",
+        "youtube channel banner pdf",
+        "youtube tv channels pdf"
+      ],
+      "free_queries": [
+        "youtube channel template download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "clean washing machine",
+      "core": "washing machine",
+      "key": "machine washing",
+      "score": 87.5,
+      "scores": {
+        "demand": 99.3,
+        "intent": 100.0,
+        "product_fit": 86.0,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to clean washing machine",
+        "how to clean a washing machine",
+        "how to clean my washing machine",
+        "how to clean your washing machine",
+        "how to clean the washing machine"
+      ],
+      "product_queries": [
+        "washing machine pdf",
+        "washing machine pdf download",
+        "washing machine guide",
+        "washing machine guide symbols",
+        "washing machine guidelines",
+        "washing machine guide saddle",
+        "washing machine guide reddit",
+        "washing machine guide to buying",
+        "washing machine checklist",
+        "washing machine maintenance checklist"
+      ],
+      "free_queries": [
+        "washing machine pdf download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "sourdough guide",
+      "core": "sourdough",
+      "key": "sourdough",
+      "score": 87.4,
+      "scores": {
+        "demand": 97.5,
+        "intent": 100.0,
+        "product_fit": 97.6,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "beginners guide to sourdough",
+        "sourdough for beginners guide",
+        "sourdough for beginners step by step",
+        "sourdough guide pdf"
+      ],
+      "product_queries": [
+        "sourdough pdf",
+        "sourdough pdf free download",
+        "sourdough pdf book",
+        "sourdough pdf for beginners",
+        "sourdough pdf recipe",
+        "pdf sourdough starter",
+        "sourdough schedule pdf",
+        "sourdough schedule pdf free download",
+        "sourdough 101 pdf",
+        "sourdough starter pdf free download"
+      ],
+      "free_queries": [
+        "sourdough pdf free download",
+        "sourdough schedule pdf free download",
+        "sourdough starter pdf free download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "cricut guide",
+      "core": "cricut",
+      "key": "cricut",
+      "score": 87.3,
+      "scores": {
+        "demand": 98.3,
+        "intent": 100.0,
+        "product_fit": 96.2,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "cricut for beginners pdf",
+        "cricut guide for beginners",
+        "cricut guide pdf",
+        "cricut ideas for beginners"
+      ],
+      "product_queries": [
+        "cricut pdf",
+        "cricut pdf print and cut",
+        "cricut pdf guide",
+        "cricut pdf files",
+        "cricut pdf free download",
+        "pdf cricut design space",
+        "cricut manual pdf",
+        "cricut guide",
+        "cricut guide book",
+        "cricut guide heat"
+      ],
+      "free_queries": [
+        "cricut pdf free download",
+        "cricut templates free",
+        "cricut planner stickers free",
+        "cricut bookmark template free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "study skills guide",
+      "core": "study skills",
+      "key": "skill study",
+      "score": 87.3,
+      "scores": {
+        "demand": 98.5,
+        "intent": 100.0,
+        "product_fit": 96.1,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "study skills guide",
+        "study skills guide pdf",
+        "study skills ideas"
+      ],
+      "product_queries": [
+        "study skills pdf",
+        "study skills pdf notes",
+        "study skills pdf free download in english",
+        "study skills pdf free download for students",
+        "study skills pdf notes free download",
+        "study skills books pdf",
+        "study habits pdf",
+        "study skills guide",
+        "study skills guide pdf",
+        "study tips guide"
+      ],
+      "free_queries": [
+        "study skills pdf free download in english",
+        "study skills pdf free download for students",
+        "study skills pdf notes free download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "crochet guide",
+      "core": "crochet",
+      "key": "crochet",
+      "score": 87.2,
+      "scores": {
+        "demand": 99.9,
+        "intent": 100.0,
+        "product_fit": 93.8,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 8,
+      "example_queries": [
+        "beginners guide to crochet",
+        "crochet for beginners step by step",
+        "crochet guide for beginners",
+        "crochet guide pdf",
+        "crochet ideas for beginners",
+        "how to start crochet"
+      ],
+      "product_queries": [
+        "crochet pdf patterns",
+        "crochet pdf",
+        "crochet pdf book",
+        "crochet pdf gratuit",
+        "pdf crochet stitches",
+        "pdf crochet patterns for beginners",
+        "crochet book pdf for beginners",
+        "crochet dog pdf pattern free",
+        "crochet cardigan pdf pattern free",
+        "crochet guide"
+      ],
+      "free_queries": [
+        "crochet dog pdf pattern free",
+        "crochet cardigan pdf pattern free",
+        "crochet templates free",
+        "printable crochet gnome pattern free",
+        "crochet planner free printable",
+        "crochet bookmark pattern free",
+        "crochet book cover free pattern"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "sewing guide",
+      "core": "sewing",
+      "key": "sewing",
+      "score": 87.2,
+      "scores": {
+        "demand": 98.4,
+        "intent": 100.0,
+        "product_fit": 95.9,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "sewing for beginners pdf",
+        "sewing guide for beginners",
+        "sewing guide pdf",
+        "sewing ideas for beginners"
+      ],
+      "product_queries": [
+        "sewing pdf",
+        "sewing pdf patterns",
+        "sewing pdf patterns free",
+        "sewing pdf free download for beginners",
+        "sewing pdf books",
+        "pdf sewing patterns australia",
+        "pdf sewing patterns for women",
+        "pdf sewing pattern printing",
+        "pdf sewing patterns nz",
+        "pdf sewing patterns for beginners"
+      ],
+      "free_queries": [
+        "sewing pdf patterns free",
+        "sewing pdf free download for beginners",
+        "sewing templates free",
+        "printable sewing patterns free",
+        "sewing planner template free",
+        "sewing planner free printable"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "dog training guide",
+      "core": "dog training",
+      "key": "dog training",
+      "score": 86.9,
+      "scores": {
+        "demand": 100.0,
+        "intent": 100.0,
+        "product_fit": 92.6,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 7,
+      "example_queries": [
+        "dog training for beginners",
+        "dog training for beginners at home",
+        "dog training guide pdf",
+        "dog training guide at home",
+        "dog training guide for beginners",
+        "dog training ideas"
+      ],
+      "product_queries": [
+        "dog training pdf",
+        "dog training pdf free download",
+        "dog training pdf download",
+        "dog training pdf reddit",
+        "dog obedience pdf",
+        "dog training guide",
+        "dog training guide pdf",
+        "dog training guide free",
+        "dog training guide pdf free download",
+        "dog training guide at home"
+      ],
+      "free_queries": [
+        "dog training pdf free download",
+        "dog training pdf download",
+        "dog training guide free",
+        "dog training guide pdf free download",
+        "dog training checklist printable free",
+        "dog training printable free",
+        "dog training books free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "woodworking guide",
+      "core": "woodworking",
+      "key": "woodworking",
+      "score": 86.9,
+      "scores": {
+        "demand": 98.6,
+        "intent": 100.0,
+        "product_fit": 94.4,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "woodworking for beginners pdf",
+        "woodworking guide pdf",
+        "woodworking ideas for beginners",
+        "how to learn woodworking"
+      ],
+      "product_queries": [
+        "woodworking pdf",
+        "woodworking pdf plans",
+        "woodworking pdf free download for beginners",
+        "woodworking pdf free",
+        "pdf woodworking projects",
+        "woodworking techniques pdf",
+        "japanese woodworking pdf",
+        "everyday woodworking pdf",
+        "woodworking guide",
+        "woodworking guide book"
+      ],
+      "free_queries": [
+        "woodworking pdf free download for beginners",
+        "woodworking pdf free",
+        "woodworking templates free",
+        "woodworking templates free pdf",
+        "printable woodworking plans free",
+        "woodworking planner free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "homeschooling guide",
+      "core": "homeschooling",
+      "key": "homeschooling",
+      "score": 86.8,
+      "scores": {
+        "demand": 98.3,
+        "intent": 100.0,
+        "product_fit": 94.2,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "homeschooling guide for beginners",
+        "homeschooling guide uk",
+        "homeschooling guide pdf",
+        "homeschooling ideas uk"
+      ],
+      "product_queries": [
+        "homeschooling pdf",
+        "homeschooling pdf free download",
+        "homeschooling pdf download",
+        "homeschooling books pdf",
+        "kiddoctive homeschooling pdf",
+        "kiddoctive homeschooling pdf free download",
+        "homeschooling curriculum pdf",
+        "homeschooling worksheets pdf",
+        "homeschooling guide pdf",
+        "homeschooling guide for parents"
+      ],
+      "free_queries": [
+        "homeschooling pdf free download",
+        "homeschooling pdf download",
+        "kiddoctive homeschooling pdf free download",
+        "homeschooling printables free",
+        "homeschooling workbooks free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start reading the bible",
+      "core": "reading the bible",
+      "key": "bible reading",
+      "score": 86.8,
+      "scores": {
+        "demand": 93.5,
+        "intent": 100.0,
+        "product_fit": 100.0,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to start reading the bible",
+        "beginners guide to reading the bible"
+      ],
+      "product_queries": [
+        "reading the bible pdf",
+        "reading the bible intertextually pdf",
+        "reading the bible chronologically pdf",
+        "reading the bible missionally pdf",
+        "reading the bible supernaturally pdf",
+        "prayer before reading the bible pdf",
+        "reading the bible as literature pdf",
+        "immerse the reading bible pdf",
+        "reading and understanding the bible pdf",
+        "reading the bible guide"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "wedding planning guide",
+      "core": "wedding planning",
+      "key": "planning wedding",
+      "score": 86.6,
+      "scores": {
+        "demand": 97.5,
+        "intent": 100.0,
+        "product_fit": 94.3,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "checklist for wedding planning",
+        "wedding planning guide pdf",
+        "wedding planning guide template",
+        "how to start planning a wedding"
+      ],
+      "product_queries": [
+        "wedding planning pdf",
+        "wedding planning pdf free",
+        "wedding planning pdf template",
+        "wedding planning pdf checklist",
+        "wedding planning pdf download",
+        "wedding planner pdf etsy",
+        "wedding planner pdfs",
+        "wedding planner pdf reddit",
+        "wedding planner pdf 2025",
+        "wedding planning guide"
+      ],
+      "free_queries": [
+        "wedding planning pdf free",
+        "wedding planning pdf download",
+        "wedding planning guide free",
+        "wedding planning guide free printable",
+        "wedding planning template free",
+        "wedding planning templates free download",
+        "wedding planning template excel free download",
+        "wedding planning workbook free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Planner + checklist pack (printable), with a timeline",
+      "links": []
+    },
+    {
+      "topic": "laundry guide",
+      "core": "laundry",
+      "key": "laundry",
+      "score": 86.5,
+      "scores": {
+        "demand": 98.0,
+        "intent": 100.0,
+        "product_fit": 93.2,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "laundry guide for beginners",
+        "how to do laundry for beginners pdf",
+        "laundry guide printable",
+        "laundry guide pdf",
+        "laundry guide uk"
+      ],
+      "product_queries": [
+        "laundry pdf",
+        "laundry pdf notes",
+        "pdf laundry symbols",
+        "laundry guide pdf free download",
+        "laundry symbols pdf free download",
+        "laundry sop pdf free download",
+        "laundry book pdf",
+        "french laundry pdf",
+        "laundry checklist pdf",
+        "laundry brochure pdf"
+      ],
+      "free_queries": [
+        "laundry guide pdf free download",
+        "laundry symbols pdf free download",
+        "laundry sop pdf free download",
+        "laundry template free download word",
+        "laundry website template free",
+        "laundry printables free",
+        "laundry list workbook pdf free download",
+        "laundry planner free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    }
+  ],
+  "per_market": {
+    "US": [
+      {
+        "topic": "learn korean",
+        "core": "korean",
+        "key": "korean",
+        "score": 90.9,
+        "scores": {
+          "demand": 98.9,
+          "intent": 100.0,
+          "product_fit": 100.0,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to learn korean",
+          "how to learn korean fast",
+          "how to learn korean by yourself",
+          "how to learn korean for beginners"
+        ],
+        "product_queries": [
+          "korean pdf",
+          "korean pdf workbook",
+          "korean pdf learning",
+          "korean pdf book",
+          "korean pdfcoffee",
+          "korean pdf to english",
+          "numbers in korean pdf",
+          "korean guide",
+          "korean guide book",
+          "korean guide book pdf"
+        ],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "camping guide",
+        "core": "camping",
+        "key": "camping",
+        "score": 90.5,
+        "scores": {
+          "demand": 98.8,
+          "intent": 100.0,
+          "product_fit": 98.6,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "checklist for camping",
+          "camping for beginners checklist",
+          "camping for beginners uk",
+          "camping guide for beginners",
+          "camping guide pdf"
+        ],
+        "product_queries": [
+          "camping pdf",
+          "pdf camping checklist",
+          "pdf camping list",
+          "pdf camping trip",
+          "camping knots pdf",
+          "camping worksheets pdf",
+          "camping cookbook pdf",
+          "camping skills 1 pdf",
+          "camping merit badge pdf",
+          "camping skills 2 pdf"
+        ],
+        "free_queries": [
+          "camping invitations templates free",
+          "camping trip planner free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "plan wedding",
+        "core": "wedding",
+        "key": "wedding",
+        "score": 90.5,
+        "scores": {
+          "demand": 99.1,
+          "intent": 100.0,
+          "product_fit": 97.9,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "how to plan a wedding",
+          "how to plan for a wedding",
+          "how to plan wedding",
+          "how to plan your own wedding",
+          "how to plan a wedding step by step"
+        ],
+        "product_queries": [
+          "wedding pdf",
+          "wedding pdf card",
+          "wedding pdf design",
+          "wedding pdf template",
+          "wedding pdf planner",
+          "wedding pdf checklist",
+          "pdf wedding planning checklist",
+          "pdf wedding planner free",
+          "wedding guide",
+          "wedding guide template"
+        ],
+        "free_queries": [
+          "pdf wedding planner free",
+          "wedding templates for free",
+          "wedding printables free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn japanese",
+        "core": "japanese",
+        "key": "japanese",
+        "score": 90.4,
+        "scores": {
+          "demand": 99.1,
+          "intent": 100.0,
+          "product_fit": 97.7,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to learn japanese",
+          "how to learn japanese by yourself",
+          "how to learn japanese fast",
+          "how to learn japanese for beginners"
+        ],
+        "product_queries": [
+          "japanese pdf",
+          "japanese pdf free download",
+          "japanese pdf book",
+          "japanese pdf n5",
+          "japanese pdf download",
+          "japanese pdf ocr",
+          "japanese pdf sewing patterns",
+          "how to learn japanese pdf",
+          "japanese guide",
+          "japanese guided missile ww2"
+        ],
+        "free_queries": [
+          "japanese pdf free download",
+          "japanese pdf download",
+          "japanese workbook free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn piano",
+        "core": "piano",
+        "key": "piano",
+        "score": 90.3,
+        "scores": {
+          "demand": 98.2,
+          "intent": 100.0,
+          "product_fit": 98.5,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to learn piano",
+          "how to learn piano without a piano",
+          "how to learn piano on your own",
+          "how to learn piano by yourself"
+        ],
+        "product_queries": [
+          "piano pdf",
+          "piano pdf sheet music",
+          "piano pdf book",
+          "piano pdf christmas",
+          "piano pdfcoffee",
+          "piano pdf songs",
+          "piano pdf pop",
+          "piano pdf easy",
+          "piano pdf level 1",
+          "piano guide"
+        ],
+        "free_queries": [
+          "piano template free download",
+          "piano templates free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "drawing guide",
+        "core": "drawing",
+        "key": "drawing",
+        "score": 90.2,
+        "scores": {
+          "demand": 98.2,
+          "intent": 100.0,
+          "product_fit": 97.9,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "ideas for drawing",
+          "drawing for beginners step by step",
+          "drawing for beginners pdf",
+          "drawing guide pdf"
+        ],
+        "product_queries": [
+          "drawing pdf",
+          "drawing pdf for kids",
+          "drawing pdf for kids free",
+          "drawing pdf download free",
+          "drawing pdf file",
+          "drawing pdf for beginners",
+          "drawing pdf paul clark watercolor templates",
+          "drawing pdf book for kids",
+          "drawing guides",
+          "drawing guide book"
+        ],
+        "free_queries": [
+          "drawing pdf for kids free",
+          "drawing pdf download free",
+          "drawing templates free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn guitar",
+        "core": "guitar",
+        "key": "guitar",
+        "score": 90.2,
+        "scores": {
+          "demand": 98.8,
+          "intent": 100.0,
+          "product_fit": 97.2,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 3,
+        "example_queries": [
+          "how to learn guitar",
+          "how to learn guitar by yourself",
+          "how to learn guitar at home"
+        ],
+        "product_queries": [
+          "guitar pdf",
+          "guitar pdf notes",
+          "guitar pdf templates",
+          "guitar pdfcoffee",
+          "guitar pdf tabs",
+          "guitar pdf vk",
+          "guitar pdf chords",
+          "how to play guitar for beginners pdf",
+          "guitar guide",
+          "guitar guide for beginners"
+        ],
+        "free_queries": [
+          "guitar templates free printable",
+          "guitar template printable pdf free download",
+          "guitar template free",
+          "guitar printable free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "start knitting",
+        "core": "knitting",
+        "key": "knitting",
+        "score": 90.0,
+        "scores": {
+          "demand": 99.8,
+          "intent": 100.0,
+          "product_fit": 95.4,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 6,
+        "example_queries": [
+          "knitting for beginners step by step",
+          "knitting guide pdf",
+          "knitting guide for beginners pdf",
+          "knitting ideas for beginners",
+          "how to start knitting",
+          "knitting for beginners uk"
+        ],
+        "product_queries": [
+          "knitting pdf free download",
+          "knitting pdf book",
+          "knitting pdf patterns",
+          "pdf knitting patterns free download",
+          "knitting abbreviations pdf",
+          "vogue knitting pdf",
+          "simple knitting pdf free download",
+          "knitting comfortably pdf",
+          "knitting technology pdf",
+          "knitting guide"
+        ],
+        "free_queries": [
+          "knitting pdf free download",
+          "pdf knitting patterns free download",
+          "simple knitting pdf free download",
+          "printable knitting patterns free",
+          "printable knitting graph paper free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn chess",
+        "core": "chess",
+        "key": "chess",
+        "score": 89.4,
+        "scores": {
+          "demand": 100.0,
+          "intent": 93.3,
+          "product_fit": 98.0,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 9,
+        "example_queries": [
+          "chess for beginners pdf",
+          "chess guide for beginners",
+          "chess guide pdf",
+          "chess guide for beginners pdf",
+          "chess ideas for beginners",
+          "how to plan in chess"
+        ],
+        "product_queries": [
+          "chess pdf",
+          "chess pdf for beginners",
+          "chess pdf openings",
+          "chess pdfcoffee",
+          "rules for chess pdf",
+          "how to play chess pdf",
+          "how not to play chess pdf",
+          "chess guide",
+          "chess guide for beginners",
+          "chess guide cheat"
+        ],
+        "free_queries": [
+          "chess template free download",
+          "chess template free",
+          "chess printable pdf free download"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "moving out guide",
+        "core": "moving",
+        "key": "moving",
+        "score": 88.1,
+        "scores": {
+          "demand": 99.2,
+          "intent": 100.0,
+          "product_fit": 98.4,
+          "evergreen": 75.0,
+          "breadth": 25.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "checklist for moving",
+          "moving out for beginners",
+          "moving out guide",
+          "moving out ideas"
+        ],
+        "product_queries": [
+          "moving pdf",
+          "pdf moving checklist",
+          "moving guide",
+          "moving guide usps",
+          "moving guidelines",
+          "moving guidelines reverse camera",
+          "guide moving out 2",
+          "moving episode guide",
+          "moving out guide",
+          "moving house guide"
+        ],
+        "free_queries": [
+          "moving template free",
+          "moving planner template free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      }
+    ],
+    "UK": [
+      {
+        "topic": "learn korean",
+        "core": "korean",
+        "key": "korean",
+        "score": 90.9,
+        "scores": {
+          "demand": 98.9,
+          "intent": 100.0,
+          "product_fit": 100.0,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to learn korean",
+          "how to learn korean fast",
+          "how to learn korean by yourself",
+          "how to learn korean for beginners"
+        ],
+        "product_queries": [
+          "korean pdf",
+          "korean pdf workbook",
+          "korean pdf learning",
+          "korean pdf book",
+          "korean pdfcoffee",
+          "korean pdf to english",
+          "numbers in korean pdf",
+          "korean guide",
+          "korean guide book",
+          "korean guide book pdf"
+        ],
+        "free_queries": [],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn piano",
+        "core": "piano",
+        "key": "piano",
+        "score": 90.3,
+        "scores": {
+          "demand": 98.2,
+          "intent": 100.0,
+          "product_fit": 98.5,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to learn piano",
+          "how to learn piano without a piano",
+          "how to learn piano on your own",
+          "how to learn piano by yourself"
+        ],
+        "product_queries": [
+          "piano pdf",
+          "piano pdf sheet music",
+          "piano pdf book",
+          "piano pdf christmas",
+          "piano pdfcoffee",
+          "piano pdf songs",
+          "piano pdf pop",
+          "piano pdf easy",
+          "piano pdf level 1",
+          "piano guide"
+        ],
+        "free_queries": [
+          "piano template free download",
+          "piano templates free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn japanese",
+        "core": "japanese",
+        "key": "japanese",
+        "score": 90.4,
+        "scores": {
+          "demand": 99.1,
+          "intent": 100.0,
+          "product_fit": 97.7,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "how to learn japanese",
+          "how to learn japanese by yourself",
+          "how to learn japanese fast",
+          "how to learn japanese for beginners"
+        ],
+        "product_queries": [
+          "japanese pdf",
+          "japanese pdf free download",
+          "japanese pdf book",
+          "japanese pdf n5",
+          "japanese pdf download",
+          "japanese pdf ocr",
+          "japanese pdf sewing patterns",
+          "how to learn japanese pdf",
+          "japanese guide",
+          "japanese guided missile ww2"
+        ],
+        "free_queries": [
+          "japanese pdf free download",
+          "japanese pdf download",
+          "japanese workbook free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "camping guide",
+        "core": "camping",
+        "key": "camping",
+        "score": 90.5,
+        "scores": {
+          "demand": 98.8,
+          "intent": 100.0,
+          "product_fit": 98.6,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "checklist for camping",
+          "camping for beginners checklist",
+          "camping for beginners uk",
+          "camping guide for beginners",
+          "camping guide pdf"
+        ],
+        "product_queries": [
+          "camping pdf",
+          "pdf camping checklist",
+          "pdf camping list",
+          "pdf camping trip",
+          "camping knots pdf",
+          "camping worksheets pdf",
+          "camping cookbook pdf",
+          "camping skills 1 pdf",
+          "camping merit badge pdf",
+          "camping skills 2 pdf"
+        ],
+        "free_queries": [
+          "camping invitations templates free",
+          "camping trip planner free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "plan wedding",
+        "core": "wedding",
+        "key": "wedding",
+        "score": 90.5,
+        "scores": {
+          "demand": 99.1,
+          "intent": 100.0,
+          "product_fit": 97.9,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 5,
+        "example_queries": [
+          "how to plan a wedding",
+          "how to plan for a wedding",
+          "how to plan wedding",
+          "how to plan your own wedding",
+          "how to plan a wedding step by step"
+        ],
+        "product_queries": [
+          "wedding pdf",
+          "wedding pdf card",
+          "wedding pdf design",
+          "wedding pdf template",
+          "wedding pdf planner",
+          "wedding pdf checklist",
+          "pdf wedding planning checklist",
+          "pdf wedding planner free",
+          "wedding guide",
+          "wedding guide template"
+        ],
+        "free_queries": [
+          "pdf wedding planner free",
+          "wedding templates for free",
+          "wedding printables free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn guitar",
+        "core": "guitar",
+        "key": "guitar",
+        "score": 90.2,
+        "scores": {
+          "demand": 98.8,
+          "intent": 100.0,
+          "product_fit": 97.2,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 3,
+        "example_queries": [
+          "how to learn guitar",
+          "how to learn guitar by yourself",
+          "how to learn guitar at home"
+        ],
+        "product_queries": [
+          "guitar pdf",
+          "guitar pdf notes",
+          "guitar pdf templates",
+          "guitar pdfcoffee",
+          "guitar pdf tabs",
+          "guitar pdf vk",
+          "guitar pdf chords",
+          "how to play guitar for beginners pdf",
+          "guitar guide",
+          "guitar guide for beginners"
+        ],
+        "free_queries": [
+          "guitar templates free printable",
+          "guitar template printable pdf free download",
+          "guitar template free",
+          "guitar printable free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "drawing guide",
+        "core": "drawing",
+        "key": "drawing",
+        "score": 90.2,
+        "scores": {
+          "demand": 98.2,
+          "intent": 100.0,
+          "product_fit": 97.9,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 4,
+        "example_queries": [
+          "ideas for drawing",
+          "drawing for beginners step by step",
+          "drawing for beginners pdf",
+          "drawing guide pdf"
+        ],
+        "product_queries": [
+          "drawing pdf",
+          "drawing pdf for kids",
+          "drawing pdf for kids free",
+          "drawing pdf download free",
+          "drawing pdf file",
+          "drawing pdf for beginners",
+          "drawing pdf paul clark watercolor templates",
+          "drawing pdf book for kids",
+          "drawing guides",
+          "drawing guide book"
+        ],
+        "free_queries": [
+          "drawing pdf for kids free",
+          "drawing pdf download free",
+          "drawing templates free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "start knitting",
+        "core": "knitting",
+        "key": "knitting",
+        "score": 90.0,
+        "scores": {
+          "demand": 99.8,
+          "intent": 100.0,
+          "product_fit": 95.4,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 6,
+        "example_queries": [
+          "knitting for beginners step by step",
+          "knitting guide pdf",
+          "knitting guide for beginners pdf",
+          "knitting ideas for beginners",
+          "how to start knitting",
+          "knitting for beginners uk"
+        ],
+        "product_queries": [
+          "knitting pdf free download",
+          "knitting pdf book",
+          "knitting pdf patterns",
+          "pdf knitting patterns free download",
+          "knitting abbreviations pdf",
+          "vogue knitting pdf",
+          "simple knitting pdf free download",
+          "knitting comfortably pdf",
+          "knitting technology pdf",
+          "knitting guide"
+        ],
+        "free_queries": [
+          "knitting pdf free download",
+          "pdf knitting patterns free download",
+          "simple knitting pdf free download",
+          "printable knitting patterns free",
+          "printable knitting graph paper free"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "beginners guide to 3d printing",
+        "core": "3d printing",
+        "key": "3d printing",
+        "score": 87.7,
+        "scores": {
+          "demand": 90.9,
+          "intent": 100.0,
+          "product_fit": 96.8,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 1,
+        "example_queries": [
+          "beginners guide to 3d printing"
+        ],
+        "product_queries": [
+          "3d printing pdf free download",
+          "3d printing pdfs",
+          "3d printer pdf free download",
+          "3d printer pdf download",
+          "print 3d pdf from revit",
+          "print 3d pdf from autocad",
+          "print 3d pdf from navisworks",
+          "3d printing failures pdf",
+          "3d printing presentation pdf",
+          "3d printing handbook pdf"
+        ],
+        "free_queries": [
+          "3d printing pdf free download",
+          "3d printer pdf free download",
+          "3d printer pdf download",
+          "3d printing templates download"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      },
+      {
+        "topic": "learn chess",
+        "core": "chess",
+        "key": "chess",
+        "score": 89.4,
+        "scores": {
+          "demand": 100.0,
+          "intent": 93.3,
+          "product_fit": 98.0,
+          "evergreen": 75.0,
+          "breadth": 50.0
+        },
+        "markets": [
+          "UK",
+          "US"
+        ],
+        "sources": [
+          "google",
+          "youtube"
+        ],
+        "query_count": 9,
+        "example_queries": [
+          "chess for beginners pdf",
+          "chess guide for beginners",
+          "chess guide pdf",
+          "chess guide for beginners pdf",
+          "chess ideas for beginners",
+          "how to plan in chess"
+        ],
+        "product_queries": [
+          "chess pdf",
+          "chess pdf for beginners",
+          "chess pdf openings",
+          "chess pdfcoffee",
+          "rules for chess pdf",
+          "how to play chess pdf",
+          "how not to play chess pdf",
+          "chess guide",
+          "chess guide for beginners",
+          "chess guide cheat"
+        ],
+        "free_queries": [
+          "chess template free download",
+          "chess template free",
+          "chess printable pdf free download"
+        ],
+        "trend_traffic": 0,
+        "question_votes": 0,
+        "search_volume": {},
+        "total_monthly_searches": 0,
+        "days_seen_before": 3,
+        "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+        "links": []
+      }
+    ]
+  },
+  "new_problems": [
+    {
+      "topic": "learn korean",
+      "core": "korean",
+      "key": "korean",
+      "score": 90.9,
+      "scores": {
+        "demand": 98.9,
+        "intent": 100.0,
+        "product_fit": 100.0,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to learn korean",
+        "how to learn korean fast",
+        "how to learn korean by yourself",
+        "how to learn korean for beginners"
+      ],
+      "product_queries": [
+        "korean pdf",
+        "korean pdf workbook",
+        "korean pdf learning",
+        "korean pdf book",
+        "korean pdfcoffee",
+        "korean pdf to english",
+        "numbers in korean pdf",
+        "korean guide",
+        "korean guide book",
+        "korean guide book pdf"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "plan wedding",
+      "core": "wedding",
+      "key": "wedding",
+      "score": 90.5,
+      "scores": {
+        "demand": 99.1,
+        "intent": 100.0,
+        "product_fit": 97.9,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to plan a wedding",
+        "how to plan for a wedding",
+        "how to plan wedding",
+        "how to plan your own wedding",
+        "how to plan a wedding step by step"
+      ],
+      "product_queries": [
+        "wedding pdf",
+        "wedding pdf card",
+        "wedding pdf design",
+        "wedding pdf template",
+        "wedding pdf planner",
+        "wedding pdf checklist",
+        "pdf wedding planning checklist",
+        "pdf wedding planner free",
+        "wedding guide",
+        "wedding guide template"
+      ],
+      "free_queries": [
+        "pdf wedding planner free",
+        "wedding templates for free",
+        "wedding printables free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn japanese",
+      "core": "japanese",
+      "key": "japanese",
+      "score": 90.4,
+      "scores": {
+        "demand": 99.1,
+        "intent": 100.0,
+        "product_fit": 97.7,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to learn japanese",
+        "how to learn japanese by yourself",
+        "how to learn japanese fast",
+        "how to learn japanese for beginners"
+      ],
+      "product_queries": [
+        "japanese pdf",
+        "japanese pdf free download",
+        "japanese pdf book",
+        "japanese pdf n5",
+        "japanese pdf download",
+        "japanese pdf ocr",
+        "japanese pdf sewing patterns",
+        "how to learn japanese pdf",
+        "japanese guide",
+        "japanese guided missile ww2"
+      ],
+      "free_queries": [
+        "japanese pdf free download",
+        "japanese pdf download",
+        "japanese workbook free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn piano",
+      "core": "piano",
+      "key": "piano",
+      "score": 90.3,
+      "scores": {
+        "demand": 98.2,
+        "intent": 100.0,
+        "product_fit": 98.5,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 4,
+      "example_queries": [
+        "how to learn piano",
+        "how to learn piano without a piano",
+        "how to learn piano on your own",
+        "how to learn piano by yourself"
+      ],
+      "product_queries": [
+        "piano pdf",
+        "piano pdf sheet music",
+        "piano pdf book",
+        "piano pdf christmas",
+        "piano pdfcoffee",
+        "piano pdf songs",
+        "piano pdf pop",
+        "piano pdf easy",
+        "piano pdf level 1",
+        "piano guide"
+      ],
+      "free_queries": [
+        "piano template free download",
+        "piano templates free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn guitar",
+      "core": "guitar",
+      "key": "guitar",
+      "score": 90.2,
+      "scores": {
+        "demand": 98.8,
+        "intent": 100.0,
+        "product_fit": 97.2,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to learn guitar",
+        "how to learn guitar by yourself",
+        "how to learn guitar at home"
+      ],
+      "product_queries": [
+        "guitar pdf",
+        "guitar pdf notes",
+        "guitar pdf templates",
+        "guitar pdfcoffee",
+        "guitar pdf tabs",
+        "guitar pdf vk",
+        "guitar pdf chords",
+        "how to play guitar for beginners pdf",
+        "guitar guide",
+        "guitar guide for beginners"
+      ],
+      "free_queries": [
+        "guitar templates free printable",
+        "guitar template printable pdf free download",
+        "guitar template free",
+        "guitar printable free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "what to do when bored",
+      "core": "bored",
+      "key": "bored",
+      "score": 87.9,
+      "scores": {
+        "demand": 99.4,
+        "intent": 100.0,
+        "product_fit": 87.5,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "what to do when bored",
+        "what to do when you are bored at home",
+        "what to do when your bored",
+        "what to do when your bored at home",
+        "what to do when bored at home"
+      ],
+      "product_queries": [
+        "bored pdf",
+        "boredom pdf",
+        "bored pile pdf",
+        "bored panda pdf",
+        "bored of lunch pdf",
+        "bored felicita sala pdf",
+        "bored guide",
+        "the i'm bored guide",
+        "bored scottish tour guide",
+        "bored kitty game guide"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Troubleshooting guide: causes, step-by-step fixes, prevention checklist",
+      "links": []
+    },
+    {
+      "topic": "beginners guide to 3d printing",
+      "core": "3d printing",
+      "key": "3d printing",
+      "score": 87.7,
+      "scores": {
+        "demand": 90.9,
+        "intent": 100.0,
+        "product_fit": 96.8,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 1,
+      "example_queries": [
+        "beginners guide to 3d printing"
+      ],
+      "product_queries": [
+        "3d printing pdf free download",
+        "3d printing pdfs",
+        "3d printer pdf free download",
+        "3d printer pdf download",
+        "print 3d pdf from revit",
+        "print 3d pdf from autocad",
+        "print 3d pdf from navisworks",
+        "3d printing failures pdf",
+        "3d printing presentation pdf",
+        "3d printing handbook pdf"
+      ],
+      "free_queries": [
+        "3d printing pdf free download",
+        "3d printer pdf free download",
+        "3d printer pdf download",
+        "3d printing templates download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start youtube channel",
+      "core": "youtube channel",
+      "key": "channel youtube",
+      "score": 87.6,
+      "scores": {
+        "demand": 99.2,
+        "intent": 100.0,
+        "product_fit": 86.5,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to make a youtube channel",
+        "how to start a youtube channel",
+        "ideas for youtube channel",
+        "how to grow your youtube channel",
+        "how to start youtube channel"
+      ],
+      "product_queries": [
+        "youtube channel pdf",
+        "faceless youtube channel pdf",
+        "youtube channel list pdf",
+        "youtube channel book pdf",
+        "youtube channel plan pdf",
+        "youtube channel growth pdf",
+        "youtube channel settings pdf",
+        "youtube channel guidelines pdf",
+        "youtube channel banner pdf",
+        "youtube tv channels pdf"
+      ],
+      "free_queries": [
+        "youtube channel template download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "clean washing machine",
+      "core": "washing machine",
+      "key": "machine washing",
+      "score": 87.5,
+      "scores": {
+        "demand": 99.3,
+        "intent": 100.0,
+        "product_fit": 86.0,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 5,
+      "example_queries": [
+        "how to clean washing machine",
+        "how to clean a washing machine",
+        "how to clean my washing machine",
+        "how to clean your washing machine",
+        "how to clean the washing machine"
+      ],
+      "product_queries": [
+        "washing machine pdf",
+        "washing machine pdf download",
+        "washing machine guide",
+        "washing machine guide symbols",
+        "washing machine guidelines",
+        "washing machine guide saddle",
+        "washing machine guide reddit",
+        "washing machine guide to buying",
+        "washing machine checklist",
+        "washing machine maintenance checklist"
+      ],
+      "free_queries": [
+        "washing machine pdf download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start reading the bible",
+      "core": "reading the bible",
+      "key": "bible reading",
+      "score": 86.8,
+      "scores": {
+        "demand": 93.5,
+        "intent": 100.0,
+        "product_fit": 100.0,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to start reading the bible",
+        "beginners guide to reading the bible"
+      ],
+      "product_queries": [
+        "reading the bible pdf",
+        "reading the bible intertextually pdf",
+        "reading the bible chronologically pdf",
+        "reading the bible missionally pdf",
+        "reading the bible supernaturally pdf",
+        "prayer before reading the bible pdf",
+        "reading the bible as literature pdf",
+        "immerse the reading bible pdf",
+        "reading and understanding the bible pdf",
+        "reading the bible guide"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "plan for a funeral",
+      "core": "funeral",
+      "key": "funeral",
+      "score": 86.4,
+      "scores": {
+        "demand": 95.8,
+        "intent": 100.0,
+        "product_fit": 95.7,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to plan for a funeral",
+        "how to plan my own funeral",
+        "how to plan your own funeral checklist"
+      ],
+      "product_queries": [
+        "funeral pdf",
+        "funeral pdf template",
+        "pdf funeral program template",
+        "pdf funeral program",
+        "pdf funeral sermons",
+        "pdf funeral home",
+        "funeral rosary pdf",
+        "funeral brochure pdf",
+        "funeral receipt pdf",
+        "funeral checklist pdf"
+      ],
+      "free_queries": [
+        "funeral checklist template free",
+        "funeral templates free",
+        "funeral template free",
+        "funeral template free download",
+        "funeral planner template free",
+        "funeral bookmark template free"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "beginners guide to deadlock",
+      "core": "deadlock",
+      "key": "deadlock",
+      "score": 85.7,
+      "scores": {
+        "demand": 91.9,
+        "intent": 100.0,
+        "product_fit": 87.5,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 1,
+      "example_queries": [
+        "beginners guide to deadlock"
+      ],
+      "product_queries": [
+        "deadlock pdf in os",
+        "deadlock pdf notes",
+        "deadlock guide pdf",
+        "deadlock prevention pdf",
+        "deadlock avoidance pdf",
+        "deadlock items pdf",
+        "deadlock in os pdf notes",
+        "deadlock in dbms pdf",
+        "deadlock chloe gong pdf",
+        "deadlock guide"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "checklist for buying a house",
+      "core": "buying a house",
+      "key": "buying house",
+      "score": 85.5,
+      "scores": {
+        "demand": 91.4,
+        "intent": 100.0,
+        "product_fit": 87.5,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "step by step guide to buying a house",
+        "checklist for buying a house"
+      ],
+      "product_queries": [
+        "buying a house pdf",
+        "buying a home pdf",
+        "buying a house checklist pdf",
+        "buying a house checklist uk pdf",
+        "buying a house for dummies pdf",
+        "buying a home 101 pdf",
+        "buying a house worksheet for students pdf",
+        "buying a council house new rules pdf",
+        "buying a council house new rules pdf near",
+        "buying a council house new rules 2024 pdf"
+      ],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start writing a book",
+      "core": "writing a book",
+      "key": "book writing",
+      "score": 83.8,
+      "scores": {
+        "demand": 95.8,
+        "intent": 100.0,
+        "product_fit": 85.3,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "step by step guide to writing a book",
+        "how to start writing a book",
+        "how to plan out writing a book"
+      ],
+      "product_queries": [
+        "writing a book pdf",
+        "writing a story pdf",
+        "writing a book template pdf",
+        "writing a book review pdf",
+        "writing a children's book pdf",
+        "writing skills book pdf",
+        "writing expert book pdf",
+        "writing practice book pdf",
+        "writing insight book pdf",
+        "writing ielts book pdf"
+      ],
+      "free_queries": [
+        "writing a book template free printable",
+        "writing a book template free download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "make my facebook private",
+      "core": "facebook private",
+      "key": "facebook private",
+      "score": 72.1,
+      "scores": {
+        "demand": 88.1,
+        "intent": 100.0,
+        "product_fit": 47.7,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to make my facebook private",
+        "how to make your facebook private"
+      ],
+      "product_queries": [
+        "facebook privacy policy pdf",
+        "facebook privacy policy pdf free download",
+        "facebook privacy policy pdf 2021",
+        "facebook privacy guide",
+        "facebook privacy guidelines",
+        "facebook privacy settings guide",
+        "facebook privacy policy template",
+        "are facebook bookmarks private",
+        "does facebook have a private story",
+        "what is a private facebook page"
+      ],
+      "free_queries": [
+        "facebook privacy policy pdf free download"
+      ],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "learn witchcraft",
+      "core": "witchcraft",
+      "key": "witchcraft",
+      "score": 65.7,
+      "scores": {
+        "demand": 89.8,
+        "intent": 100.0,
+        "product_fit": 20.0,
+        "evergreen": 75.0,
+        "breadth": 25.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "beginners guide to witchcraft",
+        "how to learn witchcraft"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "clean xbox series x",
+      "core": "xbox series x",
+      "key": "sery xbox",
+      "score": 65.6,
+      "scores": {
+        "demand": 97.7,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to clean xbox series x",
+        "how to clean xbox series s"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "start elf on the shelf",
+      "core": "elf on the shelf",
+      "key": "elf shelf",
+      "score": 65.6,
+      "scores": {
+        "demand": 97.9,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "ideas for elf on the shelf",
+        "how to start elf on the shelf"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Idea book: 50+ ideas/projects with instructions and supply lists",
+      "links": []
+    },
+    {
+      "topic": "learn french",
+      "core": "french",
+      "key": "french",
+      "score": 65.4,
+      "scores": {
+        "demand": 97.2,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 3,
+      "example_queries": [
+        "how to learn french",
+        "how to learn french fast",
+        "how to learn french by yourself"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    },
+    {
+      "topic": "clean cast iron skillet",
+      "core": "cast iron skillet",
+      "key": "cast iron skillet",
+      "score": 65.3,
+      "scores": {
+        "demand": 97.0,
+        "intent": 100.0,
+        "product_fit": 0.0,
+        "evergreen": 75.0,
+        "breadth": 50.0
+      },
+      "markets": [
+        "UK",
+        "US"
+      ],
+      "sources": [
+        "google",
+        "youtube"
+      ],
+      "query_count": 2,
+      "example_queries": [
+        "how to clean a cast iron skillet",
+        "how to clean cast iron skillet"
+      ],
+      "product_queries": [],
+      "free_queries": [],
+      "trend_traffic": 0,
+      "question_votes": 0,
+      "search_volume": {},
+      "total_monthly_searches": 0,
+      "days_seen_before": 3,
+      "suggested_angle": "Beginner's step-by-step guide with a 30-day practice plan",
+      "links": []
+    }
+  ],
+  "spikes": [
+    {
+      "market": "UK",
+      "query": "best films 2026",
+      "traffic": 500,
+      "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen"
+    }
+  ],
+  "questions": [
+    {
+      "title": "how to book 'direct' with smaller european hotels?",
+      "source": "stackexchange",
+      "where": "travel",
+      "weight": 678,
+      "url": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
+    },
+    {
+      "title": "internet speed drops to ~1 mb/s on both wi-fi and ethernet ~15 seconds after launching any game on a lenovo legion laptop",
+      "source": "stackexchange",
+      "where": "superuser",
+      "weight": 677,
+      "url": "https://superuser.com/questions/1942393/internet-speed-drops-to-1-mb-s-on-both-wi-fi-and-ethernet-15-seconds-after-lau"
+    },
+    {
+      "title": "how should one remove/deter a bee or wasp from a beverage without getting stung?",
+      "source": "stackexchange",
+      "where": "outdoors",
+      "weight": 635,
+      "url": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
+    },
+    {
+      "title": "is it possible to create a small module running a secure os that can be plugged into a windows xp pc to allow safe connection to the internet?",
+      "source": "stackexchange",
+      "where": "superuser",
+      "weight": 617,
+      "url": "https://superuser.com/questions/1942404/is-it-possible-to-create-a-small-module-running-a-secure-os-that-can-be-plugged"
+    },
+    {
+      "title": "how does “readcd -clone” result in less error correction for an audio cd?",
+      "source": "stackexchange",
+      "where": "superuser",
+      "weight": 450,
+      "url": "https://superuser.com/questions/1942443/how-does-readcd-clone-result-in-less-error-correction-for-an-audio-cd"
+    },
+    {
+      "title": "will boiled potatoes turn brown?",
+      "source": "stackexchange",
+      "where": "cooking",
+      "weight": 445,
+      "url": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+    },
+    {
+      "title": "what is the perfect \"walking stick\" pickaxe?",
+      "source": "stackexchange",
+      "where": "outdoors",
+      "weight": 397,
+      "url": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+    },
+    {
+      "title": "is oil leaking from a hydraulic brake lever assembly always a sign that it is broken?",
+      "source": "stackexchange",
+      "where": "bicycles",
+      "weight": 387,
+      "url": "https://bicycles.stackexchange.com/questions/100957/is-oil-leaking-from-a-hydraulic-brake-lever-assembly-always-a-sign-that-it-is-br"
+    },
+    {
+      "title": "will stone veneer compromise lag screw threads as they pass through?",
+      "source": "stackexchange",
+      "where": "diy",
+      "weight": 376,
+      "url": "https://diy.stackexchange.com/questions/336366/will-stone-veneer-compromise-lag-screw-threads-as-they-pass-through"
+    },
+    {
+      "title": "why isn’t mdns working on my pixel 10a and windows 10 pc, but mdns works on my windows 11 laptop?",
+      "source": "stackexchange",
+      "where": "superuser",
+      "weight": 363,
+      "url": "https://superuser.com/questions/1942379/why-isn-t-mdns-working-on-my-pixel-10a-and-windows-10-pc-but-mdns-works-on-my-w"
+    },
+    {
+      "title": "navien nfb-200h boiler screen off, no heat",
+      "source": "stackexchange",
+      "where": "diy",
+      "weight": 350,
+      "url": "https://diy.stackexchange.com/questions/336374/navien-nfb-200h-boiler-screen-off-no-heat"
+    },
+    {
+      "title": "how can i sort out the wiring on a 4 way switch?",
+      "source": "stackexchange",
+      "where": "diy",
+      "weight": 350,
+      "url": "https://diy.stackexchange.com/questions/336324/how-can-i-sort-out-the-wiring-on-a-4-way-switch"
+    },
+    {
+      "title": "who should be hired to assess home rainwater intrusion?",
+      "source": "stackexchange",
+      "where": "diy",
+      "weight": 342,
+      "url": "https://diy.stackexchange.com/questions/336362/who-should-be-hired-to-assess-home-rainwater-intrusion"
+    },
+    {
+      "title": "should i be concerned about reusing lag screw holes in studs for a mounted mantel?",
+      "source": "stackexchange",
+      "where": "diy",
+      "weight": 336,
+      "url": "https://diy.stackexchange.com/questions/336349/should-i-be-concerned-about-reusing-lag-screw-holes-in-studs-for-a-mounted-mante"
+    },
+    {
+      "title": "wiring bathroom fan for humidity sensor and switch",
+      "source": "stackexchange",
+      "where": "diy",
+      "weight": 306,
+      "url": "https://diy.stackexchange.com/questions/336354/wiring-bathroom-fan-for-humidity-sensor-and-switch"
+    },
+    {
+      "title": "how can i uninstall cloudpanel from ubuntu 24.04?",
+      "source": "stackexchange",
+      "where": "superuser",
+      "weight": 282,
+      "url": "https://superuser.com/questions/1942409/how-can-i-uninstall-cloudpanel-from-ubuntu-24-04"
+    },
+    {
+      "title": "why does wake-on-lan work from s3 but not from s5 (soft off) on an intel dh55hc?",
+      "source": "stackexchange",
+      "where": "superuser",
+      "weight": 275,
+      "url": "https://superuser.com/questions/1942411/why-does-wake-on-lan-work-from-s3-but-not-from-s5-soft-off-on-an-intel-dh55hc"
+    },
+    {
+      "title": "why can’t my ubuntu 26.04 laptop detect external monitors?",
+      "source": "stackexchange",
+      "where": "superuser",
+      "weight": 250,
+      "url": "https://superuser.com/questions/1942461/why-can-t-my-ubuntu-26-04-laptop-detect-external-monitors"
+    },
+    {
+      "title": "what supplies do i need to cut an ac duct and put it back together?",
+      "source": "stackexchange",
+      "where": "diy",
+      "weight": 202,
+      "url": "https://diy.stackexchange.com/questions/336382/what-supplies-do-i-need-to-cut-an-ac-duct-and-put-it-back-together"
+    },
+    {
+      "title": "which modern circuit breakers are approved for a 1980s montgomery ward powr-kraft panel with crouse-hinds type mp breakers?",
+      "source": "stackexchange",
+      "where": "diy",
+      "weight": 200,
+      "url": "https://diy.stackexchange.com/questions/336385/which-modern-circuit-breakers-are-approved-for-a-1980s-montgomery-ward-powr-kraf"
+    },
+    {
+      "title": "how can i calculate the maximum width of a built-in wardrobe in an out-of-plumb opening?",
+      "source": "stackexchange",
+      "where": "woodworking",
+      "weight": 200,
+      "url": "https://woodworking.stackexchange.com/questions/17166/how-can-i-calculate-the-maximum-width-of-a-built-in-wardrobe-in-an-out-of-plumb"
+    },
+    {
+      "title": "what are the key ideas to convert the win for white?",
+      "source": "stackexchange",
+      "where": "chess",
+      "weight": 200,
+      "url": "https://chess.stackexchange.com/questions/49221/what-are-the-key-ideas-to-convert-the-win-for-white"
+    },
+    {
+      "title": "can i exit incheon airport visa-free under korea's b-2 transit scheme after 5 days in indonesia?",
+      "source": "stackexchange",
+      "where": "travel",
+      "weight": 150,
+      "url": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+    },
+    {
+      "title": "canyon pace classic drops width",
+      "source": "stackexchange",
+      "where": "bicycles",
+      "weight": 150,
+      "url": "https://bicycles.stackexchange.com/questions/100959/canyon-pace-classic-drops-width"
+    },
+    {
+      "title": "reprogramming bosch e-bike controller",
+      "source": "stackexchange",
+      "where": "bicycles",
+      "weight": 150,
+      "url": "https://bicycles.stackexchange.com/questions/100964/reprogramming-bosch-e-bike-controller"
+    }
+  ],
+  "stats": {
+    "signals_suggest_US": 4295,
+    "signals_trends_US": 10,
+    "signals_suggest_UK": 4302,
+    "signals_trends_UK": 10,
+    "signals_stackexchange": 33,
+    "excluded_health": 304,
+    "excluded_noise": 145,
+    "excluded_money": 215,
+    "too_generic": 22,
+    "topics_found": 4140,
+    "topics_ranked": 2564,
+    "keywords_priced": 0,
+    "http_calls": 1271,
+    "http_failures": 0,
+    "http suggestqueries.google.com 200": 1250,
+    "http trends.google.com 200": 2,
+    "http api.stackexchange.com 200": 19
+  }
+}
